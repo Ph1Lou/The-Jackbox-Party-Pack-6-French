@@ -18,7 +18,7 @@
         }, 
         {
             "id": 5, 
-            "topic": "des coulisses"
+            "topic": "les coulisses"
         }, 
         {
             "id": 6, 
@@ -26,7 +26,7 @@
         }, 
         {
             "id": 7, 
-            "topic": "un faussé"
+            "topic": "un fossé"
         }, 
         {
             "id": 8, 
@@ -38,7 +38,7 @@
         }, 
         {
             "id": 10, 
-            "topic": "barn"
+            "topic": "une grange"
         }, 
         {
             "id": 11, 
@@ -58,7 +58,7 @@
         }, 
         {
             "id": 15, 
-            "topic": "une cafeteria"
+            "topic": "une cafétéria"
         }, 
         {
             "id": 16, 
@@ -66,15 +66,15 @@
         }, 
         {
             "id": 17, 
-            "topic": "un car wash"
+            "topic": "une station de lavage"
         }, 
         {
             "id": 18, 
-            "topic": "un chateau"
+            "topic": "un château"
         }, 
         {
             "id": 19, 
-            "topic": "un cimetierre"
+            "topic": "un cimetière"
         }, 
         {
             "id": 20, 
@@ -98,7 +98,7 @@
         }, 
         {
             "id": 25, 
-            "topic": "une ile deserte"
+            "topic": "une île déserte"
         }, 
         {
             "id": 26, 
@@ -110,7 +110,7 @@
         }, 
         {
             "id": 28, 
-            "topic": "un acsenseur"
+            "topic": "un ascenseur"
         }, 
         {
             "id": 29, 
@@ -126,7 +126,7 @@
         }, 
         {
             "id": 32, 
-            "topic": "un champs de course"
+            "topic": "un champ de courses"
         }, 
         {
             "id": 33, 
@@ -142,11 +142,11 @@
         }, 
         {
             "id": 36, 
-            "topic": "une chambre à gaz"
+            "topic": "une chambre froide"
         }, 
         {
             "id": 37, 
-            "topic": "la salle"
+            "topic": "la salle de sport"
         }, 
         {
             "id": 38, 
@@ -154,7 +154,7 @@
         }, 
         {
             "id": 39, 
-            "topic": "un helipad"
+            "topic": "un héliport"
         }, 
         {
             "id": 40, 
@@ -162,7 +162,7 @@
         }, 
         {
             "id": 41, 
-            "topic": "un hotel"
+            "topic": "un hôtel"
         }, 
         {
             "id": 42, 
@@ -194,11 +194,11 @@
         }, 
         {
             "id": 49, 
-            "topic": "un planetarium"
+            "topic": "un planétarium"
         }, 
         {
             "id": 50, 
-            "topic": "une aire de jeu"
+            "topic": "une aire de jeux"
         }, 
         {
             "id": 51, 
@@ -230,7 +230,7 @@
         }, 
         {
             "id": 58, 
-            "topic": "un tire-fesse"
+            "topic": "un tire-fesses"
         }, 
         {
             "id": 59, 
@@ -258,7 +258,7 @@
         }, 
         {
             "id": 65, 
-            "topic": "un parc d\u2019attraction"
+            "topic": "un parc d\u2019attractions"
         }, 
         {
             "id": 66, 
