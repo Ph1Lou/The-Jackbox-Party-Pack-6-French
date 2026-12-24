@@ -1,0 +1,6192 @@
+{
+    "CRÉATURE": {
+        "word_type": "noun",
+        "proto_tag": "CRÉATURE",
+        "proto_tag_type": "noun"
+    },
+    "ALIEN": {
+        "word_type": "noun",
+        "proto_tag": "CRÉATURE",
+        "proto_tag_type": "noun"
+    },
+    "ANIMAL": {
+        "word_type": "noun",
+        "proto_tag": "CRÉATURE",
+        "proto_tag_type": "noun"
+    },
+    "BÊTE ROBOTIQUE": {
+        "word_type": "noun",
+        "proto_tag": "CRÉATURE",
+        "proto_tag_type": "noun"
+    },
+    "FOURBE": {
+        "word_type": "adjective",
+        "proto_tag": "FOURBE",
+        "proto_tag_type": "adjective"
+    },
+    "MANIGANCEUR": {
+        "word_type": "noun",
+        "proto_tag": "FOURBE",
+        "proto_tag_type": "adjective"
+    },
+    "ARNAQUEUR": {
+        "word_type": "noun",
+        "proto_tag": "FOURBE",
+        "proto_tag_type": "adjective"
+    },
+    "MENTEUR": {
+        "word_type": "noun",
+        "proto_tag": "FOURBE",
+        "proto_tag_type": "adjective"
+    },
+    "DÉLOYAL": {
+        "word_type": "adjective",
+        "proto_tag": "FOURBE",
+        "proto_tag_type": "adjective"
+    },
+    "TROMPE-L'ŒIL": {
+        "word_type": "noun",
+        "proto_tag": "FOURBE",
+        "proto_tag_type": "adjective"
+    },
+    "TROMPEUR": {
+        "word_type": "adjective",
+        "proto_tag": "FOURBE",
+        "proto_tag_type": "adjective"
+    },
+    "RETORS": {
+        "word_type": "adjective",
+        "proto_tag": "FOURBE",
+        "proto_tag_type": "adjective"
+    },
+    "CUPIDE": {
+        "word_type": "adjective",
+        "proto_tag": "FOURBE",
+        "proto_tag_type": "adjective"
+    },
+    "MAGOUILLEUR": {
+        "word_type": "noun",
+        "proto_tag": "FOURBE",
+        "proto_tag_type": "adjective"
+    },
+    "VENIMEUX": {
+        "word_type": "adjective",
+        "proto_tag": "FOURBE",
+        "proto_tag_type": "adjective"
+    },
+    "IMPITOYABLE": {
+        "word_type": "adjective",
+        "proto_tag": "FOURBE",
+        "proto_tag_type": "adjective"
+    },
+    "LOUCHE": {
+        "word_type": "adjective",
+        "proto_tag": "FOURBE",
+        "proto_tag_type": "adjective"
+    },
+    "ESPION": {
+        "word_type": "noun",
+        "proto_tag": "FOURBE",
+        "proto_tag_type": "adjective"
+    },
+    "VOLEUR": {
+        "word_type": "noun",
+        "proto_tag": "FOURBE",
+        "proto_tag_type": "adjective"
+    },
+    "PÉNIBLE": {
+        "word_type": "adjective",
+        "proto_tag": "PÉNIBLE",
+        "proto_tag_type": "adjective"
+    },
+    "SALE GOSSE": {
+        "word_type": "noun",
+        "proto_tag": "PÉNIBLE",
+        "proto_tag_type": "adjective"
+    },
+    "SOLITAIRE": {
+        "word_type": "noun",
+        "proto_tag": "SOLITAIRE",
+        "proto_tag_type": "noun"
+    },
+    "ASOCIAL": {
+        "word_type": "adjective",
+        "proto_tag": "SOLITAIRE",
+        "proto_tag_type": "noun"
+    },
+    "ERMITE": {
+        "word_type": "noun",
+        "proto_tag": "SOLITAIRE",
+        "proto_tag_type": "noun"
+    },
+    "INDÉPENDANT": {
+        "word_type": "adjective",
+        "proto_tag": "SOLITAIRE",
+        "proto_tag_type": "noun"
+    },
+    "ISOLÉ": {
+        "word_type": "adjective",
+        "proto_tag": "SOLITAIRE",
+        "proto_tag_type": "noun"
+    },
+    "PARIA": {
+        "word_type": "noun",
+        "proto_tag": "SOLITAIRE",
+        "proto_tag_type": "noun"
+    },
+    "CASANIER": {
+        "word_type": "adjective",
+        "proto_tag": "SOLITAIRE",
+        "proto_tag_type": "noun"
+    },
+    "IDOLE": {
+        "word_type": "noun",
+        "proto_tag": "IDOLE",
+        "proto_tag_type": "noun"
+    },
+    "ROMANTIQUE": {
+        "word_type": "noun",
+        "proto_tag": "IDOLE",
+        "proto_tag_type": "noun"
+    },
+    "CASANOVA": {
+        "word_type": "noun",
+        "proto_tag": "IDOLE",
+        "proto_tag_type": "noun"
+    },
+    "DRAGUEUR": {
+        "word_type": "noun",
+        "proto_tag": "IDOLE",
+        "proto_tag_type": "noun"
+    },
+    "AMOUR LIBRE": {
+        "word_type": "noun",
+        "proto_tag": "IDOLE",
+        "proto_tag_type": "noun"
+    },
+    "BRISEUR DE CŒURS": {
+        "word_type": "noun",
+        "proto_tag": "IDOLE",
+        "proto_tag_type": "noun"
+    },
+    "EXCITÉ": {
+        "word_type": "adjective",
+        "proto_tag": "IDOLE",
+        "proto_tag_type": "noun"
+    },
+    "APOLLON": {
+        "word_type": "noun",
+        "proto_tag": "IDOLE",
+        "proto_tag_type": "noun"
+    },
+    "OUVERTEMENT SEXUEL": {
+        "word_type": "adjective",
+        "proto_tag": "IDOLE",
+        "proto_tag_type": "noun"
+    },
+    "SÉDUCTEUR": {
+        "word_type": "adjective",
+        "proto_tag": "IDOLE",
+        "proto_tag_type": "noun"
+    },
+    "SENSUEL": {
+        "word_type": "adjective",
+        "proto_tag": "IDOLE",
+        "proto_tag_type": "noun"
+    },
+    "SEXY": {
+        "word_type": "adjective",
+        "proto_tag": "IDOLE",
+        "proto_tag_type": "noun"
+    },
+    "ÉCHANGISTE": {
+        "word_type": "noun",
+        "proto_tag": "IDOLE",
+        "proto_tag_type": "noun"
+    },
+    "TRUBLION": {
+        "word_type": "noun",
+        "proto_tag": "TRUBLION",
+        "proto_tag_type": "noun"
+    },
+    "ESPIÈGLE": {
+        "word_type": "adjective",
+        "proto_tag": "TRUBLION",
+        "proto_tag_type": "noun"
+    },
+    "VILAIN": {
+        "word_type": "adjective",
+        "proto_tag": "TRUBLION",
+        "proto_tag_type": "noun"
+    },
+    "GARNEMENT": {
+        "word_type": "noun",
+        "proto_tag": "TRUBLION",
+        "proto_tag_type": "noun"
+    },
+    "MALÉFIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "MALÉFIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "DÉMON": {
+        "word_type": "noun",
+        "proto_tag": "MALÉFIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "TUEUR": {
+        "word_type": "noun",
+        "proto_tag": "MALÉFIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "INFÂME": {
+        "word_type": "adjective",
+        "proto_tag": "MALÉFIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "MÉCHANT": {
+        "word_type": "noun",
+        "proto_tag": "MALÉFIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "MACHIAVÉLIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "MALÉFIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "MEURTRIER": {
+        "word_type": "adjective",
+        "proto_tag": "MALÉFIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "TUEUR EN SÉRIE": {
+        "word_type": "noun",
+        "proto_tag": "MALÉFIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "INTÈGRE": {
+        "word_type": "adjective",
+        "proto_tag": "INTÈGRE",
+        "proto_tag_type": "adjective"
+    },
+    "HONNÊTE": {
+        "word_type": "adjective",
+        "proto_tag": "INTÈGRE",
+        "proto_tag_type": "adjective"
+    },
+    "BON SAMARITAIN": {
+        "word_type": "noun",
+        "proto_tag": "INTÈGRE",
+        "proto_tag_type": "adjective"
+    },
+    "BRAVE": {
+        "word_type": "adjective",
+        "proto_tag": "INTÈGRE",
+        "proto_tag_type": "adjective"
+    },
+    "IMPARTIAL": {
+        "word_type": "adjective",
+        "proto_tag": "INTÈGRE",
+        "proto_tag_type": "adjective"
+    },
+    "VERTUEUX": {
+        "word_type": "adjective",
+        "proto_tag": "INTÈGRE",
+        "proto_tag_type": "adjective"
+    },
+    "LUGUBRE": {
+        "word_type": "adjective",
+        "proto_tag": "LUGUBRE",
+        "proto_tag_type": "adjective"
+    },
+    "ADORABLE": {
+        "word_type": "adjective",
+        "proto_tag": "ADORABLE",
+        "proto_tag_type": "adjective"
+    },
+    "MIGNON": {
+        "word_type": "adjective",
+        "proto_tag": "ADORABLE",
+        "proto_tag_type": "adjective"
+    },
+    "PETIT CHOU": {
+        "word_type": "noun",
+        "proto_tag": "ADORABLE",
+        "proto_tag_type": "adjective"
+    },
+    "PRÉCOCE": {
+        "word_type": "adjective",
+        "proto_tag": "ADORABLE",
+        "proto_tag_type": "adjective"
+    },
+    "ÉLECTRON LIBRE": {
+        "word_type": "noun",
+        "proto_tag": "ÉLECTRON LIBRE",
+        "proto_tag_type": "noun"
+    },
+    "HAUT EN COULEUR": {
+        "word_type": "adjective",
+        "proto_tag": "ÉLECTRON LIBRE",
+        "proto_tag_type": "noun"
+    },
+    "SAUVAGE": {
+        "word_type": "adjective",
+        "proto_tag": "ÉLECTRON LIBRE",
+        "proto_tag_type": "noun"
+    },
+    "FIABLE": {
+        "word_type": "adjective",
+        "proto_tag": "FIABLE",
+        "proto_tag_type": "adjective"
+    },
+    "LOYAL": {
+        "word_type": "adjective",
+        "proto_tag": "FIABLE",
+        "proto_tag_type": "adjective"
+    },
+    "RESPONSABLE": {
+        "word_type": "adjective",
+        "proto_tag": "FIABLE",
+        "proto_tag_type": "adjective"
+    },
+    "PARENTAL": {
+        "word_type": "adjective",
+        "proto_tag": "FIABLE",
+        "proto_tag_type": "adjective"
+    },
+    "ÂME DÉVOUÉE": {
+        "word_type": "noun",
+        "proto_tag": "FIABLE",
+        "proto_tag_type": "adjective"
+    },
+    "RÉCONFORTANT": {
+        "word_type": "adjective",
+        "proto_tag": "FIABLE",
+        "proto_tag_type": "adjective"
+    },
+    "MATRIARCHE": {
+        "word_type": "noun",
+        "proto_tag": "FIABLE",
+        "proto_tag_type": "adjective"
+    },
+    "MAMAN": {
+        "word_type": "noun",
+        "proto_tag": "FIABLE",
+        "proto_tag_type": "adjective"
+    },
+    "SOUTIEN": {
+        "word_type": "noun",
+        "proto_tag": "FIABLE",
+        "proto_tag_type": "adjective"
+    },
+    "ENCOURAGEANT": {
+        "word_type": "adjective",
+        "proto_tag": "FIABLE",
+        "proto_tag_type": "adjective"
+    },
+    "FÉROCE": {
+        "word_type": "adjective",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "VIOLENT": {
+        "word_type": "adjective",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "EN COLÈRE": {
+        "word_type": "adjective",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "SANGUINAIRE": {
+        "word_type": "adjective",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "TERREUR": {
+        "word_type": "noun",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "DESTRUCTEUR": {
+        "word_type": "adjective",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "CORIACE": {
+        "word_type": "adjective",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "COSTAUD": {
+        "word_type": "adjective",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "FORCE BRUTE": {
+        "word_type": "noun",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "SURVOLTÉ": {
+        "word_type": "adjective",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "GROS BRAS": {
+        "word_type": "noun",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "DUR À CUIRE": {
+        "word_type": "noun",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "COGNEUR": {
+        "word_type": "noun",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "BRUTAL": {
+        "word_type": "adjective",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "INDESTRUCTIBLE": {
+        "word_type": "adjective",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "ROULEAU COMPRESSEUR": {
+        "word_type": "noun",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "PUISSANT": {
+        "word_type": "adjective",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "GUERRIER": {
+        "word_type": "noun",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "BADASS": {
+        "word_type": "noun",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "RENÉGAT": {
+        "word_type": "noun",
+        "proto_tag": "FÉROCE",
+        "proto_tag_type": "adjective"
+    },
+    "TENDRE": {
+        "word_type": "adjective",
+        "proto_tag": "TENDRE",
+        "proto_tag_type": "adjective"
+    },
+    "DOUX": {
+        "word_type": "adjective",
+        "proto_tag": "TENDRE",
+        "proto_tag_type": "adjective"
+    },
+    "MIELLEUX": {
+        "word_type": "adjective",
+        "proto_tag": "TENDRE",
+        "proto_tag_type": "adjective"
+    },
+    "BÊTE DE SOIRÉE": {
+        "word_type": "noun",
+        "proto_tag": "BÊTE DE SOIRÉE",
+        "proto_tag_type": "noun"
+    },
+    "ALCOOLIQUE": {
+        "word_type": "noun",
+        "proto_tag": "BÊTE DE SOIRÉE",
+        "proto_tag_type": "noun"
+    },
+    "POMPETTE": {
+        "word_type": "adjective",
+        "proto_tag": "BÊTE DE SOIRÉE",
+        "proto_tag_type": "noun"
+    },
+    "BUVEUR": {
+        "word_type": "noun",
+        "proto_tag": "BÊTE DE SOIRÉE",
+        "proto_tag_type": "noun"
+    },
+    "ASSOIFFÉ": {
+        "word_type": "adjective",
+        "proto_tag": "BÊTE DE SOIRÉE",
+        "proto_tag_type": "noun"
+    },
+    "IVRE": {
+        "word_type": "adjective",
+        "proto_tag": "BÊTE DE SOIRÉE",
+        "proto_tag_type": "noun"
+    },
+    "FÊTARD": {
+        "word_type": "noun",
+        "proto_tag": "BÊTE DE SOIRÉE",
+        "proto_tag_type": "noun"
+    },
+    "BOURRÉ": {
+        "word_type": "adjective",
+        "proto_tag": "BÊTE DE SOIRÉE",
+        "proto_tag_type": "noun"
+    },
+    "ÉMÉCHÉ": {
+        "word_type": "adjective",
+        "proto_tag": "BÊTE DE SOIRÉE",
+        "proto_tag_type": "noun"
+    },
+    "CONFORMISTE": {
+        "word_type": "noun",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "ENNUYEUX": {
+        "word_type": "adjective",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "PANTOUFLARD": {
+        "word_type": "noun",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "ORDINAIRE": {
+        "word_type": "adjective",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "SIMPLE TÉMOIN": {
+        "word_type": "noun",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "BASIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "INSIPIDE": {
+        "word_type": "adjective",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "HUMBLE": {
+        "word_type": "adjective",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "SIMPLE": {
+        "word_type": "adjective",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "CLICHÉ": {
+        "word_type": "noun",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "MODESTE": {
+        "word_type": "adjective",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "MOLDU": {
+        "word_type": "noun",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "NORMAL": {
+        "word_type": "adjective",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "OBÉISSANT": {
+        "word_type": "adjective",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "ÉVIDENT": {
+        "word_type": "adjective",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "BANAL": {
+        "word_type": "adjective",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "POLI": {
+        "word_type": "adjective",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "PRAGMATIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "TRADITIONNEL": {
+        "word_type": "adjective",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "TRADITIONALISTE": {
+        "word_type": "noun",
+        "proto_tag": "CONFORMISTE",
+        "proto_tag_type": "noun"
+    },
+    "BOULE DE NERFS": {
+        "word_type": "noun",
+        "proto_tag": "BOULE DE NERFS",
+        "proto_tag_type": "noun"
+    },
+    "PLANIFICATEUR": {
+        "word_type": "noun",
+        "proto_tag": "BOULE DE NERFS",
+        "proto_tag_type": "noun"
+    },
+    "RELAX": {
+        "word_type": "adjective",
+        "proto_tag": "RELAX",
+        "proto_tag_type": "adjective"
+    },
+    "ESPRIT LIBRE": {
+        "word_type": "noun",
+        "proto_tag": "RELAX",
+        "proto_tag_type": "adjective"
+    },
+    "LIBRE COMME L'AIR": {
+        "word_type": "adjective",
+        "proto_tag": "RELAX",
+        "proto_tag_type": "adjective"
+    },
+    "DÉCONTRACTÉ": {
+        "word_type": "adjective",
+        "proto_tag": "RELAX",
+        "proto_tag_type": "adjective"
+    },
+    "PEINARD": {
+        "word_type": "adjective",
+        "proto_tag": "RELAX",
+        "proto_tag_type": "adjective"
+    },
+    "FACILE À VIVRE": {
+        "word_type": "adjective",
+        "proto_tag": "RELAX",
+        "proto_tag_type": "adjective"
+    },
+    "IMPULSIF": {
+        "word_type": "adjective",
+        "proto_tag": "RELAX",
+        "proto_tag_type": "adjective"
+    },
+    "IRRESPONSABLE": {
+        "word_type": "adjective",
+        "proto_tag": "RELAX",
+        "proto_tag_type": "adjective"
+    },
+    "PÉPÈRE": {
+        "word_type": "adjective",
+        "proto_tag": "RELAX",
+        "proto_tag_type": "adjective"
+    },
+    "IMPRUDENT": {
+        "word_type": "adjective",
+        "proto_tag": "RELAX",
+        "proto_tag_type": "adjective"
+    },
+    "DÉTENDU": {
+        "word_type": "adjective",
+        "proto_tag": "RELAX",
+        "proto_tag_type": "adjective"
+    },
+    "SUR SES GARDES": {
+        "word_type": "adjective",
+        "proto_tag": "SUR SES GARDES",
+        "proto_tag_type": "adjective"
+    },
+    "SUR LA DÉFENSIVE": {
+        "word_type": "adjective",
+        "proto_tag": "SUR SES GARDES",
+        "proto_tag_type": "adjective"
+    },
+    "MÉFIANT": {
+        "word_type": "adjective",
+        "proto_tag": "SUR SES GARDES",
+        "proto_tag_type": "adjective"
+    },
+    "OBSERVATEUR": {
+        "word_type": "adjective",
+        "proto_tag": "SUR SES GARDES",
+        "proto_tag_type": "adjective"
+    },
+    "GUETTEUR": {
+        "word_type": "noun",
+        "proto_tag": "SUR SES GARDES",
+        "proto_tag_type": "adjective"
+    },
+    "PRÉVOYANT": {
+        "word_type": "adjective",
+        "proto_tag": "SUR SES GARDES",
+        "proto_tag_type": "adjective"
+    },
+    "CASSE-COU": {
+        "word_type": "noun",
+        "proto_tag": "CASSE-COU",
+        "proto_tag_type": "noun"
+    },
+    "TÊTE BRÛLÉE": {
+        "word_type": "noun",
+        "proto_tag": "CASSE-COU",
+        "proto_tag_type": "noun"
+    },
+    "AUDACIEUX": {
+        "word_type": "adjective",
+        "proto_tag": "CASSE-COU",
+        "proto_tag_type": "noun"
+    },
+    "TROMPE-LA-MORT": {
+        "word_type": "noun",
+        "proto_tag": "CASSE-COU",
+        "proto_tag_type": "noun"
+    },
+    "RISQUÉ": {
+        "word_type": "adjective",
+        "proto_tag": "CASSE-COU",
+        "proto_tag_type": "noun"
+    },
+    "LEADER": {
+        "word_type": "noun",
+        "proto_tag": "LEADER",
+        "proto_tag_type": "noun"
+    },
+    "FIGURE D'AUTORITÉ": {
+        "word_type": "noun",
+        "proto_tag": "LEADER",
+        "proto_tag_type": "noun"
+    },
+    "BOSS": {
+        "word_type": "noun",
+        "proto_tag": "LEADER",
+        "proto_tag_type": "noun"
+    },
+    "CHANTEUR VEDETTE": {
+        "word_type": "noun",
+        "proto_tag": "LEADER",
+        "proto_tag_type": "noun"
+    },
+    "GRAND MANITOU": {
+        "word_type": "noun",
+        "proto_tag": "LEADER",
+        "proto_tag_type": "noun"
+    },
+    "RESPONSABLE D'ÉQUIPE": {
+        "word_type": "noun",
+        "proto_tag": "LEADER",
+        "proto_tag_type": "noun"
+    },
+    "ACOLYTE": {
+        "word_type": "noun",
+        "proto_tag": "ACOLYTE",
+        "proto_tag_type": "noun"
+    },
+    "SUIVEUR": {
+        "word_type": "noun",
+        "proto_tag": "ACOLYTE",
+        "proto_tag_type": "noun"
+    },
+    "CHIC": {
+        "word_type": "adjective",
+        "proto_tag": "CHIC",
+        "proto_tag_type": "adjective"
+    },
+    "SOPHISTIQUÉ": {
+        "word_type": "adjective",
+        "proto_tag": "CHIC",
+        "proto_tag_type": "adjective"
+    },
+    "ICÔNE DE MODE": {
+        "word_type": "noun",
+        "proto_tag": "CHIC",
+        "proto_tag_type": "adjective"
+    },
+    "GRAVURE DE MODE": {
+        "word_type": "noun",
+        "proto_tag": "CHIC",
+        "proto_tag_type": "adjective"
+    },
+    "GLAMOUR": {
+        "word_type": "adjective",
+        "proto_tag": "CHIC",
+        "proto_tag_type": "adjective"
+    },
+    "BORDÉLIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "BORDÉLIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "NÉGLIGÉ": {
+        "word_type": "adjective",
+        "proto_tag": "BORDÉLIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "DÉGOÛTANT": {
+        "word_type": "adjective",
+        "proto_tag": "BORDÉLIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "GRUNGE": {
+        "word_type": "adjective",
+        "proto_tag": "BORDÉLIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "SOUILLON": {
+        "word_type": "noun",
+        "proto_tag": "BORDÉLIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "JUVÉNILE": {
+        "word_type": "adjective",
+        "proto_tag": "JUVÉNILE",
+        "proto_tag_type": "adjective"
+    },
+    "GAMIN": {
+        "word_type": "noun",
+        "proto_tag": "JUVÉNILE",
+        "proto_tag_type": "adjective"
+    },
+    "ADOLESCENT": {
+        "word_type": "noun",
+        "proto_tag": "JUVÉNILE",
+        "proto_tag_type": "adjective"
+    },
+    "BÉBÉ": {
+        "word_type": "noun",
+        "proto_tag": "JUVÉNILE",
+        "proto_tag_type": "adjective"
+    },
+    "ADO": {
+        "word_type": "noun",
+        "proto_tag": "JUVÉNILE",
+        "proto_tag_type": "adjective"
+    },
+    "ENFANT": {
+        "word_type": "noun",
+        "proto_tag": "JUVÉNILE",
+        "proto_tag_type": "adjective"
+    },
+    "IMMATURE": {
+        "word_type": "adjective",
+        "proto_tag": "JUVÉNILE",
+        "proto_tag_type": "adjective"
+    },
+    "NOURRISSON": {
+        "word_type": "noun",
+        "proto_tag": "JUVÉNILE",
+        "proto_tag_type": "adjective"
+    },
+    "BAMBIN": {
+        "word_type": "noun",
+        "proto_tag": "JUVÉNILE",
+        "proto_tag_type": "adjective"
+    },
+    "JEUNE": {
+        "word_type": "adjective",
+        "proto_tag": "JUVÉNILE",
+        "proto_tag_type": "adjective"
+    },
+    "JEUNE D'ESPRIT": {
+        "word_type": "adjective",
+        "proto_tag": "JUVÉNILE",
+        "proto_tag_type": "adjective"
+    },
+    "MATURE": {
+        "word_type": "adjective",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "ADULTE": {
+        "word_type": "noun",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "ÂGÉ": {
+        "word_type": "adjective",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "SANS ÂGE": {
+        "word_type": "adjective",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "ANTIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "ARCHAÏQUE": {
+        "word_type": "adjective",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "RELIQUE": {
+        "word_type": "noun",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "HOMME DES CAVERNES": {
+        "word_type": "noun",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "ANCIEN": {
+        "word_type": "noun",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "FOSSILE": {
+        "word_type": "noun",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "MAMIE": {
+        "word_type": "noun",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "PAPI": {
+        "word_type": "noun",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "GRAND-PARENT": {
+        "word_type": "noun",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "HISTORIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "IMMORTEL": {
+        "word_type": "noun",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "NÉANDERTAL": {
+        "word_type": "noun",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "VIEUX": {
+        "word_type": "adjective",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "VIEILLE ÂME": {
+        "word_type": "noun",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "D'ANTAN": {
+        "word_type": "adjective",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "VIEUX JEU": {
+        "word_type": "adjective",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "DÉCONNECTÉ DE TOUT": {
+        "word_type": "adjective",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "SENIOR": {
+        "word_type": "noun",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "RETRAITÉ": {
+        "word_type": "noun",
+        "proto_tag": "MATURE",
+        "proto_tag_type": "adjective"
+    },
+    "TIMIDE": {
+        "word_type": "noun",
+        "proto_tag": "TIMIDE",
+        "proto_tag_type": "noun"
+    },
+    "CALME": {
+        "word_type": "adjective",
+        "proto_tag": "TIMIDE",
+        "proto_tag_type": "noun"
+    },
+    "RÉSERVÉ": {
+        "word_type": "adjective",
+        "proto_tag": "TIMIDE",
+        "proto_tag_type": "noun"
+    },
+    "INVISIBLE": {
+        "word_type": "adjective",
+        "proto_tag": "TIMIDE",
+        "proto_tag_type": "noun"
+    },
+    "SILENCIEUX": {
+        "word_type": "adjective",
+        "proto_tag": "TIMIDE",
+        "proto_tag_type": "noun"
+    },
+    "DRÔLE": {
+        "word_type": "adjective",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "CLOWN": {
+        "word_type": "noun",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "FARCEUR": {
+        "word_type": "noun",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "FILOU": {
+        "word_type": "noun",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "BLAGUEUR": {
+        "word_type": "noun",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "ROI DU KITSCH": {
+        "word_type": "noun",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "KITSCH": {
+        "word_type": "adjective",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "GUIGNOL": {
+        "word_type": "noun",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "LOUFOQUE": {
+        "word_type": "adjective",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "FOUFOU": {
+        "word_type": "adjective",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "INSOLENT": {
+        "word_type": "adjective",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "ROI DE LA VANNE": {
+        "word_type": "noun",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "NARQUOIS": {
+        "word_type": "adjective",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "SARCASTIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "AMUSANT": {
+        "word_type": "adjective",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "HUMORISTE": {
+        "word_type": "noun",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "COMIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "HILARANT": {
+        "word_type": "adjective",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "MÈME": {
+        "word_type": "noun",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "GRANDE BOUCHE": {
+        "word_type": "noun",
+        "proto_tag": "DRÔLE",
+        "proto_tag_type": "adjective"
+    },
+    "SÉRIEUX": {
+        "word_type": "adjective",
+        "proto_tag": "SÉRIEUX",
+        "proto_tag_type": "adjective"
+    },
+    "TRÈS PRO": {
+        "word_type": "adjective",
+        "proto_tag": "SÉRIEUX",
+        "proto_tag_type": "adjective"
+    },
+    "ANALYTIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "SÉRIEUX",
+        "proto_tag_type": "adjective"
+    },
+    "ATTENTIF": {
+        "word_type": "adjective",
+        "proto_tag": "SÉRIEUX",
+        "proto_tag_type": "adjective"
+    },
+    "PROFESSIONNEL": {
+        "word_type": "adjective",
+        "proto_tag": "SÉRIEUX",
+        "proto_tag_type": "adjective"
+    },
+    "REQUIN DES AFFAIRES": {
+        "word_type": "noun",
+        "proto_tag": "SÉRIEUX",
+        "proto_tag_type": "adjective"
+    },
+    "GUINDÉ": {
+        "word_type": "adjective",
+        "proto_tag": "SÉRIEUX",
+        "proto_tag_type": "adjective"
+    },
+    "À CHEVAL SUR LES RÈGLES": {
+        "word_type": "adjective",
+        "proto_tag": "SÉRIEUX",
+        "proto_tag_type": "adjective"
+    },
+    "FORMEL": {
+        "word_type": "adjective",
+        "proto_tag": "SÉRIEUX",
+        "proto_tag_type": "adjective"
+    },
+    "RABAT-JOIE": {
+        "word_type": "noun",
+        "proto_tag": "SÉRIEUX",
+        "proto_tag_type": "adjective"
+    },
+    "PERSPICACE": {
+        "word_type": "adjective",
+        "proto_tag": "PERSPICACE",
+        "proto_tag_type": "adjective"
+    },
+    "UNIVERSITAIRE": {
+        "word_type": "noun",
+        "proto_tag": "PERSPICACE",
+        "proto_tag_type": "adjective"
+    },
+    "CONSEILLER": {
+        "word_type": "noun",
+        "proto_tag": "PERSPICACE",
+        "proto_tag_type": "adjective"
+    },
+    "RAT DE BIBLIOTHÈQUE": {
+        "word_type": "noun",
+        "proto_tag": "PERSPICACE",
+        "proto_tag_type": "adjective"
+    },
+    "CÉRÉBRAL": {
+        "word_type": "adjective",
+        "proto_tag": "PERSPICACE",
+        "proto_tag_type": "adjective"
+    },
+    "MALIN": {
+        "word_type": "adjective",
+        "proto_tag": "PERSPICACE",
+        "proto_tag_type": "adjective"
+    },
+    "RUSÉ": {
+        "word_type": "adjective",
+        "proto_tag": "PERSPICACE",
+        "proto_tag_type": "adjective"
+    },
+    "SAGE": {
+        "word_type": "adjective",
+        "proto_tag": "PERSPICACE",
+        "proto_tag_type": "adjective"
+    },
+    "GÉNIE": {
+        "word_type": "noun",
+        "proto_tag": "PERSPICACE",
+        "proto_tag_type": "adjective"
+    },
+    "INTELLECTUEL": {
+        "word_type": "noun",
+        "proto_tag": "PERSPICACE",
+        "proto_tag_type": "adjective"
+    },
+    "JE-SAIS-TOUT": {
+        "word_type": "noun",
+        "proto_tag": "PERSPICACE",
+        "proto_tag_type": "adjective"
+    },
+    "CERVEAU": {
+        "word_type": "noun",
+        "proto_tag": "PERSPICACE",
+        "proto_tag_type": "adjective"
+    },
+    "PHILOSOPHE": {
+        "word_type": "noun",
+        "proto_tag": "PERSPICACE",
+        "proto_tag_type": "adjective"
+    },
+    "ÉRUDIT": {
+        "word_type": "adjective",
+        "proto_tag": "PERSPICACE",
+        "proto_tag_type": "adjective"
+    },
+    "BÊTE": {
+        "word_type": "adjective",
+        "proto_tag": "BÊTE",
+        "proto_tag_type": "adjective"
+    },
+    "GODICHE": {
+        "word_type": "adjective",
+        "proto_tag": "BÊTE",
+        "proto_tag_type": "adjective"
+    },
+    "TÊTE DE LINOTTE": {
+        "word_type": "noun",
+        "proto_tag": "BÊTE",
+        "proto_tag_type": "adjective"
+    },
+    "ÉPARPILLÉ": {
+        "word_type": "adjective",
+        "proto_tag": "BÊTE",
+        "proto_tag_type": "adjective"
+    },
+    "GAFFE": {
+        "word_type": "noun",
+        "proto_tag": "BÊTE",
+        "proto_tag_type": "adjective"
+    },
+    "BUTÉ": {
+        "word_type": "adjective",
+        "proto_tag": "BÊTE",
+        "proto_tag_type": "adjective"
+    },
+    "SANS CERVELLE": {
+        "word_type": "adjective",
+        "proto_tag": "BÊTE",
+        "proto_tag_type": "adjective"
+    },
+    "EMPOTÉ": {
+        "word_type": "noun",
+        "proto_tag": "BÊTE",
+        "proto_tag_type": "adjective"
+    },
+    "GAFFEUR": {
+        "word_type": "noun",
+        "proto_tag": "BÊTE",
+        "proto_tag_type": "adjective"
+    },
+    "MAINS EN BEURRE": {
+        "word_type": "noun",
+        "proto_tag": "BÊTE",
+        "proto_tag_type": "adjective"
+    },
+    "À CÔTÉ DE LA PLAQUE": {
+        "word_type": "adjective",
+        "proto_tag": "BÊTE",
+        "proto_tag_type": "adjective"
+    },
+    "MALADROIT": {
+        "word_type": "adjective",
+        "proto_tag": "BÊTE",
+        "proto_tag_type": "adjective"
+    },
+    "ANDOUILLE": {
+        "word_type": "noun",
+        "proto_tag": "BÊTE",
+        "proto_tag_type": "adjective"
+    },
+    "NIGAUD": {
+        "word_type": "noun",
+        "proto_tag": "BÊTE",
+        "proto_tag_type": "adjective"
+    },
+    "NOUNOUILLE": {
+        "word_type": "noun",
+        "proto_tag": "BÊTE",
+        "proto_tag_type": "adjective"
+    },
+    "IDIOT": {
+        "word_type": "noun",
+        "proto_tag": "BÊTE",
+        "proto_tag_type": "adjective"
+    },
+    "MALHABILE": {
+        "word_type": "adjective",
+        "proto_tag": "BÊTE",
+        "proto_tag_type": "adjective"
+    },
+    "INCONSCIENT": {
+        "word_type": "adjective",
+        "proto_tag": "BÊTE",
+        "proto_tag_type": "adjective"
+    },
+    "FLEMMARD": {
+        "word_type": "adjective",
+        "proto_tag": "FLEMMARD",
+        "proto_tag_type": "adjective"
+    },
+    "TIRE-AU-FLANC": {
+        "word_type": "noun",
+        "proto_tag": "FLEMMARD",
+        "proto_tag_type": "adjective"
+    },
+    "LARVE": {
+        "word_type": "noun",
+        "proto_tag": "FLEMMARD",
+        "proto_tag_type": "adjective"
+    },
+    "INFATIGABLE": {
+        "word_type": "adjective",
+        "proto_tag": "INFATIGABLE",
+        "proto_tag_type": "adjective"
+    },
+    "BOSSEUR": {
+        "word_type": "noun",
+        "proto_tag": "INFATIGABLE",
+        "proto_tag_type": "adjective"
+    },
+    "TRAVAILLEUR": {
+        "word_type": "noun",
+        "proto_tag": "INFATIGABLE",
+        "proto_tag_type": "adjective"
+    },
+    "AMBITIEUX": {
+        "word_type": "adjective",
+        "proto_tag": "INFATIGABLE",
+        "proto_tag_type": "adjective"
+    },
+    "BOURREAU DE TRAVAIL": {
+        "word_type": "noun",
+        "proto_tag": "INFATIGABLE",
+        "proto_tag_type": "adjective"
+    },
+    "SYMPA": {
+        "word_type": "adjective",
+        "proto_tag": "SYMPA",
+        "proto_tag_type": "adjective"
+    },
+    "AFFECTUEUX": {
+        "word_type": "adjective",
+        "proto_tag": "SYMPA",
+        "proto_tag_type": "adjective"
+    },
+    "CHARISMATIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "SYMPA",
+        "proto_tag_type": "adjective"
+    },
+    "CHARMEUR": {
+        "word_type": "noun",
+        "proto_tag": "SYMPA",
+        "proto_tag_type": "adjective"
+    },
+    "CHARMANT": {
+        "word_type": "adjective",
+        "proto_tag": "SYMPA",
+        "proto_tag_type": "adjective"
+    },
+    "JOVIAL": {
+        "word_type": "adjective",
+        "proto_tag": "SYMPA",
+        "proto_tag_type": "adjective"
+    },
+    "COMPAGNON": {
+        "word_type": "noun",
+        "proto_tag": "SYMPA",
+        "proto_tag_type": "adjective"
+    },
+    "AMI": {
+        "word_type": "noun",
+        "proto_tag": "SYMPA",
+        "proto_tag_type": "adjective"
+    },
+    "GENTIL": {
+        "word_type": "adjective",
+        "proto_tag": "SYMPA",
+        "proto_tag_type": "adjective"
+    },
+    "ATTACHANT": {
+        "word_type": "adjective",
+        "proto_tag": "SYMPA",
+        "proto_tag_type": "adjective"
+    },
+    "POTE": {
+        "word_type": "noun",
+        "proto_tag": "SYMPA",
+        "proto_tag_type": "adjective"
+    },
+    "PERSONNE SOCIABLE": {
+        "word_type": "noun",
+        "proto_tag": "SYMPA",
+        "proto_tag_type": "adjective"
+    },
+    "PLATONIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "SYMPA",
+        "proto_tag_type": "adjective"
+    },
+    "JOUEUR": {
+        "word_type": "adjective",
+        "proto_tag": "SYMPA",
+        "proto_tag_type": "adjective"
+    },
+    "AGRÉABLE": {
+        "word_type": "adjective",
+        "proto_tag": "SYMPA",
+        "proto_tag_type": "adjective"
+    },
+    "FANTASQUE": {
+        "word_type": "adjective",
+        "proto_tag": "SYMPA",
+        "proto_tag_type": "adjective"
+    },
+    "GROGNON": {
+        "word_type": "adjective",
+        "proto_tag": "GROGNON",
+        "proto_tag_type": "adjective"
+    },
+    "GRINCHEUX": {
+        "word_type": "noun",
+        "proto_tag": "GROGNON",
+        "proto_tag_type": "adjective"
+    },
+    "TÉNÉBREUX": {
+        "word_type": "adjective",
+        "proto_tag": "GROGNON",
+        "proto_tag_type": "adjective"
+    },
+    "ACARIÂTRE": {
+        "word_type": "adjective",
+        "proto_tag": "GROGNON",
+        "proto_tag_type": "adjective"
+    },
+    "BOUGON": {
+        "word_type": "adjective",
+        "proto_tag": "GROGNON",
+        "proto_tag_type": "adjective"
+    },
+    "LUNATIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "GROGNON",
+        "proto_tag_type": "adjective"
+    },
+    "SINISTRE": {
+        "word_type": "adjective",
+        "proto_tag": "GROGNON",
+        "proto_tag_type": "adjective"
+    },
+    "RÂLEUR": {
+        "word_type": "noun",
+        "proto_tag": "GROGNON",
+        "proto_tag_type": "adjective"
+    },
+    "BOURRU": {
+        "word_type": "adjective",
+        "proto_tag": "GROGNON",
+        "proto_tag_type": "adjective"
+    },
+    "EMO": {
+        "word_type": "adjective",
+        "proto_tag": "GROGNON",
+        "proto_tag_type": "adjective"
+    },
+    "ÉNERGUMÈNE": {
+        "word_type": "noun",
+        "proto_tag": "ÉNERGUMÈNE",
+        "proto_tag_type": "noun"
+    },
+    "EXCENTRIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "ÉNERGUMÈNE",
+        "proto_tag_type": "noun"
+    },
+    "PEU CONVENTIONNEL": {
+        "word_type": "adjective",
+        "proto_tag": "ÉNERGUMÈNE",
+        "proto_tag_type": "noun"
+    },
+    "ANTICONFORMISTE": {
+        "word_type": "adjective",
+        "proto_tag": "ÉNERGUMÈNE",
+        "proto_tag_type": "noun"
+    },
+    "DÉCALÉ": {
+        "word_type": "adjective",
+        "proto_tag": "ÉNERGUMÈNE",
+        "proto_tag_type": "noun"
+    },
+    "FARFELU": {
+        "word_type": "adjective",
+        "proto_tag": "ÉNERGUMÈNE",
+        "proto_tag_type": "noun"
+    },
+    "BIZARRE": {
+        "word_type": "adjective",
+        "proto_tag": "ÉNERGUMÈNE",
+        "proto_tag_type": "noun"
+    },
+    "PERSONNAGE LOUCHE": {
+        "word_type": "noun",
+        "proto_tag": "ÉNERGUMÈNE",
+        "proto_tag_type": "noun"
+    },
+    "MYSTÉRIEUX": {
+        "word_type": "adjective",
+        "proto_tag": "ÉNERGUMÈNE",
+        "proto_tag_type": "noun"
+    },
+    "COMPLEXE": {
+        "word_type": "adjective",
+        "proto_tag": "ÉNERGUMÈNE",
+        "proto_tag_type": "noun"
+    },
+    "COMPLIQUÉ": {
+        "word_type": "adjective",
+        "proto_tag": "ÉNERGUMÈNE",
+        "proto_tag_type": "noun"
+    },
+    "SIBYLLIN": {
+        "word_type": "adjective",
+        "proto_tag": "ÉNERGUMÈNE",
+        "proto_tag_type": "noun"
+    },
+    "ÉNIGME": {
+        "word_type": "noun",
+        "proto_tag": "ÉNERGUMÈNE",
+        "proto_tag_type": "noun"
+    },
+    "ÉNIGMATIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "ÉNERGUMÈNE",
+        "proto_tag_type": "noun"
+    },
+    "INDESCRIPTIBLE": {
+        "word_type": "adjective",
+        "proto_tag": "ÉNERGUMÈNE",
+        "proto_tag_type": "noun"
+    },
+    "INCOMPRIS": {
+        "word_type": "adjective",
+        "proto_tag": "ÉNERGUMÈNE",
+        "proto_tag_type": "noun"
+    },
+    "MYSTÈRE": {
+        "word_type": "noun",
+        "proto_tag": "ÉNERGUMÈNE",
+        "proto_tag_type": "noun"
+    },
+    "REBELLE": {
+        "word_type": "noun",
+        "proto_tag": "ÉNERGUMÈNE",
+        "proto_tag_type": "noun"
+    },
+    "INDOCILE": {
+        "word_type": "adjective",
+        "proto_tag": "ÉNERGUMÈNE",
+        "proto_tag_type": "noun"
+    },
+    "M'AS-TU-VU": {
+        "word_type": "noun",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "CABOTIN": {
+        "word_type": "noun",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "EXHIBITIONNISTE": {
+        "word_type": "noun",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "AIMANT À REGARDS": {
+        "word_type": "noun",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "EN MANQUE D'ATTENTION": {
+        "word_type": "adjective",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "BAVARD": {
+        "word_type": "adjective",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "DIVA": {
+        "word_type": "noun",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "REINE DU DRAME": {
+        "word_type": "noun",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "THÉÂTRAL": {
+        "word_type": "adjective",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "À DÉCOUVERT": {
+        "word_type": "adjective",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "EXCESSIF": {
+        "word_type": "adjective",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "FLAMBOYANT": {
+        "word_type": "adjective",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "COMMÈRE": {
+        "word_type": "noun",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "RENTRE-DEDANS": {
+        "word_type": "adjective",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "GRANDE GUEULE": {
+        "word_type": "noun",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "MÉLODRAMATIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "NU": {
+        "word_type": "adjective",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "BEAU PARLEUR": {
+        "word_type": "noun",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "EXPANSIF": {
+        "word_type": "adjective",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "PROVOCANT": {
+        "word_type": "adjective",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "BRUYANT": {
+        "word_type": "adjective",
+        "proto_tag": "M'AS-TU-VU",
+        "proto_tag_type": "noun"
+    },
+    "INTRÉPIDE": {
+        "word_type": "adjective",
+        "proto_tag": "INTRÉPIDE",
+        "proto_tag_type": "adjective"
+    },
+    "COMBATTANT": {
+        "word_type": "noun",
+        "proto_tag": "INTRÉPIDE",
+        "proto_tag_type": "adjective"
+    },
+    "TÉMÉRAIRE": {
+        "word_type": "adjective",
+        "proto_tag": "INTRÉPIDE",
+        "proto_tag_type": "adjective"
+    },
+    "POULE MOUILLÉE": {
+        "word_type": "noun",
+        "proto_tag": "POULE MOUILLÉE",
+        "proto_tag_type": "noun"
+    },
+    "FROUSSARD": {
+        "word_type": "noun",
+        "proto_tag": "POULE MOUILLÉE",
+        "proto_tag_type": "noun"
+    },
+    "SÛR DE SOI": {
+        "word_type": "adjective",
+        "proto_tag": "SÛR DE SOI",
+        "proto_tag_type": "adjective"
+    },
+    "ARROGANT": {
+        "word_type": "adjective",
+        "proto_tag": "SÛR DE SOI",
+        "proto_tag_type": "adjective"
+    },
+    "AFFIRMÉ": {
+        "word_type": "adjective",
+        "proto_tag": "SÛR DE SOI",
+        "proto_tag_type": "adjective"
+    },
+    "VANTARD": {
+        "word_type": "noun",
+        "proto_tag": "SÛR DE SOI",
+        "proto_tag_type": "adjective"
+    },
+    "PRÉTENTIEUX": {
+        "word_type": "adjective",
+        "proto_tag": "SÛR DE SOI",
+        "proto_tag_type": "adjective"
+    },
+    "NOMBRILISTE": {
+        "word_type": "noun",
+        "proto_tag": "SÛR DE SOI",
+        "proto_tag_type": "adjective"
+    },
+    "TÊTU": {
+        "word_type": "adjective",
+        "proto_tag": "SÛR DE SOI",
+        "proto_tag_type": "adjective"
+    },
+    "TROP SÛR DE SOI": {
+        "word_type": "adjective",
+        "proto_tag": "SÛR DE SOI",
+        "proto_tag_type": "adjective"
+    },
+    "POMPEUX": {
+        "word_type": "adjective",
+        "proto_tag": "SÛR DE SOI",
+        "proto_tag_type": "adjective"
+    },
+    "FÉBRILE": {
+        "word_type": "adjective",
+        "proto_tag": "FÉBRILE",
+        "proto_tag_type": "adjective"
+    },
+    "NERVEUX": {
+        "word_type": "adjective",
+        "proto_tag": "FÉBRILE",
+        "proto_tag_type": "adjective"
+    },
+    "PAQUET D'ANGOISSE": {
+        "word_type": "noun",
+        "proto_tag": "FÉBRILE",
+        "proto_tag_type": "adjective"
+    },
+    "ÉPAVE NERVEUSE": {
+        "word_type": "noun",
+        "proto_tag": "FÉBRILE",
+        "proto_tag_type": "adjective"
+    },
+    "NÉVROSÉ": {
+        "word_type": "adjective",
+        "proto_tag": "FÉBRILE",
+        "proto_tag_type": "adjective"
+    },
+    "MALMENÉ": {
+        "word_type": "adjective",
+        "proto_tag": "FÉBRILE",
+        "proto_tag_type": "adjective"
+    },
+    "DÉPASSÉ": {
+        "word_type": "adjective",
+        "proto_tag": "FÉBRILE",
+        "proto_tag_type": "adjective"
+    },
+    "PARANO": {
+        "word_type": "adjective",
+        "proto_tag": "FÉBRILE",
+        "proto_tag_type": "adjective"
+    },
+    "STRESSÉ": {
+        "word_type": "adjective",
+        "proto_tag": "FÉBRILE",
+        "proto_tag_type": "adjective"
+    },
+    "AU BORD DU BURN-OUT": {
+        "word_type": "adjective",
+        "proto_tag": "FÉBRILE",
+        "proto_tag_type": "adjective"
+    },
+    "CRÉATIF": {
+        "word_type": "adjective",
+        "proto_tag": "CRÉATIF",
+        "proto_tag_type": "adjective"
+    },
+    "ARTISTE": {
+        "word_type": "noun",
+        "proto_tag": "CRÉATIF",
+        "proto_tag_type": "adjective"
+    },
+    "ARTISTIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "CRÉATIF",
+        "proto_tag_type": "adjective"
+    },
+    "BEATNIK": {
+        "word_type": "noun",
+        "proto_tag": "CRÉATIF",
+        "proto_tag_type": "adjective"
+    },
+    "STYLISTE": {
+        "word_type": "noun",
+        "proto_tag": "CRÉATIF",
+        "proto_tag_type": "adjective"
+    },
+    "RÊVEUR": {
+        "word_type": "noun",
+        "proto_tag": "CRÉATIF",
+        "proto_tag_type": "adjective"
+    },
+    "INVENTIF": {
+        "word_type": "adjective",
+        "proto_tag": "CRÉATIF",
+        "proto_tag_type": "adjective"
+    },
+    "CINÉPHILE": {
+        "word_type": "noun",
+        "proto_tag": "CRÉATIF",
+        "proto_tag_type": "adjective"
+    },
+    "MÉLOMANE": {
+        "word_type": "noun",
+        "proto_tag": "CRÉATIF",
+        "proto_tag_type": "adjective"
+    },
+    "MUSICAL": {
+        "word_type": "adjective",
+        "proto_tag": "CRÉATIF",
+        "proto_tag_type": "adjective"
+    },
+    "MUSICIEN": {
+        "word_type": "noun",
+        "proto_tag": "CRÉATIF",
+        "proto_tag_type": "adjective"
+    },
+    "BÊTE DE SCÈNE": {
+        "word_type": "noun",
+        "proto_tag": "CRÉATIF",
+        "proto_tag_type": "adjective"
+    },
+    "POÈTE": {
+        "word_type": "noun",
+        "proto_tag": "CRÉATIF",
+        "proto_tag_type": "adjective"
+    },
+    "POÉTIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "CRÉATIF",
+        "proto_tag_type": "adjective"
+    },
+    "ABSENT": {
+        "word_type": "adjective",
+        "proto_tag": "ABSENT",
+        "proto_tag_type": "adjective"
+    },
+    "DISTRAIT": {
+        "word_type": "adjective",
+        "proto_tag": "DISTRAIT",
+        "proto_tag_type": "adjective"
+    },
+    "ACCIDENTEL": {
+        "word_type": "adjective",
+        "proto_tag": "ACCIDENTEL",
+        "proto_tag_type": "adjective"
+    },
+    "PRÉCIS": {
+        "word_type": "adjective",
+        "proto_tag": "PRÉCIS",
+        "proto_tag_type": "adjective"
+    },
+    "ACROBATIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "ACROBATIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "ACTIVISTE": {
+        "word_type": "noun",
+        "proto_tag": "ACTIVISTE",
+        "proto_tag_type": "noun"
+    },
+    "ACTEUR": {
+        "word_type": "noun",
+        "proto_tag": "ACTEUR",
+        "proto_tag_type": "noun"
+    },
+    "RÉGLABLE": {
+        "word_type": "adjective",
+        "proto_tag": "RÉGLABLE",
+        "proto_tag_type": "adjective"
+    },
+    "ADMINISTRATEUR": {
+        "word_type": "noun",
+        "proto_tag": "ADMINISTRATEUR",
+        "proto_tag_type": "noun"
+    },
+    "À LA DÉRIVE": {
+        "word_type": "adjective",
+        "proto_tag": "À LA DÉRIVE",
+        "proto_tag_type": "adjective"
+    },
+    "AVENTURIER": {
+        "word_type": "noun",
+        "proto_tag": "AVENTURIER",
+        "proto_tag_type": "noun"
+    },
+    "AVENTUREUX": {
+        "word_type": "adjective",
+        "proto_tag": "AVENTUREUX",
+        "proto_tag_type": "adjective"
+    },
+    "AÉRIEN": {
+        "word_type": "adjective",
+        "proto_tag": "AÉRIEN",
+        "proto_tag_type": "adjective"
+    },
+    "MANIÉRÉ": {
+        "word_type": "adjective",
+        "proto_tag": "MANIÉRÉ",
+        "proto_tag_type": "adjective"
+    },
+    "AGILE": {
+        "word_type": "adjective",
+        "proto_tag": "AGILE",
+        "proto_tag_type": "adjective"
+    },
+    "CONCILIANT": {
+        "word_type": "adjective",
+        "proto_tag": "CONCILIANT",
+        "proto_tag_type": "adjective"
+    },
+    "IA": {
+        "word_type": "noun",
+        "proto_tag": "IA",
+        "proto_tag_type": "noun"
+    },
+    "ALERTE": {
+        "word_type": "adjective",
+        "proto_tag": "ALERTE",
+        "proto_tag_type": "adjective"
+    },
+    "ALLERGIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "ALLERGIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "ALTER EGO": {
+        "word_type": "noun",
+        "proto_tag": "ALTER EGO",
+        "proto_tag_type": "noun"
+    },
+    "ALTERNATIF": {
+        "word_type": "adjective",
+        "proto_tag": "ALTERNATIF",
+        "proto_tag_type": "adjective"
+    },
+    "CHIRURGIEN AMATEUR": {
+        "word_type": "noun",
+        "proto_tag": "CHIRURGIEN AMATEUR",
+        "proto_tag_type": "noun"
+    },
+    "AMAZONE": {
+        "word_type": "noun",
+        "proto_tag": "AMAZONE",
+        "proto_tag_type": "noun"
+    },
+    "AMNÉSIQUE": {
+        "word_type": "noun",
+        "proto_tag": "AMNÉSIQUE",
+        "proto_tag_type": "noun"
+    },
+    "ANARCHISTE": {
+        "word_type": "noun",
+        "proto_tag": "ANARCHISTE",
+        "proto_tag_type": "noun"
+    },
+    "ANGE": {
+        "word_type": "noun",
+        "proto_tag": "ANGE",
+        "proto_tag_type": "noun"
+    },
+    "ANGÉLIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "ANGÉLIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "AMI DES BÊTES": {
+        "word_type": "noun",
+        "proto_tag": "AMI DES BÊTES",
+        "proto_tag_type": "noun"
+    },
+    "APATHIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "APATHIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "AQUATIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "AQUATIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "ARISTOCRATE": {
+        "word_type": "noun",
+        "proto_tag": "ARISTOCRATE",
+        "proto_tag_type": "noun"
+    },
+    "DÉTECTIVE DE CANAPÉ": {
+        "word_type": "noun",
+        "proto_tag": "DÉTECTIVE DE CANAPÉ",
+        "proto_tag_type": "noun"
+    },
+    "ARMÉ": {
+        "word_type": "adjective",
+        "proto_tag": "ARMÉ",
+        "proto_tag_type": "adjective"
+    },
+    "PARFUMÉ": {
+        "word_type": "adjective",
+        "proto_tag": "PARFUMÉ",
+        "proto_tag_type": "adjective"
+    },
+    "AMATEUR D'ART": {
+        "word_type": "noun",
+        "proto_tag": "AMATEUR D'ART",
+        "proto_tag_type": "noun"
+    },
+    "ARTIFICIEL": {
+        "word_type": "adjective",
+        "proto_tag": "ARTIFICIEL",
+        "proto_tag_type": "adjective"
+    },
+    "ATHLÈTE": {
+        "word_type": "noun",
+        "proto_tag": "ATHLÈTE",
+        "proto_tag_type": "noun"
+    },
+    "ATHLÉTIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "ATHLÉTIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "ATTRACTION": {
+        "word_type": "noun",
+        "proto_tag": "ATTRACTION",
+        "proto_tag_type": "noun"
+    },
+    "TATA": {
+        "word_type": "noun",
+        "proto_tag": "TATA",
+        "proto_tag_type": "noun"
+    },
+    "CINÉASTE": {
+        "word_type": "noun",
+        "proto_tag": "CINÉASTE",
+        "proto_tag_type": "noun"
+    },
+    "AUTEUR": {
+        "word_type": "noun",
+        "proto_tag": "AUTEUR",
+        "proto_tag_type": "noun"
+    },
+    "JUSTICIER": {
+        "word_type": "noun",
+        "proto_tag": "JUSTICIER",
+        "proto_tag_type": "noun"
+    },
+    "PRIMÉ": {
+        "word_type": "adjective",
+        "proto_tag": "PRIMÉ",
+        "proto_tag_type": "adjective"
+    },
+    "AFFREUSEMENT BON": {
+        "word_type": "adjective",
+        "proto_tag": "AFFREUSEMENT BON",
+        "proto_tag_type": "adjective"
+    },
+    "GÊNANT": {
+        "word_type": "adjective",
+        "proto_tag": "GÊNANT",
+        "proto_tag_type": "adjective"
+    },
+    "BAGAGE": {
+        "word_type": "noun",
+        "proto_tag": "BAGAGE",
+        "proto_tag_type": "noun"
+    },
+    "BOULET": {
+        "word_type": "noun",
+        "proto_tag": "BOULET",
+        "proto_tag_type": "noun"
+    },
+    "BOULE DE LUMIÈRE": {
+        "word_type": "noun",
+        "proto_tag": "BOULE DE LUMIÈRE",
+        "proto_tag_type": "noun"
+    },
+    "BONNE AFFAIRE": {
+        "word_type": "noun",
+        "proto_tag": "BONNE AFFAIRE",
+        "proto_tag_type": "noun"
+    },
+    "CHASSEUR DE PROMOS": {
+        "word_type": "noun",
+        "proto_tag": "CHASSEUR DE PROMOS",
+        "proto_tag_type": "noun"
+    },
+    "GLANDEUR DE PLAGE": {
+        "word_type": "noun",
+        "proto_tag": "GLANDEUR DE PLAGE",
+        "proto_tag_type": "noun"
+    },
+    "BÊTE FÉROCE": {
+        "word_type": "noun",
+        "proto_tag": "BÊTE FÉROCE",
+        "proto_tag_type": "noun"
+    },
+    "MAGNIFIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "MAGNIFIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "DÉBUTANT": {
+        "word_type": "noun",
+        "proto_tag": "DÉBUTANT",
+        "proto_tag_type": "noun"
+    },
+    "CROYANT": {
+        "word_type": "noun",
+        "proto_tag": "CROYANT",
+        "proto_tag_type": "noun"
+    },
+    "BIEN-AIMÉ": {
+        "word_type": "adjective",
+        "proto_tag": "BIEN-AIMÉ",
+        "proto_tag_type": "adjective"
+    },
+    "DOUX-AMER": {
+        "word_type": "adjective",
+        "proto_tag": "DOUX-AMER",
+        "proto_tag_type": "adjective"
+    },
+    "INVERSÉ": {
+        "word_type": "adjective",
+        "proto_tag": "INVERSÉ",
+        "proto_tag_type": "adjective"
+    },
+    "DÉCOLORÉ": {
+        "word_type": "adjective",
+        "proto_tag": "DÉCOLORÉ",
+        "proto_tag_type": "adjective"
+    },
+    "AVEUGLÉ": {
+        "word_type": "adjective",
+        "proto_tag": "AVEUGLÉ",
+        "proto_tag_type": "adjective"
+    },
+    "TÊTE BLONDE": {
+        "word_type": "noun",
+        "proto_tag": "TÊTE BLONDE",
+        "proto_tag_type": "noun"
+    },
+    "SANGLANT": {
+        "word_type": "adjective",
+        "proto_tag": "SANGLANT",
+        "proto_tag_type": "adjective"
+    },
+    "EN PLEINE ÉCLOSION": {
+        "word_type": "adjective",
+        "proto_tag": "EN PLEINE ÉCLOSION",
+        "proto_tag_type": "adjective"
+    },
+    "BLEU": {
+        "word_type": "adjective",
+        "proto_tag": "BLEU",
+        "proto_tag_type": "adjective"
+    },
+    "OUVRIER": {
+        "word_type": "adjective",
+        "proto_tag": "OUVRIER",
+        "proto_tag_type": "adjective"
+    },
+    "DIRECT": {
+        "word_type": "adjective",
+        "proto_tag": "DIRECT",
+        "proto_tag_type": "adjective"
+    },
+    "FLOU": {
+        "word_type": "adjective",
+        "proto_tag": "FLOU",
+        "proto_tag_type": "adjective"
+    },
+    "CULOTTÉ": {
+        "word_type": "adjective",
+        "proto_tag": "CULOTTÉ",
+        "proto_tag_type": "adjective"
+    },
+    "BLASÉ": {
+        "word_type": "adjective",
+        "proto_tag": "BLASÉ",
+        "proto_tag_type": "adjective"
+    },
+    "AUTORITAIRE": {
+        "word_type": "adjective",
+        "proto_tag": "AUTORITAIRE",
+        "proto_tag_type": "adjective"
+    },
+    "PETIT CHEF": {
+        "word_type": "noun",
+        "proto_tag": "PETIT CHEF",
+        "proto_tag_type": "noun"
+    },
+    "JOUEUR DE BOWLING": {
+        "word_type": "noun",
+        "proto_tag": "JOUEUR DE BOWLING",
+        "proto_tag_type": "noun"
+    },
+    "BARAQUÉ": {
+        "word_type": "adjective",
+        "proto_tag": "BARAQUÉ",
+        "proto_tag_type": "adjective"
+    },
+    "PETIT DÉJEUNER": {
+        "word_type": "noun",
+        "proto_tag": "PETIT DÉJEUNER",
+        "proto_tag_type": "noun"
+    },
+    "BOUFFÉE D'AIR FRAIS": {
+        "word_type": "noun",
+        "proto_tag": "BOUFFÉE D'AIR FRAIS",
+        "proto_tag_type": "noun"
+    },
+    "LÉGER": {
+        "word_type": "adjective",
+        "proto_tag": "LÉGER",
+        "proto_tag_type": "adjective"
+    },
+    "JEUNE MARIÉE": {
+        "word_type": "noun",
+        "proto_tag": "JEUNE MARIÉE",
+        "proto_tag_type": "noun"
+    },
+    "BRIÈVEMENT CÉLÈBRE": {
+        "word_type": "adjective",
+        "proto_tag": "BRIÈVEMENT CÉLÈBRE",
+        "proto_tag_type": "adjective"
+    },
+    "LUMINEUX": {
+        "word_type": "adjective",
+        "proto_tag": "LUMINEUX",
+        "proto_tag_type": "adjective"
+    },
+    "VIVIFIANT": {
+        "word_type": "adjective",
+        "proto_tag": "VIVIFIANT",
+        "proto_tag_type": "adjective"
+    },
+    "BRITISH": {
+        "word_type": "adjective",
+        "proto_tag": "BRITISH",
+        "proto_tag_type": "adjective"
+    },
+    "TÊTE BRUNE": {
+        "word_type": "noun",
+        "proto_tag": "TÊTE BRUNE",
+        "proto_tag_type": "noun"
+    },
+    "EN HERBE": {
+        "word_type": "adjective",
+        "proto_tag": "EN HERBE",
+        "proto_tag_type": "adjective"
+    },
+    "BESTIOLE": {
+        "word_type": "noun",
+        "proto_tag": "BESTIOLE",
+        "proto_tag_type": "noun"
+    },
+    "NOURRITURE POUR INSECTES": {
+        "word_type": "noun",
+        "proto_tag": "NOURRITURE POUR INSECTES",
+        "proto_tag_type": "noun"
+    },
+    "BÂTISSEUR": {
+        "word_type": "noun",
+        "proto_tag": "BÂTISSEUR",
+        "proto_tag_type": "noun"
+    },
+    "OCCUPÉ": {
+        "word_type": "adjective",
+        "proto_tag": "OCCUPÉ",
+        "proto_tag_type": "adjective"
+    },
+    "BEURRÉ": {
+        "word_type": "adjective",
+        "proto_tag": "BEURRÉ",
+        "proto_tag_type": "adjective"
+    },
+    "RICANEUR": {
+        "word_type": "adjective",
+        "proto_tag": "RICANEUR",
+        "proto_tag_type": "adjective"
+    },
+    "APAISANT": {
+        "word_type": "adjective",
+        "proto_tag": "APAISANT",
+        "proto_tag_type": "adjective"
+    },
+    "CAMPEUR": {
+        "word_type": "noun",
+        "proto_tag": "CAMPEUR",
+        "proto_tag_type": "noun"
+    },
+    "CANNIBALE": {
+        "word_type": "noun",
+        "proto_tag": "CANNIBALE",
+        "proto_tag_type": "noun"
+    },
+    "CAPTIF": {
+        "word_type": "noun",
+        "proto_tag": "CAPTIF",
+        "proto_tag_type": "noun"
+    },
+    "BIENVEILLANT": {
+        "word_type": "adjective",
+        "proto_tag": "BIENVEILLANT",
+        "proto_tag_type": "adjective"
+    },
+    "CARNIVORE": {
+        "word_type": "noun",
+        "proto_tag": "CARNIVORE",
+        "proto_tag_type": "noun"
+    },
+    "DESSIN ANIMÉ": {
+        "word_type": "noun",
+        "proto_tag": "DESSIN ANIMÉ",
+        "proto_tag_type": "noun"
+    },
+    "ENTRAÎNANT": {
+        "word_type": "adjective",
+        "proto_tag": "ENTRAÎNANT",
+        "proto_tag_type": "adjective"
+    },
+    "CÉLÉBRITÉ": {
+        "word_type": "noun",
+        "proto_tag": "CÉLÉBRITÉ",
+        "proto_tag_type": "noun"
+    },
+    "CÉLESTE": {
+        "word_type": "adjective",
+        "proto_tag": "CÉLESTE",
+        "proto_tag_type": "adjective"
+    },
+    "EXIGEANT": {
+        "word_type": "adjective",
+        "proto_tag": "EXIGEANT",
+        "proto_tag_type": "adjective"
+    },
+    "CHAOTIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "CHAOTIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "BON MARCHÉ": {
+        "word_type": "adjective",
+        "proto_tag": "BON MARCHÉ",
+        "proto_tag_type": "adjective"
+    },
+    "RADIN": {
+        "word_type": "noun",
+        "proto_tag": "RADIN",
+        "proto_tag_type": "noun"
+    },
+    "CUISTOT": {
+        "word_type": "noun",
+        "proto_tag": "CUISTOT",
+        "proto_tag_type": "noun"
+    },
+    "CHIMIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "CHIMIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "CHÉRUBIN": {
+        "word_type": "noun",
+        "proto_tag": "CHÉRUBIN",
+        "proto_tag_type": "noun"
+    },
+    "SCULPTÉ": {
+        "word_type": "adjective",
+        "proto_tag": "SCULPTÉ",
+        "proto_tag_type": "adjective"
+    },
+    "ACCRO AU CHOCOLAT": {
+        "word_type": "noun",
+        "proto_tag": "ACCRO AU CHOCOLAT",
+        "proto_tag_type": "noun"
+    },
+    "ÉLU": {
+        "word_type": "noun",
+        "proto_tag": "ÉLU",
+        "proto_tag_type": "noun"
+    },
+    "MOITE": {
+        "word_type": "adjective",
+        "proto_tag": "MOITE",
+        "proto_tag_type": "adjective"
+    },
+    "GRANDE CLASSE": {
+        "word_type": "noun",
+        "proto_tag": "GRANDE CLASSE",
+        "proto_tag_type": "noun"
+    },
+    "GRAND CLASSIQUE": {
+        "word_type": "noun",
+        "proto_tag": "GRAND CLASSIQUE",
+        "proto_tag_type": "noun"
+    },
+    "CLASSIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "CLASSIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "CLASSE": {
+        "word_type": "adjective",
+        "proto_tag": "CLASSE",
+        "proto_tag_type": "adjective"
+    },
+    "PROPRE": {
+        "word_type": "adjective",
+        "proto_tag": "PROPRE",
+        "proto_tag_type": "adjective"
+    },
+    "COLLANT": {
+        "word_type": "adjective",
+        "proto_tag": "COLLANT",
+        "proto_tag_type": "adjective"
+    },
+    "COACH": {
+        "word_type": "noun",
+        "proto_tag": "COACH",
+        "proto_tag_type": "noun"
+    },
+    "COIFFEUR": {
+        "word_type": "noun",
+        "proto_tag": "COIFFEUR",
+        "proto_tag_type": "noun"
+    },
+    "FROID": {
+        "word_type": "adjective",
+        "proto_tag": "FROID",
+        "proto_tag_type": "adjective"
+    },
+    "COLLECTIONNEUR": {
+        "word_type": "noun",
+        "proto_tag": "COLLECTIONNEUR",
+        "proto_tag_type": "noun"
+    },
+    "JEUNE ÉTUDIANT": {
+        "word_type": "noun",
+        "proto_tag": "JEUNE ÉTUDIANT",
+        "proto_tag_type": "noun"
+    },
+    "CONFORTABLE": {
+        "word_type": "adjective",
+        "proto_tag": "CONFORTABLE",
+        "proto_tag_type": "adjective"
+    },
+    "DOUILLET": {
+        "word_type": "adjective",
+        "proto_tag": "DOUILLET",
+        "proto_tag_type": "adjective"
+    },
+    "ENGAGÉ": {
+        "word_type": "adjective",
+        "proto_tag": "ENGAGÉ",
+        "proto_tag_type": "adjective"
+    },
+    "BANLIEUSARD": {
+        "word_type": "noun",
+        "proto_tag": "BANLIEUSARD",
+        "proto_tag_type": "noun"
+    },
+    "CONFISERIE": {
+        "word_type": "noun",
+        "proto_tag": "CONFISERIE",
+        "proto_tag_type": "noun"
+    },
+    "CONFUS": {
+        "word_type": "adjective",
+        "proto_tag": "CONFUS",
+        "proto_tag_type": "adjective"
+    },
+    "DÉROUTANT": {
+        "word_type": "adjective",
+        "proto_tag": "DÉROUTANT",
+        "proto_tag_type": "adjective"
+    },
+    "BIEN INTRODUIT": {
+        "word_type": "adjective",
+        "proto_tag": "BIEN INTRODUIT",
+        "proto_tag_type": "adjective"
+    },
+    "FIN CONNAISSEUR": {
+        "word_type": "noun",
+        "proto_tag": "FIN CONNAISSEUR",
+        "proto_tag_type": "noun"
+    },
+    "RÉGULIER": {
+        "word_type": "adjective",
+        "proto_tag": "RÉGULIER",
+        "proto_tag_type": "adjective"
+    },
+    "CONTEMPORAIN": {
+        "word_type": "adjective",
+        "proto_tag": "CONTEMPORAIN",
+        "proto_tag_type": "adjective"
+    },
+    "CONTRASTÉ": {
+        "word_type": "adjective",
+        "proto_tag": "CONTRASTÉ",
+        "proto_tag_type": "adjective"
+    },
+    "CONTROVERSÉ": {
+        "word_type": "adjective",
+        "proto_tag": "CONTROVERSÉ",
+        "proto_tag_type": "adjective"
+    },
+    "PRATIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "PRATIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "COOKIE": {
+        "word_type": "noun",
+        "proto_tag": "COOKIE",
+        "proto_tag_type": "noun"
+    },
+    "COOL": {
+        "word_type": "adjective",
+        "proto_tag": "COOL",
+        "proto_tag_type": "adjective"
+    },
+    "MEC COOL": {
+        "word_type": "noun",
+        "proto_tag": "MEC COOL",
+        "proto_tag_type": "noun"
+    },
+    "CORPORATE": {
+        "word_type": "adjective",
+        "proto_tag": "CORPORATE",
+        "proto_tag_type": "adjective"
+    },
+    "CADAVRE": {
+        "word_type": "noun",
+        "proto_tag": "CADAVRE",
+        "proto_tag_type": "noun"
+    },
+    "CORRESPONDANT": {
+        "word_type": "noun",
+        "proto_tag": "CORRESPONDANT",
+        "proto_tag_type": "noun"
+    },
+    "COUNTRY": {
+        "word_type": "adjective",
+        "proto_tag": "COUNTRY",
+        "proto_tag_type": "adjective"
+    },
+    "CLANDESTIN": {
+        "word_type": "adjective",
+        "proto_tag": "CLANDESTIN",
+        "proto_tag_type": "adjective"
+    },
+    "ENVIEUX": {
+        "word_type": "adjective",
+        "proto_tag": "ENVIEUX",
+        "proto_tag_type": "adjective"
+    },
+    "COW-BOY": {
+        "word_type": "noun",
+        "proto_tag": "COW-BOY",
+        "proto_tag_type": "noun"
+    },
+    "ASTUCIEUX": {
+        "word_type": "adjective",
+        "proto_tag": "ASTUCIEUX",
+        "proto_tag_type": "adjective"
+    },
+    "VULGAIRE": {
+        "word_type": "adjective",
+        "proto_tag": "VULGAIRE",
+        "proto_tag_type": "adjective"
+    },
+    "EN MANQUE": {
+        "word_type": "adjective",
+        "proto_tag": "EN MANQUE",
+        "proto_tag_type": "adjective"
+    },
+    "CRÉMEUX": {
+        "word_type": "adjective",
+        "proto_tag": "CRÉMEUX",
+        "proto_tag_type": "adjective"
+    },
+    "PERVERS": {
+        "word_type": "noun",
+        "proto_tag": "PERVERS",
+        "proto_tag_type": "noun"
+    },
+    "FLIPPANT": {
+        "word_type": "adjective",
+        "proto_tag": "FLIPPANT",
+        "proto_tag_type": "adjective"
+    },
+    "CRIMINEL": {
+        "word_type": "noun",
+        "proto_tag": "CRIMINEL",
+        "proto_tag_type": "noun"
+    },
+    "EMBARRASSANT": {
+        "word_type": "adjective",
+        "proto_tag": "EMBARRASSANT",
+        "proto_tag_type": "adjective"
+    },
+    "CRITIQUE": {
+        "word_type": "noun",
+        "proto_tag": "CRITIQUE",
+        "proto_tag_type": "noun"
+    },
+    "DE TRAVERS": {
+        "word_type": "adjective",
+        "proto_tag": "DE TRAVERS",
+        "proto_tag_type": "adjective"
+    },
+    "RONCHON": {
+        "word_type": "adjective",
+        "proto_tag": "RONCHON",
+        "proto_tag_type": "adjective"
+    },
+    "RUDIMENTAIRE": {
+        "word_type": "adjective",
+        "proto_tag": "RUDIMENTAIRE",
+        "proto_tag_type": "adjective"
+    },
+    "CROQUANT": {
+        "word_type": "adjective",
+        "proto_tag": "CROQUANT",
+        "proto_tag_type": "adjective"
+    },
+    "PLEURNICHARD": {
+        "word_type": "noun",
+        "proto_tag": "PLEURNICHARD",
+        "proto_tag_type": "noun"
+    },
+    "CULINAIRE": {
+        "word_type": "adjective",
+        "proto_tag": "CULINAIRE",
+        "proto_tag_type": "adjective"
+    },
+    "ŒUVRE CULTE": {
+        "word_type": "noun",
+        "proto_tag": "ŒUVRE CULTE",
+        "proto_tag_type": "noun"
+    },
+    "CULTIVÉ": {
+        "word_type": "adjective",
+        "proto_tag": "CULTIVÉ",
+        "proto_tag_type": "adjective"
+    },
+    "ENCOMBRANT": {
+        "word_type": "adjective",
+        "proto_tag": "ENCOMBRANT",
+        "proto_tag_type": "adjective"
+    },
+    "CURIEUX": {
+        "word_type": "adjective",
+        "proto_tag": "CURIEUX",
+        "proto_tag_type": "adjective"
+    },
+    "MAUDIT": {
+        "word_type": "adjective",
+        "proto_tag": "MAUDIT",
+        "proto_tag_type": "adjective"
+    },
+    "PULPEUX": {
+        "word_type": "adjective",
+        "proto_tag": "PULPEUX",
+        "proto_tag_type": "adjective"
+    },
+    "CYBORG": {
+        "word_type": "noun",
+        "proto_tag": "CYBORG",
+        "proto_tag_type": "noun"
+    },
+    "PAPA": {
+        "word_type": "noun",
+        "proto_tag": "PAPA",
+        "proto_tag_type": "noun"
+    },
+    "DÉLICAT": {
+        "word_type": "adjective",
+        "proto_tag": "DÉLICAT",
+        "proto_tag_type": "adjective"
+    },
+    "ABÎMÉ": {
+        "word_type": "adjective",
+        "proto_tag": "ABÎMÉ",
+        "proto_tag_type": "adjective"
+    },
+    "HUMIDE": {
+        "word_type": "adjective",
+        "proto_tag": "HUMIDE",
+        "proto_tag_type": "adjective"
+    },
+    "DANSEUR": {
+        "word_type": "noun",
+        "proto_tag": "DANSEUR",
+        "proto_tag_type": "noun"
+    },
+    "DANSANT": {
+        "word_type": "adjective",
+        "proto_tag": "DANSANT",
+        "proto_tag_type": "adjective"
+    },
+    "DANGEREUX": {
+        "word_type": "adjective",
+        "proto_tag": "DANGEREUX",
+        "proto_tag_type": "adjective"
+    },
+    "SOMBRE": {
+        "word_type": "adjective",
+        "proto_tag": "SOMBRE",
+        "proto_tag_type": "adjective"
+    },
+    "CHÉRI": {
+        "word_type": "adjective",
+        "proto_tag": "CHÉRI",
+        "proto_tag_type": "adjective"
+    },
+    "HÉBÉTÉ": {
+        "word_type": "adjective",
+        "proto_tag": "HÉBÉTÉ",
+        "proto_tag_type": "adjective"
+    },
+    "MORT": {
+        "word_type": "adjective",
+        "proto_tag": "MORT",
+        "proto_tag_type": "adjective"
+    },
+    "MORT À L'INTÉRIEUR": {
+        "word_type": "adjective",
+        "proto_tag": "MORT À L'INTÉRIEUR",
+        "proto_tag_type": "adjective"
+    },
+    "FAN DE ROCK PSYCHÉ": {
+        "word_type": "noun",
+        "proto_tag": "FAN DE ROCK PSYCHÉ",
+        "proto_tag_type": "noun"
+    },
+    "PINCE-SANS-RIRE": {
+        "word_type": "adjective",
+        "proto_tag": "PINCE-SANS-RIRE",
+        "proto_tag_type": "adjective"
+    },
+    "CHER": {
+        "word_type": "adjective",
+        "proto_tag": "CHER",
+        "proto_tag_type": "adjective"
+    },
+    "DÉCORATIF": {
+        "word_type": "adjective",
+        "proto_tag": "DÉCORATIF",
+        "proto_tag_type": "adjective"
+    },
+    "FRIT": {
+        "word_type": "adjective",
+        "proto_tag": "FRIT",
+        "proto_tag_type": "adjective"
+    },
+    "DÉFENSEUR": {
+        "word_type": "noun",
+        "proto_tag": "DÉFENSEUR",
+        "proto_tag_type": "noun"
+    },
+    "CATÉGORIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "CATÉGORIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "DIVINITÉ": {
+        "word_type": "noun",
+        "proto_tag": "DIVINITÉ",
+        "proto_tag_type": "noun"
+    },
+    "DÉLICIEUX": {
+        "word_type": "adjective",
+        "proto_tag": "DÉLICIEUX",
+        "proto_tag_type": "adjective"
+    },
+    "DÉLINQUANT": {
+        "word_type": "noun",
+        "proto_tag": "DÉLINQUANT",
+        "proto_tag_type": "noun"
+    },
+    "INTRANSIGEANT": {
+        "word_type": "adjective",
+        "proto_tag": "INTRANSIGEANT",
+        "proto_tag_type": "adjective"
+    },
+    "DEMI-DIEU": {
+        "word_type": "noun",
+        "proto_tag": "DEMI-DIEU",
+        "proto_tag_type": "noun"
+    },
+    "PATIENT DU DENTISTE": {
+        "word_type": "noun",
+        "proto_tag": "PATIENT DU DENTISTE",
+        "proto_tag_type": "noun"
+    },
+    "DÉSESPÉRÉ": {
+        "word_type": "adjective",
+        "proto_tag": "DÉSESPÉRÉ",
+        "proto_tag_type": "adjective"
+    },
+    "DÉTECTIVE": {
+        "word_type": "noun",
+        "proto_tag": "DÉTECTIVE",
+        "proto_tag_type": "noun"
+    },
+    "DIGNE": {
+        "word_type": "adjective",
+        "proto_tag": "DIGNE",
+        "proto_tag_type": "adjective"
+    },
+    "DIPLOMATE": {
+        "word_type": "noun",
+        "proto_tag": "DIPLOMATE",
+        "proto_tag_type": "noun"
+    },
+    "DIPLOMATIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "DIPLOMATIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "SALE": {
+        "word_type": "adjective",
+        "proto_tag": "SALE",
+        "proto_tag_type": "adjective"
+    },
+    "DÉÇU": {
+        "word_type": "adjective",
+        "proto_tag": "DÉÇU",
+        "proto_tag_type": "adjective"
+    },
+    "DÉCEVANT": {
+        "word_type": "adjective",
+        "proto_tag": "DÉCEVANT",
+        "proto_tag_type": "adjective"
+    },
+    "CATASTROPHE": {
+        "word_type": "noun",
+        "proto_tag": "CATASTROPHE",
+        "proto_tag_type": "noun"
+    },
+    "AVISÉ": {
+        "word_type": "adjective",
+        "proto_tag": "AVISÉ",
+        "proto_tag_type": "adjective"
+    },
+    "DÉCONNECTÉ": {
+        "word_type": "adjective",
+        "proto_tag": "DÉCONNECTÉ",
+        "proto_tag_type": "adjective"
+    },
+    "RÉPUGNANT": {
+        "word_type": "adjective",
+        "proto_tag": "RÉPUGNANT",
+        "proto_tag_type": "adjective"
+    },
+    "INDIFFÉRENT": {
+        "word_type": "adjective",
+        "proto_tag": "INDIFFÉRENT",
+        "proto_tag_type": "adjective"
+    },
+    "DÉSORGANISÉ": {
+        "word_type": "adjective",
+        "proto_tag": "DÉSORGANISÉ",
+        "proto_tag_type": "adjective"
+    },
+    "DE MAUVAIS GOÛT": {
+        "word_type": "adjective",
+        "proto_tag": "DE MAUVAIS GOÛT",
+        "proto_tag_type": "adjective"
+    },
+    "EN DÉTRESSE": {
+        "word_type": "adjective",
+        "proto_tag": "EN DÉTRESSE",
+        "proto_tag_type": "adjective"
+    },
+    "VARIÉ": {
+        "word_type": "adjective",
+        "proto_tag": "VARIÉ",
+        "proto_tag_type": "adjective"
+    },
+    "CLIVANT": {
+        "word_type": "adjective",
+        "proto_tag": "CLIVANT",
+        "proto_tag_type": "adjective"
+    },
+    "DOMINATEUR": {
+        "word_type": "adjective",
+        "proto_tag": "DOMINATEUR",
+        "proto_tag_type": "adjective"
+    },
+    "SOSIE": {
+        "word_type": "noun",
+        "proto_tag": "SOSIE",
+        "proto_tag_type": "noun"
+    },
+    "RINGARD": {
+        "word_type": "adjective",
+        "proto_tag": "RINGARD",
+        "proto_tag_type": "adjective"
+    },
+    "COLOMBE": {
+        "word_type": "noun",
+        "proto_tag": "COLOMBE",
+        "proto_tag_type": "noun"
+    },
+    "BONNET DE NUIT": {
+        "word_type": "noun",
+        "proto_tag": "BONNET DE NUIT",
+        "proto_tag_type": "noun"
+    },
+    "ÉPUISANT": {
+        "word_type": "adjective",
+        "proto_tag": "ÉPUISANT",
+        "proto_tag_type": "adjective"
+    },
+    "BEAU GOSSE": {
+        "word_type": "noun",
+        "proto_tag": "BEAU GOSSE",
+        "proto_tag_type": "noun"
+    },
+    "GOUTTE D'EAU": {
+        "word_type": "noun",
+        "proto_tag": "GOUTTE D'EAU",
+        "proto_tag_type": "noun"
+    },
+    "CHAUFFEUR": {
+        "word_type": "noun",
+        "proto_tag": "CHAUFFEUR",
+        "proto_tag_type": "noun"
+    },
+    "DRONE": {
+        "word_type": "noun",
+        "proto_tag": "DRONE",
+        "proto_tag_type": "noun"
+    },
+    "DÉCROCHEUR": {
+        "word_type": "noun",
+        "proto_tag": "DÉCROCHEUR",
+        "proto_tag_type": "noun"
+    },
+    "SOMNOLENT": {
+        "word_type": "adjective",
+        "proto_tag": "SOMNOLENT",
+        "proto_tag_type": "adjective"
+    },
+    "BATTEUR": {
+        "word_type": "noun",
+        "proto_tag": "BATTEUR",
+        "proto_tag_type": "noun"
+    },
+    "SEC": {
+        "word_type": "adjective",
+        "proto_tag": "SEC",
+        "proto_tag_type": "adjective"
+    },
+    "MEC": {
+        "word_type": "noun",
+        "proto_tag": "MEC",
+        "proto_tag_type": "noun"
+    },
+    "EMPRESSÉ": {
+        "word_type": "adjective",
+        "proto_tag": "EMPRESSÉ",
+        "proto_tag_type": "adjective"
+    },
+    "TERRE À TERRE": {
+        "word_type": "adjective",
+        "proto_tag": "TERRE À TERRE",
+        "proto_tag_type": "adjective"
+    },
+    "EN TRAIN DE MANGER": {
+        "word_type": "adjective",
+        "proto_tag": "EN TRAIN DE MANGER",
+        "proto_tag_type": "adjective"
+    },
+    "ÉCONOMIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "ÉCONOMIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "SULFUREUX": {
+        "word_type": "adjective",
+        "proto_tag": "SULFUREUX",
+        "proto_tag_type": "adjective"
+    },
+    "ÉDUCATIF": {
+        "word_type": "adjective",
+        "proto_tag": "ÉDUCATIF",
+        "proto_tag_type": "adjective"
+    },
+    "ÉDUCATEUR": {
+        "word_type": "noun",
+        "proto_tag": "ÉDUCATEUR",
+        "proto_tag_type": "noun"
+    },
+    "TROUBLANT": {
+        "word_type": "adjective",
+        "proto_tag": "TROUBLANT",
+        "proto_tag_type": "adjective"
+    },
+    "EFFICACE": {
+        "word_type": "adjective",
+        "proto_tag": "EFFICACE",
+        "proto_tag_type": "adjective"
+    },
+    "CRÂNE D'ŒUF": {
+        "word_type": "noun",
+        "proto_tag": "CRÂNE D'ŒUF",
+        "proto_tag_type": "noun"
+    },
+    "HONTEUX": {
+        "word_type": "adjective",
+        "proto_tag": "HONTEUX",
+        "proto_tag_type": "adjective"
+    },
+    "ÉMOTIF": {
+        "word_type": "adjective",
+        "proto_tag": "ÉMOTIF",
+        "proto_tag_type": "adjective"
+    },
+    "ÉMANCIPÉ": {
+        "word_type": "adjective",
+        "proto_tag": "ÉMANCIPÉ",
+        "proto_tag_type": "adjective"
+    },
+    "GONFLÉ À BLOC": {
+        "word_type": "adjective",
+        "proto_tag": "GONFLÉ À BLOC",
+        "proto_tag_type": "adjective"
+    },
+    "INGÉNIEUR": {
+        "word_type": "noun",
+        "proto_tag": "INGÉNIEUR",
+        "proto_tag_type": "noun"
+    },
+    "GORGÉ": {
+        "word_type": "adjective",
+        "proto_tag": "GORGÉ",
+        "proto_tag_type": "adjective"
+    },
+    "ÉCLAIRÉ": {
+        "word_type": "adjective",
+        "proto_tag": "ÉCLAIRÉ",
+        "proto_tag_type": "adjective"
+    },
+    "AMUSEUR": {
+        "word_type": "noun",
+        "proto_tag": "AMUSEUR",
+        "proto_tag_type": "noun"
+    },
+    "DIVERTISSANT": {
+        "word_type": "adjective",
+        "proto_tag": "DIVERTISSANT",
+        "proto_tag_type": "adjective"
+    },
+    "ENTHOUSIASTE": {
+        "word_type": "adjective",
+        "proto_tag": "ENTHOUSIASTE",
+        "proto_tag_type": "adjective"
+    },
+    "ALLÉCHANT": {
+        "word_type": "adjective",
+        "proto_tag": "ALLÉCHANT",
+        "proto_tag_type": "adjective"
+    },
+    "PERSUADÉ D'AVOIR TOUS LES DROITS": {
+        "word_type": "adjective",
+        "proto_tag": "PERSUADÉ D'AVOIR TOUS LES DROITS",
+        "proto_tag_type": "adjective"
+    },
+    "ENTREPRENEUR": {
+        "word_type": "noun",
+        "proto_tag": "ENTREPRENEUR",
+        "proto_tag_type": "noun"
+    },
+    "ÉCOLO": {
+        "word_type": "noun",
+        "proto_tag": "ÉCOLO",
+        "proto_tag_type": "noun"
+    },
+    "CAVALIER": {
+        "word_type": "noun",
+        "proto_tag": "CAVALIER",
+        "proto_tag_type": "noun"
+    },
+    "ROI DE L'ÉVASION": {
+        "word_type": "noun",
+        "proto_tag": "ROI DE L'ÉVASION",
+        "proto_tag_type": "noun"
+    },
+    "EXCITANT": {
+        "word_type": "adjective",
+        "proto_tag": "EXCITANT",
+        "proto_tag_type": "adjective"
+    },
+    "EXOTIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "EXOTIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "PLEIN D'ATTENTES": {
+        "word_type": "adjective",
+        "proto_tag": "PLEIN D'ATTENTES",
+        "proto_tag_type": "adjective"
+    },
+    "EXPÉRIMENTÉ": {
+        "word_type": "adjective",
+        "proto_tag": "EXPÉRIMENTÉ",
+        "proto_tag_type": "adjective"
+    },
+    "EXPLORATEUR": {
+        "word_type": "noun",
+        "proto_tag": "EXPLORATEUR",
+        "proto_tag_type": "noun"
+    },
+    "PRODUIT D'EXPORTATION": {
+        "word_type": "noun",
+        "proto_tag": "PRODUIT D'EXPORTATION",
+        "proto_tag_type": "noun"
+    },
+    "ACCRO À INTERNET": {
+        "word_type": "adjective",
+        "proto_tag": "ACCRO À INTERNET",
+        "proto_tag_type": "adjective"
+    },
+    "EXTRAVERTI": {
+        "word_type": "noun",
+        "proto_tag": "EXTRAVERTI",
+        "proto_tag_type": "noun"
+    },
+    "FABULEUX": {
+        "word_type": "adjective",
+        "proto_tag": "FABULEUX",
+        "proto_tag_type": "adjective"
+    },
+    "FACILITATEUR": {
+        "word_type": "noun",
+        "proto_tag": "FACILITATEUR",
+        "proto_tag_type": "noun"
+    },
+    "FAUX": {
+        "word_type": "adjective",
+        "proto_tag": "FAUX",
+        "proto_tag_type": "adjective"
+    },
+    "FAMILIER": {
+        "word_type": "adjective",
+        "proto_tag": "FAMILIER",
+        "proto_tag_type": "adjective"
+    },
+    "TRÈS FAMILLE": {
+        "word_type": "adjective",
+        "proto_tag": "TRÈS FAMILLE",
+        "proto_tag_type": "adjective"
+    },
+    "CÉLÈBRE": {
+        "word_type": "adjective",
+        "proto_tag": "CÉLÈBRE",
+        "proto_tag_type": "adjective"
+    },
+    "FAN": {
+        "word_type": "noun",
+        "proto_tag": "FAN",
+        "proto_tag_type": "noun"
+    },
+    "FERMIER": {
+        "word_type": "noun",
+        "proto_tag": "FERMIER",
+        "proto_tag_type": "noun"
+    },
+    "RAPIDE": {
+        "word_type": "adjective",
+        "proto_tag": "RAPIDE",
+        "proto_tag_type": "adjective"
+    },
+    "FERTILE": {
+        "word_type": "adjective",
+        "proto_tag": "FERTILE",
+        "proto_tag_type": "adjective"
+    },
+    "FAROUCHE": {
+        "word_type": "adjective",
+        "proto_tag": "FAROUCHE",
+        "proto_tag_type": "adjective"
+    },
+    "ENFLAMMÉ": {
+        "word_type": "adjective",
+        "proto_tag": "ENFLAMMÉ",
+        "proto_tag_type": "adjective"
+    },
+    "RISQUE D'INCENDIE": {
+        "word_type": "noun",
+        "proto_tag": "RISQUE D'INCENDIE",
+        "proto_tag_type": "noun"
+    },
+    "POISSONNEUX": {
+        "word_type": "adjective",
+        "proto_tag": "POISSONNEUX",
+        "proto_tag_type": "adjective"
+    },
+    "TAPE-À-L'ŒIL": {
+        "word_type": "adjective",
+        "proto_tag": "TAPE-À-L'ŒIL",
+        "proto_tag_type": "adjective"
+    },
+    "SOUPLE": {
+        "word_type": "adjective",
+        "proto_tag": "SOUPLE",
+        "proto_tag_type": "adjective"
+    },
+    "VOLAGE": {
+        "word_type": "adjective",
+        "proto_tag": "VOLAGE",
+        "proto_tag_type": "adjective"
+    },
+    "FLOTTANT": {
+        "word_type": "adjective",
+        "proto_tag": "FLOTTANT",
+        "proto_tag_type": "adjective"
+    },
+    "FLEUR": {
+        "word_type": "noun",
+        "proto_tag": "FLEUR",
+        "proto_tag_type": "noun"
+    },
+    "VOLTIGEUR": {
+        "word_type": "noun",
+        "proto_tag": "VOLTIGEUR",
+        "proto_tag_type": "noun"
+    },
+    "CONCENTRÉ": {
+        "word_type": "adjective",
+        "proto_tag": "CONCENTRÉ",
+        "proto_tag_type": "adjective"
+    },
+    "POPULO": {
+        "word_type": "adjective",
+        "proto_tag": "POPULO",
+        "proto_tag_type": "adjective"
+    },
+    "FIN GOURMET": {
+        "word_type": "noun",
+        "proto_tag": "FIN GOURMET",
+        "proto_tag_type": "noun"
+    },
+    "FORCE DE LA NATURE": {
+        "word_type": "noun",
+        "proto_tag": "FORCE DE LA NATURE",
+        "proto_tag_type": "noun"
+    },
+    "GAVÉ": {
+        "word_type": "adjective",
+        "proto_tag": "GAVÉ",
+        "proto_tag_type": "adjective"
+    },
+    "OUBLIEUX": {
+        "word_type": "adjective",
+        "proto_tag": "OUBLIEUX",
+        "proto_tag_type": "adjective"
+    },
+    "OUBLIABLE": {
+        "word_type": "adjective",
+        "proto_tag": "OUBLIABLE",
+        "proto_tag_type": "adjective"
+    },
+    "OUBLIÉ": {
+        "word_type": "adjective",
+        "proto_tag": "OUBLIÉ",
+        "proto_tag_type": "adjective"
+    },
+    "FRÉNÉTIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "FRÉNÉTIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "EN CHUTE LIBRE": {
+        "word_type": "adjective",
+        "proto_tag": "EN CHUTE LIBRE",
+        "proto_tag_type": "adjective"
+    },
+    "AMI DANS LE BESOIN": {
+        "word_type": "noun",
+        "proto_tag": "AMI DANS LE BESOIN",
+        "proto_tag_type": "noun"
+    },
+    "EFFRAYÉ": {
+        "word_type": "adjective",
+        "proto_tag": "EFFRAYÉ",
+        "proto_tag_type": "adjective"
+    },
+    "À FROUFROUS": {
+        "word_type": "adjective",
+        "proto_tag": "À FROUFROUS",
+        "proto_tag_type": "adjective"
+    },
+    "GIVRÉ": {
+        "word_type": "adjective",
+        "proto_tag": "GIVRÉ",
+        "proto_tag_type": "adjective"
+    },
+    "FRUSTRÉ": {
+        "word_type": "adjective",
+        "proto_tag": "FRUSTRÉ",
+        "proto_tag_type": "adjective"
+    },
+    "FUGITIF": {
+        "word_type": "noun",
+        "proto_tag": "FUGITIF",
+        "proto_tag_type": "noun"
+    },
+    "FUN": {
+        "word_type": "adjective",
+        "proto_tag": "FUN",
+        "proto_tag_type": "adjective"
+    },
+    "FONCTIONNEL": {
+        "word_type": "adjective",
+        "proto_tag": "FONCTIONNEL",
+        "proto_tag_type": "adjective"
+    },
+    "FUNKY": {
+        "word_type": "adjective",
+        "proto_tag": "FUNKY",
+        "proto_tag_type": "adjective"
+    },
+    "MEUBLE": {
+        "word_type": "noun",
+        "proto_tag": "MEUBLE",
+        "proto_tag_type": "noun"
+    },
+    "FUTURISTE": {
+        "word_type": "adjective",
+        "proto_tag": "FUTURISTE",
+        "proto_tag_type": "adjective"
+    },
+    "DUVETEUX": {
+        "word_type": "adjective",
+        "proto_tag": "DUVETEUX",
+        "proto_tag_type": "adjective"
+    },
+    "GALACTIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "GALACTIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "FLAMBEUR": {
+        "word_type": "noun",
+        "proto_tag": "FLAMBEUR",
+        "proto_tag_type": "noun"
+    },
+    "GAMER": {
+        "word_type": "noun",
+        "proto_tag": "GAMER",
+        "proto_tag_type": "noun"
+    },
+    "GÉNÉREUX": {
+        "word_type": "adjective",
+        "proto_tag": "GÉNÉREUX",
+        "proto_tag_type": "adjective"
+    },
+    "EMBOURGEOISÉ": {
+        "word_type": "adjective",
+        "proto_tag": "EMBOURGEOISÉ",
+        "proto_tag_type": "adjective"
+    },
+    "AUTHENTIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "AUTHENTIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "PHOBIQUE DES MICROBES": {
+        "word_type": "noun",
+        "proto_tag": "PHOBIQUE DES MICROBES",
+        "proto_tag_type": "noun"
+    },
+    "FANTÔME": {
+        "word_type": "noun",
+        "proto_tag": "FANTÔME",
+        "proto_tag_type": "noun"
+    },
+    "DOUÉ": {
+        "word_type": "adjective",
+        "proto_tag": "DOUÉ",
+        "proto_tag_type": "adjective"
+    },
+    "BOUILLIE": {
+        "word_type": "noun",
+        "proto_tag": "BOUILLIE",
+        "proto_tag_type": "noun"
+    },
+    "OIE": {
+        "word_type": "noun",
+        "proto_tag": "OIE",
+        "proto_tag_type": "noun"
+    },
+    "SPLENDIDE": {
+        "word_type": "adjective",
+        "proto_tag": "SPLENDIDE",
+        "proto_tag_type": "adjective"
+    },
+    "GRANDIOSE": {
+        "word_type": "adjective",
+        "proto_tag": "GRANDIOSE",
+        "proto_tag_type": "adjective"
+    },
+    "LUTTEUR": {
+        "word_type": "noun",
+        "proto_tag": "LUTTEUR",
+        "proto_tag_type": "noun"
+    },
+    "GREC": {
+        "word_type": "adjective",
+        "proto_tag": "GREC",
+        "proto_tag_type": "adjective"
+    },
+    "TOUT SOURIRE": {
+        "word_type": "adjective",
+        "proto_tag": "TOUT SOURIRE",
+        "proto_tag_type": "adjective"
+    },
+    "RÂPEUX": {
+        "word_type": "adjective",
+        "proto_tag": "RÂPEUX",
+        "proto_tag_type": "adjective"
+    },
+    "BIEN COIFFÉ": {
+        "word_type": "adjective",
+        "proto_tag": "BIEN COIFFÉ",
+        "proto_tag_type": "adjective"
+    },
+    "GARDIEN": {
+        "word_type": "noun",
+        "proto_tag": "GARDIEN",
+        "proto_tag_type": "noun"
+    },
+    "GUIDE": {
+        "word_type": "noun",
+        "proto_tag": "GUIDE",
+        "proto_tag_type": "noun"
+    },
+    "GOUROU": {
+        "word_type": "noun",
+        "proto_tag": "GOUROU",
+        "proto_tag_type": "noun"
+    },
+    "ACCRO À LA MUSCU": {
+        "word_type": "noun",
+        "proto_tag": "ACCRO À LA MUSCU",
+        "proto_tag_type": "noun"
+    },
+    "HACKER": {
+        "word_type": "noun",
+        "proto_tag": "HACKER",
+        "proto_tag_type": "noun"
+    },
+    "BOULE DE POILS": {
+        "word_type": "noun",
+        "proto_tag": "BOULE DE POILS",
+        "proto_tag_type": "noun"
+    },
+    "POILU": {
+        "word_type": "adjective",
+        "proto_tag": "POILU",
+        "proto_tag_type": "adjective"
+    },
+    "BRICOLEUR": {
+        "word_type": "adjective",
+        "proto_tag": "BRICOLEUR",
+        "proto_tag_type": "adjective"
+    },
+    "HEUREUX": {
+        "word_type": "adjective",
+        "proto_tag": "HEUREUX",
+        "proto_tag_type": "adjective"
+    },
+    "DUR": {
+        "word_type": "adjective",
+        "proto_tag": "DUR",
+        "proto_tag_type": "adjective"
+    },
+    "ENDURCI": {
+        "word_type": "adjective",
+        "proto_tag": "ENDURCI",
+        "proto_tag_type": "adjective"
+    },
+    "SANS PITIÉ": {
+        "word_type": "adjective",
+        "proto_tag": "SANS PITIÉ",
+        "proto_tag_type": "adjective"
+    },
+    "INOFFENSIF": {
+        "word_type": "adjective",
+        "proto_tag": "INOFFENSIF",
+        "proto_tag_type": "adjective"
+    },
+    "GUÉRISSEUR": {
+        "word_type": "noun",
+        "proto_tag": "GUÉRISSEUR",
+        "proto_tag_type": "noun"
+    },
+    "FANA DE DIÉTÉTIQUE": {
+        "word_type": "noun",
+        "proto_tag": "FANA DE DIÉTÉTIQUE",
+        "proto_tag_type": "noun"
+    },
+    "SAIN": {
+        "word_type": "adjective",
+        "proto_tag": "SAIN",
+        "proto_tag_type": "adjective"
+    },
+    "AU CŒUR BRISÉ": {
+        "word_type": "adjective",
+        "proto_tag": "AU CŒUR BRISÉ",
+        "proto_tag_type": "adjective"
+    },
+    "COPIEUX": {
+        "word_type": "adjective",
+        "proto_tag": "COPIEUX",
+        "proto_tag_type": "adjective"
+    },
+    "SURCHAUFFÉ": {
+        "word_type": "adjective",
+        "proto_tag": "SURCHAUFFÉ",
+        "proto_tag_type": "adjective"
+    },
+    "PETITE MAIN": {
+        "word_type": "noun",
+        "proto_tag": "PETITE MAIN",
+        "proto_tag_type": "noun"
+    },
+    "SERVIABLE": {
+        "word_type": "adjective",
+        "proto_tag": "SERVIABLE",
+        "proto_tag_type": "adjective"
+    },
+    "SANS DÉFENSE": {
+        "word_type": "adjective",
+        "proto_tag": "SANS DÉFENSE",
+        "proto_tag_type": "adjective"
+    },
+    "POULE": {
+        "word_type": "noun",
+        "proto_tag": "POULE",
+        "proto_tag_type": "noun"
+    },
+    "HERCULE": {
+        "word_type": "noun",
+        "proto_tag": "HERCULE",
+        "proto_tag_type": "noun"
+    },
+    "HÉROS": {
+        "word_type": "noun",
+        "proto_tag": "HÉROS",
+        "proto_tag_type": "noun"
+    },
+    "BRANCHÉ": {
+        "word_type": "adjective",
+        "proto_tag": "BRANCHÉ",
+        "proto_tag_type": "adjective"
+    },
+    "HIP-HOP": {
+        "word_type": "adjective",
+        "proto_tag": "HIP-HOP",
+        "proto_tag_type": "adjective"
+    },
+    "HIPPIE": {
+        "word_type": "noun",
+        "proto_tag": "HIPPIE",
+        "proto_tag_type": "noun"
+    },
+    "HIPSTER": {
+        "word_type": "noun",
+        "proto_tag": "HIPSTER",
+        "proto_tag_type": "noun"
+    },
+    "HISTORIEN": {
+        "word_type": "noun",
+        "proto_tag": "HISTORIEN",
+        "proto_tag_type": "noun"
+    },
+    "PRÊT POUR LE HOCKEY": {
+        "word_type": "adjective",
+        "proto_tag": "PRÊT POUR LE HOCKEY",
+        "proto_tag_type": "adjective"
+    },
+    "SAINT": {
+        "word_type": "adjective",
+        "proto_tag": "SAINT",
+        "proto_tag_type": "adjective"
+    },
+    "FAIT MAISON": {
+        "word_type": "adjective",
+        "proto_tag": "FAIT MAISON",
+        "proto_tag_type": "adjective"
+    },
+    "PLEIN D'ESPOIR": {
+        "word_type": "adjective",
+        "proto_tag": "PLEIN D'ESPOIR",
+        "proto_tag_type": "adjective"
+    },
+    "IRRÉCUPÉRABLE": {
+        "word_type": "adjective",
+        "proto_tag": "IRRÉCUPÉRABLE",
+        "proto_tag_type": "adjective"
+    },
+    "HÔTE": {
+        "word_type": "noun",
+        "proto_tag": "HÔTE",
+        "proto_tag_type": "noun"
+    },
+    "BRÛLANT": {
+        "word_type": "adjective",
+        "proto_tag": "BRÛLANT",
+        "proto_tag_type": "adjective"
+    },
+    "DÉSASTRE AMBULANT": {
+        "word_type": "noun",
+        "proto_tag": "DÉSASTRE AMBULANT",
+        "proto_tag_type": "noun"
+    },
+    "SANG CHAUD": {
+        "word_type": "noun",
+        "proto_tag": "SANG CHAUD",
+        "proto_tag_type": "noun"
+    },
+    "CADOR": {
+        "word_type": "noun",
+        "proto_tag": "CADOR",
+        "proto_tag_type": "noun"
+    },
+    "HUMAIN": {
+        "word_type": "noun",
+        "proto_tag": "HUMAIN",
+        "proto_tag_type": "noun"
+    },
+    "AFFAMÉ": {
+        "word_type": "adjective",
+        "proto_tag": "AFFAMÉ",
+        "proto_tag_type": "adjective"
+    },
+    "TRAQUÉ": {
+        "word_type": "adjective",
+        "proto_tag": "TRAQUÉ",
+        "proto_tag_type": "adjective"
+    },
+    "CHASSEUR": {
+        "word_type": "noun",
+        "proto_tag": "CHASSEUR",
+        "proto_tag_type": "noun"
+    },
+    "COQUILLE VIDE": {
+        "word_type": "noun",
+        "proto_tag": "COQUILLE VIDE",
+        "proto_tag_type": "noun"
+    },
+    "HYBRIDE": {
+        "word_type": "noun",
+        "proto_tag": "HYBRIDE",
+        "proto_tag_type": "noun"
+    },
+    "ICÔNE": {
+        "word_type": "noun",
+        "proto_tag": "ICÔNE",
+        "proto_tag_type": "noun"
+    },
+    "GLACIAL": {
+        "word_type": "adjective",
+        "proto_tag": "GLACIAL",
+        "proto_tag_type": "adjective"
+    },
+    "IMPOSSIBLE": {
+        "word_type": "adjective",
+        "proto_tag": "IMPOSSIBLE",
+        "proto_tag_type": "adjective"
+    },
+    "IMPRESSIONNANT": {
+        "word_type": "adjective",
+        "proto_tag": "IMPRESSIONNANT",
+        "proto_tag_type": "adjective"
+    },
+    "INANIMÉ": {
+        "word_type": "adjective",
+        "proto_tag": "INANIMÉ",
+        "proto_tag_type": "adjective"
+    },
+    "INCOHÉRENT": {
+        "word_type": "adjective",
+        "proto_tag": "INCOHÉRENT",
+        "proto_tag_type": "adjective"
+    },
+    "SANS-GÊNE": {
+        "word_type": "adjective",
+        "proto_tag": "SANS-GÊNE",
+        "proto_tag_type": "adjective"
+    },
+    "INDÉCIS": {
+        "word_type": "adjective",
+        "proto_tag": "INDÉCIS",
+        "proto_tag_type": "adjective"
+    },
+    "INDUSTRIEL": {
+        "word_type": "adjective",
+        "proto_tag": "INDUSTRIEL",
+        "proto_tag_type": "adjective"
+    },
+    "APPLIQUÉ": {
+        "word_type": "adjective",
+        "proto_tag": "APPLIQUÉ",
+        "proto_tag_type": "adjective"
+    },
+    "INFESTÉ": {
+        "word_type": "adjective",
+        "proto_tag": "INFESTÉ",
+        "proto_tag_type": "adjective"
+    },
+    "INFLUENCEUR": {
+        "word_type": "noun",
+        "proto_tag": "INFLUENCEUR",
+        "proto_tag_type": "noun"
+    },
+    "INFLUENT": {
+        "word_type": "adjective",
+        "proto_tag": "INFLUENT",
+        "proto_tag_type": "adjective"
+    },
+    "INFORMATEUR": {
+        "word_type": "noun",
+        "proto_tag": "INFORMATEUR",
+        "proto_tag_type": "noun"
+    },
+    "INSTRUCTIF": {
+        "word_type": "adjective",
+        "proto_tag": "INSTRUCTIF",
+        "proto_tag_type": "adjective"
+    },
+    "BIEN INFORMÉ": {
+        "word_type": "adjective",
+        "proto_tag": "BIEN INFORMÉ",
+        "proto_tag_type": "adjective"
+    },
+    "INNOCENT": {
+        "word_type": "adjective",
+        "proto_tag": "INNOCENT",
+        "proto_tag_type": "adjective"
+    },
+    "INNOVANT": {
+        "word_type": "adjective",
+        "proto_tag": "INNOVANT",
+        "proto_tag_type": "adjective"
+    },
+    "ESPRIT CURIEUX": {
+        "word_type": "noun",
+        "proto_tag": "ESPRIT CURIEUX",
+        "proto_tag_type": "noun"
+    },
+    "FOU": {
+        "word_type": "adjective",
+        "proto_tag": "FOU",
+        "proto_tag_type": "adjective"
+    },
+    "INSATIABLE": {
+        "word_type": "adjective",
+        "proto_tag": "INSATIABLE",
+        "proto_tag_type": "adjective"
+    },
+    "INSECTE": {
+        "word_type": "noun",
+        "proto_tag": "INSECTE",
+        "proto_tag_type": "noun"
+    },
+    "INSPIRANT": {
+        "word_type": "adjective",
+        "proto_tag": "INSPIRANT",
+        "proto_tag_type": "adjective"
+    },
+    "EXALTANT": {
+        "word_type": "adjective",
+        "proto_tag": "EXALTANT",
+        "proto_tag_type": "adjective"
+    },
+    "PASSIONNÉMENT INDIFFÉRENT": {
+        "word_type": "adjective",
+        "proto_tag": "PASSIONNÉMENT INDIFFÉRENT",
+        "proto_tag_type": "adjective"
+    },
+    "INTRUS": {
+        "word_type": "noun",
+        "proto_tag": "INTRUS",
+        "proto_tag_type": "noun"
+    },
+    "INTERNATIONAL": {
+        "word_type": "adjective",
+        "proto_tag": "INTERNATIONAL",
+        "proto_tag_type": "adjective"
+    },
+    "COUPEUR DE PAROLE": {
+        "word_type": "noun",
+        "proto_tag": "COUPEUR DE PAROLE",
+        "proto_tag_type": "noun"
+    },
+    "INVERTÉBRÉ": {
+        "word_type": "noun",
+        "proto_tag": "INVERTÉBRÉ",
+        "proto_tag_type": "noun"
+    },
+    "ENQUÊTEUR": {
+        "word_type": "noun",
+        "proto_tag": "ENQUÊTEUR",
+        "proto_tag_type": "noun"
+    },
+    "INVESTISSEUR": {
+        "word_type": "noun",
+        "proto_tag": "INVESTISSEUR",
+        "proto_tag_type": "noun"
+    },
+    "IRONIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "IRONIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "GUILLERET": {
+        "word_type": "adjective",
+        "proto_tag": "GUILLERET",
+        "proto_tag_type": "adjective"
+    },
+    "JALOUX": {
+        "word_type": "adjective",
+        "proto_tag": "JALOUX",
+        "proto_tag_type": "adjective"
+    },
+    "JENNIFER": {
+        "word_type": "noun",
+        "proto_tag": "JENNIFER",
+        "proto_tag_type": "noun"
+    },
+    "SALE TYPE": {
+        "word_type": "noun",
+        "proto_tag": "SALE TYPE",
+        "proto_tag_type": "noun"
+    },
+    "JUGE": {
+        "word_type": "noun",
+        "proto_tag": "JUGE",
+        "proto_tag_type": "noun"
+    },
+    "JONGLEUR": {
+        "word_type": "noun",
+        "proto_tag": "JONGLEUR",
+        "proto_tag_type": "noun"
+    },
+    "JUTEUX": {
+        "word_type": "adjective",
+        "proto_tag": "JUTEUX",
+        "proto_tag_type": "adjective"
+    },
+    "RAMASSEUR DE BRICOLES": {
+        "word_type": "noun",
+        "proto_tag": "RAMASSEUR DE BRICOLES",
+        "proto_tag_type": "noun"
+    },
+    "MALBOUFFE": {
+        "word_type": "noun",
+        "proto_tag": "MALBOUFFE",
+        "proto_tag_type": "noun"
+    },
+    "MINOU": {
+        "word_type": "noun",
+        "proto_tag": "MINOU",
+        "proto_tag_type": "noun"
+    },
+    "CATASTROPHE AMBULANTE": {
+        "word_type": "noun",
+        "proto_tag": "CATASTROPHE AMBULANTE",
+        "proto_tag_type": "noun"
+    },
+    "TRAVAIL D'AMOUR": {
+        "word_type": "noun",
+        "proto_tag": "TRAVAIL D'AMOUR",
+        "proto_tag_type": "noun"
+    },
+    "SOMPTUEUX": {
+        "word_type": "adjective",
+        "proto_tag": "SOMPTUEUX",
+        "proto_tag_type": "adjective"
+    },
+    "AVOCAT": {
+        "word_type": "noun",
+        "proto_tag": "AVOCAT",
+        "proto_tag_type": "noun"
+    },
+    "SANGSUE": {
+        "word_type": "noun",
+        "proto_tag": "SANGSUE",
+        "proto_tag_type": "noun"
+    },
+    "LÉGENDAIRE": {
+        "word_type": "adjective",
+        "proto_tag": "LÉGENDAIRE",
+        "proto_tag_type": "adjective"
+    },
+    "GRIVOIS": {
+        "word_type": "adjective",
+        "proto_tag": "GRIVOIS",
+        "proto_tag_type": "adjective"
+    },
+    "ÂME SŒUR": {
+        "word_type": "noun",
+        "proto_tag": "ÂME SŒUR",
+        "proto_tag_type": "noun"
+    },
+    "SANS VIE": {
+        "word_type": "adjective",
+        "proto_tag": "SANS VIE",
+        "proto_tag_type": "adjective"
+    },
+    "CLIGNOTANT": {
+        "word_type": "adjective",
+        "proto_tag": "CLIGNOTANT",
+        "proto_tag_type": "adjective"
+    },
+    "ÉCLAIR": {
+        "word_type": "noun",
+        "proto_tag": "ÉCLAIR",
+        "proto_tag_type": "noun"
+    },
+    "ALLUMÉ": {
+        "word_type": "adjective",
+        "proto_tag": "ALLUMÉ",
+        "proto_tag_type": "adjective"
+    },
+    "LITTÉRAIRE": {
+        "word_type": "adjective",
+        "proto_tag": "LITTÉRAIRE",
+        "proto_tag_type": "adjective"
+    },
+    "LÉGENDE VIVANTE": {
+        "word_type": "noun",
+        "proto_tag": "LÉGENDE VIVANTE",
+        "proto_tag_type": "noun"
+    },
+    "LOGIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "LOGIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "LONG": {
+        "word_type": "adjective",
+        "proto_tag": "LONG",
+        "proto_tag_type": "adjective"
+    },
+    "INTERMINABLE": {
+        "word_type": "adjective",
+        "proto_tag": "INTERMINABLE",
+        "proto_tag_type": "adjective"
+    },
+    "ZINZIN": {
+        "word_type": "noun",
+        "proto_tag": "ZINZIN",
+        "proto_tag_type": "noun"
+    },
+    "PERDU": {
+        "word_type": "adjective",
+        "proto_tag": "PERDU",
+        "proto_tag_type": "adjective"
+    },
+    "CAUSE PERDUE": {
+        "word_type": "noun",
+        "proto_tag": "CAUSE PERDUE",
+        "proto_tag_type": "noun"
+    },
+    "ÂME PERDUE": {
+        "word_type": "noun",
+        "proto_tag": "ÂME PERDUE",
+        "proto_tag_type": "noun"
+    },
+    "EN MAL D'AMOUR": {
+        "word_type": "adjective",
+        "proto_tag": "EN MAL D'AMOUR",
+        "proto_tag_type": "adjective"
+    },
+    "AIMANT": {
+        "word_type": "adjective",
+        "proto_tag": "AIMANT",
+        "proto_tag_type": "adjective"
+    },
+    "CHANCEUX": {
+        "word_type": "adjective",
+        "proto_tag": "CHANCEUX",
+        "proto_tag_type": "adjective"
+    },
+    "SUCCULENT": {
+        "word_type": "adjective",
+        "proto_tag": "SUCCULENT",
+        "proto_tag_type": "adjective"
+    },
+    "LUXUEUX": {
+        "word_type": "adjective",
+        "proto_tag": "LUXUEUX",
+        "proto_tag_type": "adjective"
+    },
+    "PRODUIT DE LUXE": {
+        "word_type": "noun",
+        "proto_tag": "PRODUIT DE LUXE",
+        "proto_tag_type": "noun"
+    },
+    "DÉMENT": {
+        "word_type": "adjective",
+        "proto_tag": "DÉMENT",
+        "proto_tag_type": "adjective"
+    },
+    "MAGIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "MAGIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "FÉERIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "FÉERIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "MAGICIEN": {
+        "word_type": "noun",
+        "proto_tag": "MAGICIEN",
+        "proto_tag_type": "noun"
+    },
+    "PLAT PRINCIPAL": {
+        "word_type": "noun",
+        "proto_tag": "PLAT PRINCIPAL",
+        "proto_tag_type": "noun"
+    },
+    "VALEUR SÛRE": {
+        "word_type": "noun",
+        "proto_tag": "VALEUR SÛRE",
+        "proto_tag_type": "noun"
+    },
+    "MAJESTUEUX": {
+        "word_type": "adjective",
+        "proto_tag": "MAJESTUEUX",
+        "proto_tag_type": "adjective"
+    },
+    "MANIPULÉ": {
+        "word_type": "adjective",
+        "proto_tag": "MANIPULÉ",
+        "proto_tag_type": "adjective"
+    },
+    "PRO DES ARTS MARTIAUX": {
+        "word_type": "noun",
+        "proto_tag": "PRO DES ARTS MARTIAUX",
+        "proto_tag_type": "noun"
+    },
+    "MASCOTTE": {
+        "word_type": "noun",
+        "proto_tag": "MASCOTTE",
+        "proto_tag_type": "noun"
+    },
+    "COLOSSAL": {
+        "word_type": "adjective",
+        "proto_tag": "COLOSSAL",
+        "proto_tag_type": "adjective"
+    },
+    "ENTREMETTEUR": {
+        "word_type": "noun",
+        "proto_tag": "ENTREMETTEUR",
+        "proto_tag_type": "noun"
+    },
+    "MATÉRIALISTE": {
+        "word_type": "noun",
+        "proto_tag": "MATÉRIALISTE",
+        "proto_tag_type": "noun"
+    },
+    "VÉNAL": {
+        "word_type": "adjective",
+        "proto_tag": "VÉNAL",
+        "proto_tag_type": "adjective"
+    },
+    "FACTUEL": {
+        "word_type": "adjective",
+        "proto_tag": "FACTUEL",
+        "proto_tag_type": "adjective"
+    },
+    "À BASE DE MAYONNAISE": {
+        "word_type": "adjective",
+        "proto_tag": "À BASE DE MAYONNAISE",
+        "proto_tag_type": "adjective"
+    },
+    "REPAS": {
+        "word_type": "noun",
+        "proto_tag": "REPAS",
+        "proto_tag_type": "noun"
+    },
+    "CRUEL": {
+        "word_type": "adjective",
+        "proto_tag": "CRUEL",
+        "proto_tag_type": "adjective"
+    },
+    "GROS BALOURD": {
+        "word_type": "noun",
+        "proto_tag": "GROS BALOURD",
+        "proto_tag_type": "noun"
+    },
+    "BIEN EN CHAIR": {
+        "word_type": "adjective",
+        "proto_tag": "BIEN EN CHAIR",
+        "proto_tag_type": "adjective"
+    },
+    "MÉDIATIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "MÉDIATIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "MÉLANCOLIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "MÉLANCOLIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "MÉLODIEUX": {
+        "word_type": "adjective",
+        "proto_tag": "MÉLODIEUX",
+        "proto_tag_type": "adjective"
+    },
+    "FONDANT": {
+        "word_type": "adjective",
+        "proto_tag": "FONDANT",
+        "proto_tag_type": "adjective"
+    },
+    "MENTOR": {
+        "word_type": "noun",
+        "proto_tag": "MENTOR",
+        "proto_tag_type": "noun"
+    },
+    "MARCHAND": {
+        "word_type": "noun",
+        "proto_tag": "MARCHAND",
+        "proto_tag_type": "noun"
+    },
+    "FOUTOIR": {
+        "word_type": "noun",
+        "proto_tag": "FOUTOIR",
+        "proto_tag_type": "noun"
+    },
+    "MÉTALLIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "MÉTALLIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "CITADIN": {
+        "word_type": "adjective",
+        "proto_tag": "CITADIN",
+        "proto_tag_type": "adjective"
+    },
+    "D'ÂGE MÛR": {
+        "word_type": "adjective",
+        "proto_tag": "D'ÂGE MÛR",
+        "proto_tag_type": "adjective"
+    },
+    "MODÉRÉ": {
+        "word_type": "adjective",
+        "proto_tag": "MODÉRÉ",
+        "proto_tag_type": "adjective"
+    },
+    "MILITAIRE": {
+        "word_type": "adjective",
+        "proto_tag": "MILITAIRE",
+        "proto_tag_type": "adjective"
+    },
+    "MILLENIAL": {
+        "word_type": "noun",
+        "proto_tag": "MILLENIAL",
+        "proto_tag_type": "noun"
+    },
+    "ADEPTE DU MOINDRE EFFORT": {
+        "word_type": "noun",
+        "proto_tag": "ADEPTE DU MOINDRE EFFORT",
+        "proto_tag_type": "noun"
+    },
+    "MINIMALISTE": {
+        "word_type": "adjective",
+        "proto_tag": "MINIMALISTE",
+        "proto_tag_type": "adjective"
+    },
+    "MALAVISÉ": {
+        "word_type": "adjective",
+        "proto_tag": "MALAVISÉ",
+        "proto_tag_type": "adjective"
+    },
+    "PORTÉ DISPARU": {
+        "word_type": "adjective",
+        "proto_tag": "PORTÉ DISPARU",
+        "proto_tag_type": "adjective"
+    },
+    "DANS L'ERREUR": {
+        "word_type": "adjective",
+        "proto_tag": "DANS L'ERREUR",
+        "proto_tag_type": "adjective"
+    },
+    "MALENTENDU": {
+        "word_type": "noun",
+        "proto_tag": "MALENTENDU",
+        "proto_tag_type": "noun"
+    },
+    "EMBROUILLÉ": {
+        "word_type": "adjective",
+        "proto_tag": "EMBROUILLÉ",
+        "proto_tag_type": "adjective"
+    },
+    "TOP MODEL": {
+        "word_type": "noun",
+        "proto_tag": "TOP MODEL",
+        "proto_tag_type": "noun"
+    },
+    "MAGNAT": {
+        "word_type": "noun",
+        "proto_tag": "MAGNAT",
+        "proto_tag_type": "noun"
+    },
+    "MONARQUE": {
+        "word_type": "noun",
+        "proto_tag": "MONARQUE",
+        "proto_tag_type": "noun"
+    },
+    "RICHARD": {
+        "word_type": "noun",
+        "proto_tag": "RICHARD",
+        "proto_tag_type": "noun"
+    },
+    "MACHINE À CASH": {
+        "word_type": "noun",
+        "proto_tag": "MACHINE À CASH",
+        "proto_tag_type": "noun"
+    },
+    "MONOCHROME": {
+        "word_type": "adjective",
+        "proto_tag": "MONOCHROME",
+        "proto_tag_type": "adjective"
+    },
+    "MONSTRE": {
+        "word_type": "noun",
+        "proto_tag": "MONSTRE",
+        "proto_tag_type": "noun"
+    },
+    "MOTIVÉ": {
+        "word_type": "adjective",
+        "proto_tag": "MOTIVÉ",
+        "proto_tag_type": "adjective"
+    },
+    "AUX MULTIPLES FACETTES": {
+        "word_type": "adjective",
+        "proto_tag": "AUX MULTIPLES FACETTES",
+        "proto_tag_type": "adjective"
+    },
+    "GRAND INITIÉ": {
+        "word_type": "noun",
+        "proto_tag": "GRAND INITIÉ",
+        "proto_tag_type": "noun"
+    },
+    "MYSTIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "MYSTIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "PRO DE LA SIESTE": {
+        "word_type": "noun",
+        "proto_tag": "PRO DE LA SIESTE",
+        "proto_tag_type": "noun"
+    },
+    "NASILLARD": {
+        "word_type": "adjective",
+        "proto_tag": "NASILLARD",
+        "proto_tag_type": "adjective"
+    },
+    "NATUREL": {
+        "word_type": "adjective",
+        "proto_tag": "NATUREL",
+        "proto_tag_type": "adjective"
+    },
+    "NATURALISTE": {
+        "word_type": "noun",
+        "proto_tag": "NATURALISTE",
+        "proto_tag_type": "noun"
+    },
+    "AMOUREUX DE LA NATURE": {
+        "word_type": "noun",
+        "proto_tag": "AMOUREUX DE LA NATURE",
+        "proto_tag_type": "noun"
+    },
+    "SOIGNÉ": {
+        "word_type": "adjective",
+        "proto_tag": "SOIGNÉ",
+        "proto_tag_type": "adjective"
+    },
+    "EN MANQUE D'AFFECTION": {
+        "word_type": "adjective",
+        "proto_tag": "EN MANQUE D'AFFECTION",
+        "proto_tag_type": "adjective"
+    },
+    "DÉLAISSÉ": {
+        "word_type": "adjective",
+        "proto_tag": "DÉLAISSÉ",
+        "proto_tag_type": "adjective"
+    },
+    "GEEK": {
+        "word_type": "noun",
+        "proto_tag": "GEEK",
+        "proto_tag_type": "noun"
+    },
+    "INTELLO": {
+        "word_type": "adjective",
+        "proto_tag": "INTELLO",
+        "proto_tag_type": "adjective"
+    },
+    "NEW AGE": {
+        "word_type": "adjective",
+        "proto_tag": "NEW AGE",
+        "proto_tag_type": "adjective"
+    },
+    "GENTILLET": {
+        "word_type": "adjective",
+        "proto_tag": "GENTILLET",
+        "proto_tag_type": "adjective"
+    },
+    "OISEAU DE NUIT": {
+        "word_type": "noun",
+        "proto_tag": "OISEAU DE NUIT",
+        "proto_tag_type": "noun"
+    },
+    "LESTE": {
+        "word_type": "adjective",
+        "proto_tag": "LESTE",
+        "proto_tag_type": "adjective"
+    },
+    "NINJA": {
+        "word_type": "noun",
+        "proto_tag": "NINJA",
+        "proto_tag_type": "noun"
+    },
+    "NOBLE": {
+        "word_type": "noun",
+        "proto_tag": "NOBLE",
+        "proto_tag_type": "noun"
+    },
+    "MACHINE À BRUIT": {
+        "word_type": "noun",
+        "proto_tag": "MACHINE À BRUIT",
+        "proto_tag_type": "noun"
+    },
+    "ÉVASIF": {
+        "word_type": "adjective",
+        "proto_tag": "ÉVASIF",
+        "proto_tag_type": "adjective"
+    },
+    "NOSTALGIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "NOSTALGIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "MATERNEL": {
+        "word_type": "adjective",
+        "proto_tag": "MATERNEL",
+        "proto_tag_type": "adjective"
+    },
+    "NOURRISSANT": {
+        "word_type": "adjective",
+        "proto_tag": "NOURRISSANT",
+        "proto_tag_type": "adjective"
+    },
+    "CINGLÉ": {
+        "word_type": "adjective",
+        "proto_tag": "CINGLÉ",
+        "proto_tag_type": "adjective"
+    },
+    "OBSOLÈTE": {
+        "word_type": "adjective",
+        "proto_tag": "OBSOLÈTE",
+        "proto_tag_type": "adjective"
+    },
+    "HORS RÉSEAU": {
+        "word_type": "adjective",
+        "proto_tag": "HORS RÉSEAU",
+        "proto_tag_type": "adjective"
+    },
+    "DE BUREAU": {
+        "word_type": "adjective",
+        "proto_tag": "DE BUREAU",
+        "proto_tag_type": "adjective"
+    },
+    "VIEUX FAVORI": {
+        "word_type": "noun",
+        "proto_tag": "VIEUX FAVORI",
+        "proto_tag_type": "noun"
+    },
+    "DE L'ANCIEN MONDE": {
+        "word_type": "adjective",
+        "proto_tag": "DE L'ANCIEN MONDE",
+        "proto_tag_type": "adjective"
+    },
+    "D'ÉPOQUE": {
+        "word_type": "adjective",
+        "proto_tag": "D'ÉPOQUE",
+        "proto_tag_type": "adjective"
+    },
+    "OMNIPOTENT": {
+        "word_type": "adjective",
+        "proto_tag": "OMNIPOTENT",
+        "proto_tag_type": "adjective"
+    },
+    "OMNIVORE": {
+        "word_type": "noun",
+        "proto_tag": "OMNIVORE",
+        "proto_tag_type": "noun"
+    },
+    "BORGNE": {
+        "word_type": "adjective",
+        "proto_tag": "BORGNE",
+        "proto_tag_type": "adjective"
+    },
+    "OPPRESSANT": {
+        "word_type": "adjective",
+        "proto_tag": "OPPRESSANT",
+        "proto_tag_type": "adjective"
+    },
+    "OPTIMISTE": {
+        "word_type": "noun",
+        "proto_tag": "OPTIMISTE",
+        "proto_tag_type": "noun"
+    },
+    "ORANGE": {
+        "word_type": "adjective",
+        "proto_tag": "ORANGE",
+        "proto_tag_type": "adjective"
+    },
+    "ORBE": {
+        "word_type": "noun",
+        "proto_tag": "ORBE",
+        "proto_tag_type": "noun"
+    },
+    "ORGANISÉ": {
+        "word_type": "adjective",
+        "proto_tag": "ORGANISÉ",
+        "proto_tag_type": "adjective"
+    },
+    "D'UN AUTRE MONDE": {
+        "word_type": "adjective",
+        "proto_tag": "D'UN AUTRE MONDE",
+        "proto_tag_type": "adjective"
+    },
+    "VENU D'AILLEURS": {
+        "word_type": "adjective",
+        "proto_tag": "VENU D'AILLEURS",
+        "proto_tag_type": "adjective"
+    },
+    "HORS DU TEMPS": {
+        "word_type": "adjective",
+        "proto_tag": "HORS DU TEMPS",
+        "proto_tag_type": "adjective"
+    },
+    "SANS EMPLOI": {
+        "word_type": "adjective",
+        "proto_tag": "SANS EMPLOI",
+        "proto_tag_type": "adjective"
+    },
+    "FAN DE PLEIN AIR": {
+        "word_type": "noun",
+        "proto_tag": "FAN DE PLEIN AIR",
+        "proto_tag_type": "noun"
+    },
+    "EXTRAVAGANT": {
+        "word_type": "adjective",
+        "proto_tag": "EXTRAVAGANT",
+        "proto_tag_type": "adjective"
+    },
+    "MARGINAL": {
+        "word_type": "noun",
+        "proto_tag": "MARGINAL",
+        "proto_tag_type": "noun"
+    },
+    "DÉMESURÉ": {
+        "word_type": "adjective",
+        "proto_tag": "DÉMESURÉ",
+        "proto_tag_type": "adjective"
+    },
+    "ENVAHISSANT": {
+        "word_type": "adjective",
+        "proto_tag": "ENVAHISSANT",
+        "proto_tag_type": "adjective"
+    },
+    "SOUS-ESTIMÉ": {
+        "word_type": "adjective",
+        "proto_tag": "SOUS-ESTIMÉ",
+        "proto_tag_type": "adjective"
+    },
+    "DOULOUREUX": {
+        "word_type": "adjective",
+        "proto_tag": "DOULOUREUX",
+        "proto_tag_type": "adjective"
+    },
+    "PÂLE": {
+        "word_type": "adjective",
+        "proto_tag": "PÂLE",
+        "proto_tag_type": "adjective"
+    },
+    "PANTALON": {
+        "word_type": "noun",
+        "proto_tag": "PANTALON",
+        "proto_tag_type": "noun"
+    },
+    "PARENT": {
+        "word_type": "noun",
+        "proto_tag": "PARENT",
+        "proto_tag_type": "noun"
+    },
+    "PARTICIPANT": {
+        "word_type": "noun",
+        "proto_tag": "PARTICIPANT",
+        "proto_tag_type": "noun"
+    },
+    "PASSAGER": {
+        "word_type": "noun",
+        "proto_tag": "PASSAGER",
+        "proto_tag_type": "noun"
+    },
+    "PASSIONNÉ": {
+        "word_type": "adjective",
+        "proto_tag": "PASSIONNÉ",
+        "proto_tag_type": "adjective"
+    },
+    "PATIENT": {
+        "word_type": "adjective",
+        "proto_tag": "PATIENT",
+        "proto_tag_type": "adjective"
+    },
+    "PATRIOTE": {
+        "word_type": "noun",
+        "proto_tag": "PATRIOTE",
+        "proto_tag_type": "noun"
+    },
+    "PATRIOTIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "PATRIOTIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "PAISIBLE": {
+        "word_type": "adjective",
+        "proto_tag": "PAISIBLE",
+        "proto_tag_type": "adjective"
+    },
+    "PACIFICATEUR": {
+        "word_type": "noun",
+        "proto_tag": "PACIFICATEUR",
+        "proto_tag_type": "noun"
+    },
+    "PÉDANT": {
+        "word_type": "adjective",
+        "proto_tag": "PÉDANT",
+        "proto_tag_type": "adjective"
+    },
+    "PIÉTON": {
+        "word_type": "noun",
+        "proto_tag": "PIÉTON",
+        "proto_tag_type": "noun"
+    },
+    "AMI DE PLUME": {
+        "word_type": "noun",
+        "proto_tag": "AMI DE PLUME",
+        "proto_tag_type": "noun"
+    },
+    "GRIPPE-SOU": {
+        "word_type": "noun",
+        "proto_tag": "GRIPPE-SOU",
+        "proto_tag_type": "noun"
+    },
+    "PERSUASIF": {
+        "word_type": "adjective",
+        "proto_tag": "PERSUASIF",
+        "proto_tag_type": "adjective"
+    },
+    "PESSIMISTE": {
+        "word_type": "adjective",
+        "proto_tag": "PESSIMISTE",
+        "proto_tag_type": "adjective"
+    },
+    "SPECTRE": {
+        "word_type": "noun",
+        "proto_tag": "SPECTRE",
+        "proto_tag_type": "noun"
+    },
+    "PHILANTHROPE": {
+        "word_type": "noun",
+        "proto_tag": "PHILANTHROPE",
+        "proto_tag_type": "noun"
+    },
+    "PINAILLEUR": {
+        "word_type": "adjective",
+        "proto_tag": "PINAILLEUR",
+        "proto_tag_type": "adjective"
+    },
+    "PAIRE DE COUETTES": {
+        "word_type": "noun",
+        "proto_tag": "PAIRE DE COUETTES",
+        "proto_tag_type": "noun"
+    },
+    "PILIER": {
+        "word_type": "noun",
+        "proto_tag": "PILIER",
+        "proto_tag_type": "noun"
+    },
+    "PIONNIER": {
+        "word_type": "noun",
+        "proto_tag": "PIONNIER",
+        "proto_tag_type": "noun"
+    },
+    "JOUEUR DE PIPEAU": {
+        "word_type": "noun",
+        "proto_tag": "JOUEUR DE PIPEAU",
+        "proto_tag_type": "noun"
+    },
+    "POINTU": {
+        "word_type": "adjective",
+        "proto_tag": "POINTU",
+        "proto_tag_type": "adjective"
+    },
+    "POLITIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "POLITIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "POLITICIEN": {
+        "word_type": "noun",
+        "proto_tag": "POLITICIEN",
+        "proto_tag_type": "noun"
+    },
+    "EXPERT POP": {
+        "word_type": "noun",
+        "proto_tag": "EXPERT POP",
+        "proto_tag_type": "noun"
+    },
+    "POPULAIRE": {
+        "word_type": "adjective",
+        "proto_tag": "POPULAIRE",
+        "proto_tag_type": "adjective"
+    },
+    "POSEUR": {
+        "word_type": "noun",
+        "proto_tag": "POSEUR",
+        "proto_tag_type": "noun"
+    },
+    "PEUT-ÊTRE CHOQUANT": {
+        "word_type": "adjective",
+        "proto_tag": "PEUT-ÊTRE CHOQUANT",
+        "proto_tag_type": "adjective"
+    },
+    "AVIDE DE POUVOIR": {
+        "word_type": "adjective",
+        "proto_tag": "AVIDE DE POUVOIR",
+        "proto_tag_type": "adjective"
+    },
+    "PRÊCHEUR": {
+        "word_type": "noun",
+        "proto_tag": "PRÊCHEUR",
+        "proto_tag_type": "noun"
+    },
+    "PRÉSIDENTIEL": {
+        "word_type": "adjective",
+        "proto_tag": "PRÉSIDENTIEL",
+        "proto_tag_type": "adjective"
+    },
+    "SNOB": {
+        "word_type": "adjective",
+        "proto_tag": "SNOB",
+        "proto_tag_type": "adjective"
+    },
+    "JOLI": {
+        "word_type": "adjective",
+        "proto_tag": "JOLI",
+        "proto_tag_type": "adjective"
+    },
+    "PIQUANT": {
+        "word_type": "adjective",
+        "proto_tag": "PIQUANT",
+        "proto_tag_type": "adjective"
+    },
+    "PRINCESSE": {
+        "word_type": "noun",
+        "proto_tag": "PRINCESSE",
+        "proto_tag_type": "noun"
+    },
+    "À PRINCIPES": {
+        "word_type": "adjective",
+        "proto_tag": "À PRINCIPES",
+        "proto_tag_type": "adjective"
+    },
+    "PRISONNIER": {
+        "word_type": "noun",
+        "proto_tag": "PRISONNIER",
+        "proto_tag_type": "noun"
+    },
+    "INTIME": {
+        "word_type": "adjective",
+        "proto_tag": "INTIME",
+        "proto_tag_type": "adjective"
+    },
+    "GROS LOT": {
+        "word_type": "noun",
+        "proto_tag": "GROS LOT",
+        "proto_tag_type": "noun"
+    },
+    "SANS DOUTE IMPORTANT": {
+        "word_type": "adjective",
+        "proto_tag": "SANS DOUTE IMPORTANT",
+        "proto_tag_type": "adjective"
+    },
+    "PRO DES SOLUTIONS": {
+        "word_type": "noun",
+        "proto_tag": "PRO DES SOLUTIONS",
+        "proto_tag_type": "noun"
+    },
+    "PRO": {
+        "word_type": "noun",
+        "proto_tag": "PRO",
+        "proto_tag_type": "noun"
+    },
+    "PROMETTEUR": {
+        "word_type": "adjective",
+        "proto_tag": "PROMETTEUR",
+        "proto_tag_type": "adjective"
+    },
+    "PROPHÈTE": {
+        "word_type": "noun",
+        "proto_tag": "PROPHÈTE",
+        "proto_tag_type": "noun"
+    },
+    "MANIFESTANT": {
+        "word_type": "noun",
+        "proto_tag": "MANIFESTANT",
+        "proto_tag_type": "noun"
+    },
+    "FIER": {
+        "word_type": "adjective",
+        "proto_tag": "FIER",
+        "proto_tag_type": "adjective"
+    },
+    "PRUDENT": {
+        "word_type": "adjective",
+        "proto_tag": "PRUDENT",
+        "proto_tag_type": "adjective"
+    },
+    "PSYCHÉDÉLIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "PSYCHÉDÉLIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "MÉDIUM": {
+        "word_type": "noun",
+        "proto_tag": "MÉDIUM",
+        "proto_tag_type": "noun"
+    },
+    "PSYCHOPATHE": {
+        "word_type": "noun",
+        "proto_tag": "PSYCHOPATHE",
+        "proto_tag_type": "noun"
+    },
+    "MALODORANT": {
+        "word_type": "adjective",
+        "proto_tag": "MALODORANT",
+        "proto_tag_type": "adjective"
+    },
+    "PUNK": {
+        "word_type": "noun",
+        "proto_tag": "PUNK",
+        "proto_tag_type": "noun"
+    },
+    "VIOLET": {
+        "word_type": "adjective",
+        "proto_tag": "VIOLET",
+        "proto_tag_type": "adjective"
+    },
+    "SANS BUT": {
+        "word_type": "adjective",
+        "proto_tag": "SANS BUT",
+        "proto_tag_type": "adjective"
+    },
+    "BONNE POIRE": {
+        "word_type": "noun",
+        "proto_tag": "BONNE POIRE",
+        "proto_tag_type": "noun"
+    },
+    "INSISTANT": {
+        "word_type": "adjective",
+        "proto_tag": "INSISTANT",
+        "proto_tag_type": "adjective"
+    },
+    "CASSE-TÊTE": {
+        "word_type": "noun",
+        "proto_tag": "CASSE-TÊTE",
+        "proto_tag_type": "noun"
+    },
+    "PRO DES CASSE-TÊTES": {
+        "word_type": "noun",
+        "proto_tag": "PRO DES CASSE-TÊTES",
+        "proto_tag_type": "noun"
+    },
+    "DE QUALITÉ": {
+        "word_type": "adjective",
+        "proto_tag": "DE QUALITÉ",
+        "proto_tag_type": "adjective"
+    },
+    "VIF": {
+        "word_type": "adjective",
+        "proto_tag": "VIF",
+        "proto_tag_type": "adjective"
+    },
+    "RADICAL": {
+        "word_type": "noun",
+        "proto_tag": "RADICAL",
+        "proto_tag_type": "noun"
+    },
+    "ÉLEVEUR DE BÉTAIL": {
+        "word_type": "noun",
+        "proto_tag": "ÉLEVEUR DE BÉTAIL",
+        "proto_tag_type": "noun"
+    },
+    "ALÉATOIRE": {
+        "word_type": "adjective",
+        "proto_tag": "ALÉATOIRE",
+        "proto_tag_type": "adjective"
+    },
+    "RAPPEUR": {
+        "word_type": "noun",
+        "proto_tag": "RAPPEUR",
+        "proto_tag_type": "noun"
+    },
+    "RARETÉ": {
+        "word_type": "noun",
+        "proto_tag": "RARETÉ",
+        "proto_tag_type": "noun"
+    },
+    "LECTEUR": {
+        "word_type": "noun",
+        "proto_tag": "LECTEUR",
+        "proto_tag_type": "noun"
+    },
+    "RÉALISTE": {
+        "word_type": "noun",
+        "proto_tag": "RÉALISTE",
+        "proto_tag_type": "noun"
+    },
+    "EN PLEIN REBOND": {
+        "word_type": "adjective",
+        "proto_tag": "EN PLEIN REBOND",
+        "proto_tag_type": "adjective"
+    },
+    "ROUGE": {
+        "word_type": "adjective",
+        "proto_tag": "ROUGE",
+        "proto_tag_type": "adjective"
+    },
+    "ROUX": {
+        "word_type": "adjective",
+        "proto_tag": "ROUX",
+        "proto_tag_type": "adjective"
+    },
+    "RAFRAÎCHISSANT": {
+        "word_type": "adjective",
+        "proto_tag": "RAFRAÎCHISSANT",
+        "proto_tag_type": "adjective"
+    },
+    "PRINCIER": {
+        "word_type": "adjective",
+        "proto_tag": "PRINCIER",
+        "proto_tag_type": "adjective"
+    },
+    "PIEUX": {
+        "word_type": "adjective",
+        "proto_tag": "PIEUX",
+        "proto_tag_type": "adjective"
+    },
+    "REMPLAÇANT": {
+        "word_type": "noun",
+        "proto_tag": "REMPLAÇANT",
+        "proto_tag_type": "noun"
+    },
+    "REPORTER": {
+        "word_type": "noun",
+        "proto_tag": "REPORTER",
+        "proto_tag_type": "noun"
+    },
+    "CHERCHEUR": {
+        "word_type": "noun",
+        "proto_tag": "CHERCHEUR",
+        "proto_tag_type": "noun"
+    },
+    "RANCUNIER": {
+        "word_type": "adjective",
+        "proto_tag": "RANCUNIER",
+        "proto_tag_type": "adjective"
+    },
+    "DISCRET": {
+        "word_type": "adjective",
+        "proto_tag": "DISCRET",
+        "proto_tag_type": "adjective"
+    },
+    "DÉBROUILLARD": {
+        "word_type": "adjective",
+        "proto_tag": "DÉBROUILLARD",
+        "proto_tag_type": "adjective"
+    },
+    "RESPECTUEUX": {
+        "word_type": "adjective",
+        "proto_tag": "RESPECTUEUX",
+        "proto_tag_type": "adjective"
+    },
+    "FORTUNÉ": {
+        "word_type": "adjective",
+        "proto_tag": "FORTUNÉ",
+        "proto_tag_type": "adjective"
+    },
+    "MENEUR": {
+        "word_type": "noun",
+        "proto_tag": "MENEUR",
+        "proto_tag_type": "noun"
+    },
+    "ROBOT": {
+        "word_type": "noun",
+        "proto_tag": "ROBOT",
+        "proto_tag_type": "noun"
+    },
+    "ROBUSTE": {
+        "word_type": "adjective",
+        "proto_tag": "ROBUSTE",
+        "proto_tag_type": "adjective"
+    },
+    "ROC": {
+        "word_type": "noun",
+        "proto_tag": "ROC",
+        "proto_tag_type": "noun"
+    },
+    "ROCKEUR": {
+        "word_type": "noun",
+        "proto_tag": "ROCKEUR",
+        "proto_tag_type": "noun"
+    },
+    "QUI DÉCHIRE": {
+        "word_type": "adjective",
+        "proto_tag": "QUI DÉCHIRE",
+        "proto_tag_type": "adjective"
+    },
+    "ROCAILLEUX": {
+        "word_type": "adjective",
+        "proto_tag": "ROCAILLEUX",
+        "proto_tag_type": "adjective"
+    },
+    "RUGUEUX": {
+        "word_type": "adjective",
+        "proto_tag": "RUGUEUX",
+        "proto_tag_type": "adjective"
+    },
+    "ROYAL": {
+        "word_type": "adjective",
+        "proto_tag": "ROYAL",
+        "proto_tag_type": "adjective"
+    },
+    "GROSSIER": {
+        "word_type": "adjective",
+        "proto_tag": "GROSSIER",
+        "proto_tag_type": "adjective"
+    },
+    "RUDE": {
+        "word_type": "adjective",
+        "proto_tag": "RUDE",
+        "proto_tag_type": "adjective"
+    },
+    "COUREUR": {
+        "word_type": "noun",
+        "proto_tag": "COUREUR",
+        "proto_tag_type": "noun"
+    },
+    "EN PLEINE COURSE": {
+        "word_type": "adjective",
+        "proto_tag": "EN PLEINE COURSE",
+        "proto_tag_type": "adjective"
+    },
+    "RUSTIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "RUSTIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "TRISTE": {
+        "word_type": "adjective",
+        "proto_tag": "TRISTE",
+        "proto_tag_type": "adjective"
+    },
+    "MARIN": {
+        "word_type": "noun",
+        "proto_tag": "MARIN",
+        "proto_tag_type": "noun"
+    },
+    "COMMERCIAL": {
+        "word_type": "noun",
+        "proto_tag": "COMMERCIAL",
+        "proto_tag_type": "noun"
+    },
+    "VENDEUR": {
+        "word_type": "noun",
+        "proto_tag": "VENDEUR",
+        "proto_tag_type": "noun"
+    },
+    "SALÉ": {
+        "word_type": "adjective",
+        "proto_tag": "SALÉ",
+        "proto_tag_type": "adjective"
+    },
+    "GNANGNAN": {
+        "word_type": "adjective",
+        "proto_tag": "GNANGNAN",
+        "proto_tag_type": "adjective"
+    },
+    "SATISFAISANT": {
+        "word_type": "adjective",
+        "proto_tag": "SATISFAISANT",
+        "proto_tag_type": "adjective"
+    },
+    "CROÛTE": {
+        "word_type": "noun",
+        "proto_tag": "CROÛTE",
+        "proto_tag_type": "noun"
+    },
+    "SCANDALEUX": {
+        "word_type": "adjective",
+        "proto_tag": "SCANDALEUX",
+        "proto_tag_type": "adjective"
+    },
+    "BALAFRÉ": {
+        "word_type": "adjective",
+        "proto_tag": "BALAFRÉ",
+        "proto_tag_type": "adjective"
+    },
+    "EFFRAYANT": {
+        "word_type": "adjective",
+        "proto_tag": "EFFRAYANT",
+        "proto_tag_type": "adjective"
+    },
+    "EXPÉRIENCE SCIENTIFIQUE": {
+        "word_type": "noun",
+        "proto_tag": "EXPÉRIENCE SCIENTIFIQUE",
+        "proto_tag_type": "noun"
+    },
+    "SCIENTIFIQUE": {
+        "word_type": "noun",
+        "proto_tag": "SCIENTIFIQUE",
+        "proto_tag_type": "noun"
+    },
+    "TORRIDE": {
+        "word_type": "adjective",
+        "proto_tag": "TORRIDE",
+        "proto_tag_type": "adjective"
+    },
+    "IRRITANT": {
+        "word_type": "adjective",
+        "proto_tag": "IRRITANT",
+        "proto_tag_type": "adjective"
+    },
+    "DE SAISON": {
+        "word_type": "adjective",
+        "proto_tag": "DE SAISON",
+        "proto_tag_type": "adjective"
+    },
+    "BIEN ASSAISONNÉ": {
+        "word_type": "adjective",
+        "proto_tag": "BIEN ASSAISONNÉ",
+        "proto_tag_type": "adjective"
+    },
+    "SECRET": {
+        "word_type": "adjective",
+        "proto_tag": "SECRET",
+        "proto_tag_type": "adjective"
+    },
+    "VRAI MOI": {
+        "word_type": "noun",
+        "proto_tag": "VRAI MOI",
+        "proto_tag_type": "noun"
+    },
+    "LUCIDE": {
+        "word_type": "adjective",
+        "proto_tag": "LUCIDE",
+        "proto_tag_type": "adjective"
+    },
+    "ÉGOCENTRIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "ÉGOCENTRIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "NARCISSIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "NARCISSIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "FONCEUR": {
+        "word_type": "noun",
+        "proto_tag": "FONCEUR",
+        "proto_tag_type": "noun"
+    },
+    "SENSIBLE": {
+        "word_type": "adjective",
+        "proto_tag": "SENSIBLE",
+        "proto_tag_type": "adjective"
+    },
+    "ÂME SENSIBLE": {
+        "word_type": "noun",
+        "proto_tag": "ÂME SENSIBLE",
+        "proto_tag_type": "noun"
+    },
+    "SEREIN": {
+        "word_type": "adjective",
+        "proto_tag": "SEREIN",
+        "proto_tag_type": "adjective"
+    },
+    "HIRSUTE": {
+        "word_type": "adjective",
+        "proto_tag": "HIRSUTE",
+        "proto_tag_type": "adjective"
+    },
+    "TITUBANT": {
+        "word_type": "adjective",
+        "proto_tag": "TITUBANT",
+        "proto_tag_type": "adjective"
+    },
+    "TRANCHANT": {
+        "word_type": "adjective",
+        "proto_tag": "TRANCHANT",
+        "proto_tag_type": "adjective"
+    },
+    "FINE LAME": {
+        "word_type": "noun",
+        "proto_tag": "FINE LAME",
+        "proto_tag_type": "noun"
+    },
+    "CHOQUANT": {
+        "word_type": "adjective",
+        "proto_tag": "CHOQUANT",
+        "proto_tag_type": "adjective"
+    },
+    "ACCRO DU SHOPPING": {
+        "word_type": "noun",
+        "proto_tag": "ACCRO DU SHOPPING",
+        "proto_tag_type": "noun"
+    },
+    "SOUPE AU LAIT": {
+        "word_type": "adjective",
+        "proto_tag": "SOUPE AU LAIT",
+        "proto_tag_type": "adjective"
+    },
+    "FRÈRE OU SŒUR": {
+        "word_type": "noun",
+        "proto_tag": "FRÈRE OU SŒUR",
+        "proto_tag_type": "noun"
+    },
+    "MALADE": {
+        "word_type": "adjective",
+        "proto_tag": "MALADE",
+        "proto_tag_type": "adjective"
+    },
+    "MALADIF": {
+        "word_type": "adjective",
+        "proto_tag": "MALADIF",
+        "proto_tag_type": "adjective"
+    },
+    "BOUILLONNANT": {
+        "word_type": "adjective",
+        "proto_tag": "BOUILLONNANT",
+        "proto_tag_type": "adjective"
+    },
+    "SIMULATION": {
+        "word_type": "noun",
+        "proto_tag": "SIMULATION",
+        "proto_tag_type": "noun"
+    },
+    "CHANTEUR": {
+        "word_type": "noun",
+        "proto_tag": "CHANTEUR",
+        "proto_tag_type": "noun"
+    },
+    "CÉLIBATAIRE": {
+        "word_type": "adjective",
+        "proto_tag": "CÉLIBATAIRE",
+        "proto_tag_type": "adjective"
+    },
+    "PÉCHEUR": {
+        "word_type": "noun",
+        "proto_tag": "PÉCHEUR",
+        "proto_tag_type": "noun"
+    },
+    "QUALIFIÉ": {
+        "word_type": "adjective",
+        "proto_tag": "QUALIFIÉ",
+        "proto_tag_type": "adjective"
+    },
+    "HABILE": {
+        "word_type": "adjective",
+        "proto_tag": "HABILE",
+        "proto_tag_type": "adjective"
+    },
+    "SORDIDE": {
+        "word_type": "adjective",
+        "proto_tag": "SORDIDE",
+        "proto_tag_type": "adjective"
+    },
+    "ENSOMMEILLÉ": {
+        "word_type": "adjective",
+        "proto_tag": "ENSOMMEILLÉ",
+        "proto_tag_type": "adjective"
+    },
+    "GOMINÉ": {
+        "word_type": "adjective",
+        "proto_tag": "GOMINÉ",
+        "proto_tag_type": "adjective"
+    },
+    "VISQUEUX": {
+        "word_type": "adjective",
+        "proto_tag": "VISQUEUX",
+        "proto_tag_type": "adjective"
+    },
+    "GLISSANT": {
+        "word_type": "adjective",
+        "proto_tag": "GLISSANT",
+        "proto_tag_type": "adjective"
+    },
+    "LENT": {
+        "word_type": "adjective",
+        "proto_tag": "LENT",
+        "proto_tag_type": "adjective"
+    },
+    "PETIT": {
+        "word_type": "adjective",
+        "proto_tag": "PETIT",
+        "proto_tag_type": "adjective"
+    },
+    "FUMEUR": {
+        "word_type": "noun",
+        "proto_tag": "FUMEUR",
+        "proto_tag_type": "noun"
+    },
+    "INCENDIAIRE": {
+        "word_type": "adjective",
+        "proto_tag": "INCENDIAIRE",
+        "proto_tag_type": "adjective"
+    },
+    "LISSE": {
+        "word_type": "adjective",
+        "proto_tag": "LISSE",
+        "proto_tag_type": "adjective"
+    },
+    "SUFFISANT": {
+        "word_type": "adjective",
+        "proto_tag": "SUFFISANT",
+        "proto_tag_type": "adjective"
+    },
+    "EN-CAS": {
+        "word_type": "noun",
+        "proto_tag": "EN-CAS",
+        "proto_tag_type": "noun"
+    },
+    "GRIGNOTEUR": {
+        "word_type": "noun",
+        "proto_tag": "GRIGNOTEUR",
+        "proto_tag_type": "noun"
+    },
+    "ÉTERNUEUR": {
+        "word_type": "noun",
+        "proto_tag": "ÉTERNUEUR",
+        "proto_tag_type": "noun"
+    },
+    "MORVEUX": {
+        "word_type": "adjective",
+        "proto_tag": "MORVEUX",
+        "proto_tag_type": "adjective"
+    },
+    "SOCIABLE": {
+        "word_type": "adjective",
+        "proto_tag": "SOCIABLE",
+        "proto_tag_type": "adjective"
+    },
+    "MONDAIN": {
+        "word_type": "noun",
+        "proto_tag": "MONDAIN",
+        "proto_tag_type": "noun"
+    },
+    "TOUT DOUX": {
+        "word_type": "adjective",
+        "proto_tag": "TOUT DOUX",
+        "proto_tag_type": "adjective"
+    },
+    "DÉTREMPÉ": {
+        "word_type": "adjective",
+        "proto_tag": "DÉTREMPÉ",
+        "proto_tag_type": "adjective"
+    },
+    "SOLDAT": {
+        "word_type": "noun",
+        "proto_tag": "SOLDAT",
+        "proto_tag_type": "noun"
+    },
+    "SOLIDE": {
+        "word_type": "adjective",
+        "proto_tag": "SOLIDE",
+        "proto_tag_type": "adjective"
+    },
+    "OISEAU CHANTEUR": {
+        "word_type": "noun",
+        "proto_tag": "OISEAU CHANTEUR",
+        "proto_tag_type": "noun"
+    },
+    "PRÉSENCE APAISANTE": {
+        "word_type": "noun",
+        "proto_tag": "PRÉSENCE APAISANTE",
+        "proto_tag_type": "noun"
+    },
+    "PROFOND": {
+        "word_type": "adjective",
+        "proto_tag": "PROFOND",
+        "proto_tag_type": "adjective"
+    },
+    "ENFANT DU SUD": {
+        "word_type": "noun",
+        "proto_tag": "ENFANT DU SUD",
+        "proto_tag_type": "noun"
+    },
+    "TÊTE DANS LES ÉTOILES": {
+        "word_type": "noun",
+        "proto_tag": "TÊTE DANS LES ÉTOILES",
+        "proto_tag_type": "noun"
+    },
+    "PUBLICITAIRE": {
+        "word_type": "adjective",
+        "proto_tag": "PUBLICITAIRE",
+        "proto_tag_type": "adjective"
+    },
+    "PÉTILLANT": {
+        "word_type": "adjective",
+        "proto_tag": "PÉTILLANT",
+        "proto_tag_type": "adjective"
+    },
+    "PAILLETÉ": {
+        "word_type": "adjective",
+        "proto_tag": "PAILLETÉ",
+        "proto_tag_type": "adjective"
+    },
+    "SPECTACLE": {
+        "word_type": "noun",
+        "proto_tag": "SPECTACLE",
+        "proto_tag_type": "noun"
+    },
+    "FOU DU VOLANT": {
+        "word_type": "noun",
+        "proto_tag": "FOU DU VOLANT",
+        "proto_tag_type": "noun"
+    },
+    "BOLIDE": {
+        "word_type": "noun",
+        "proto_tag": "BOLIDE",
+        "proto_tag_type": "noun"
+    },
+    "ÉPICÉ": {
+        "word_type": "adjective",
+        "proto_tag": "ÉPICÉ",
+        "proto_tag_type": "adjective"
+    },
+    "ESPRIT": {
+        "word_type": "noun",
+        "proto_tag": "ESPRIT",
+        "proto_tag_type": "noun"
+    },
+    "SPIRITUEL": {
+        "word_type": "adjective",
+        "proto_tag": "SPIRITUEL",
+        "proto_tag_type": "adjective"
+    },
+    "BOULE DE FEU": {
+        "word_type": "noun",
+        "proto_tag": "BOULE DE FEU",
+        "proto_tag_type": "noun"
+    },
+    "GÂTÉ": {
+        "word_type": "adjective",
+        "proto_tag": "GÂTÉ",
+        "proto_tag_type": "adjective"
+    },
+    "SPONTANÉ": {
+        "word_type": "adjective",
+        "proto_tag": "SPONTANÉ",
+        "proto_tag_type": "adjective"
+    },
+    "SPORTIF": {
+        "word_type": "adjective",
+        "proto_tag": "SPORTIF",
+        "proto_tag_type": "adjective"
+    },
+    "FRINGANT": {
+        "word_type": "adjective",
+        "proto_tag": "FRINGANT",
+        "proto_tag_type": "adjective"
+    },
+    "GUIMAUVE": {
+        "word_type": "noun",
+        "proto_tag": "GUIMAUVE",
+        "proto_tag_type": "noun"
+    },
+    "INCONDITIONNEL": {
+        "word_type": "noun",
+        "proto_tag": "INCONDITIONNEL",
+        "proto_tag_type": "noun"
+    },
+    "STANDARD": {
+        "word_type": "noun",
+        "proto_tag": "STANDARD",
+        "proto_tag_type": "noun"
+    },
+    "STAR": {
+        "word_type": "noun",
+        "proto_tag": "STAR",
+        "proto_tag_type": "noun"
+    },
+    "MORT DE FAIM": {
+        "word_type": "adjective",
+        "proto_tag": "MORT DE FAIM",
+        "proto_tag_type": "adjective"
+    },
+    "RAIDE": {
+        "word_type": "adjective",
+        "proto_tag": "RAIDE",
+        "proto_tag_type": "adjective"
+    },
+    "PUTOIS": {
+        "word_type": "noun",
+        "proto_tag": "PUTOIS",
+        "proto_tag_type": "noun"
+    },
+    "STOÏQUE": {
+        "word_type": "adjective",
+        "proto_tag": "STOÏQUE",
+        "proto_tag_type": "adjective"
+    },
+    "ORAGEUX": {
+        "word_type": "adjective",
+        "proto_tag": "ORAGEUX",
+        "proto_tag_type": "adjective"
+    },
+    "CONTEUR": {
+        "word_type": "noun",
+        "proto_tag": "CONTEUR",
+        "proto_tag_type": "noun"
+    },
+    "INCONNU": {
+        "word_type": "noun",
+        "proto_tag": "INCONNU",
+        "proto_tag_type": "noun"
+    },
+    "STRATÈGE": {
+        "word_type": "noun",
+        "proto_tag": "STRATÈGE",
+        "proto_tag_type": "noun"
+    },
+    "ÉLASTIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "ÉLASTIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "STRICT": {
+        "word_type": "adjective",
+        "proto_tag": "STRICT",
+        "proto_tag_type": "adjective"
+    },
+    "CABOCHARD": {
+        "word_type": "adjective",
+        "proto_tag": "CABOCHARD",
+        "proto_tag_type": "adjective"
+    },
+    "COINCÉ": {
+        "word_type": "adjective",
+        "proto_tag": "COINCÉ",
+        "proto_tag_type": "adjective"
+    },
+    "ÉTALON": {
+        "word_type": "noun",
+        "proto_tag": "ÉTALON",
+        "proto_tag_type": "noun"
+    },
+    "ÉTUDIANT": {
+        "word_type": "noun",
+        "proto_tag": "ÉTUDIANT",
+        "proto_tag_type": "noun"
+    },
+    "STUDIEUX": {
+        "word_type": "adjective",
+        "proto_tag": "STUDIEUX",
+        "proto_tag_type": "adjective"
+    },
+    "CONSISTANT": {
+        "word_type": "adjective",
+        "proto_tag": "CONSISTANT",
+        "proto_tag_type": "adjective"
+    },
+    "PIGEON": {
+        "word_type": "noun",
+        "proto_tag": "PIGEON",
+        "proto_tag_type": "noun"
+    },
+    "MARTYR": {
+        "word_type": "noun",
+        "proto_tag": "MARTYR",
+        "proto_tag_type": "noun"
+    },
+    "SUCRÉ": {
+        "word_type": "adjective",
+        "proto_tag": "SUCRÉ",
+        "proto_tag_type": "adjective"
+    },
+    "VOLUPTUEUX": {
+        "word_type": "adjective",
+        "proto_tag": "VOLUPTUEUX",
+        "proto_tag_type": "adjective"
+    },
+    "ESTIVAL": {
+        "word_type": "adjective",
+        "proto_tag": "ESTIVAL",
+        "proto_tag_type": "adjective"
+    },
+    "SUPERSTAR": {
+        "word_type": "noun",
+        "proto_tag": "SUPERSTAR",
+        "proto_tag_type": "noun"
+    },
+    "SURFEUR": {
+        "word_type": "noun",
+        "proto_tag": "SURFEUR",
+        "proto_tag_type": "noun"
+    },
+    "INOPINÉ": {
+        "word_type": "adjective",
+        "proto_tag": "INOPINÉ",
+        "proto_tag_type": "adjective"
+    },
+    "SURPRENANT": {
+        "word_type": "adjective",
+        "proto_tag": "SURPRENANT",
+        "proto_tag_type": "adjective"
+    },
+    "SURVIVALISTE": {
+        "word_type": "noun",
+        "proto_tag": "SURVIVALISTE",
+        "proto_tag_type": "noun"
+    },
+    "SURVIVANT": {
+        "word_type": "noun",
+        "proto_tag": "SURVIVANT",
+        "proto_tag_type": "noun"
+    },
+    "BRETTEUR": {
+        "word_type": "noun",
+        "proto_tag": "BRETTEUR",
+        "proto_tag_type": "noun"
+    },
+    "EN SUEUR": {
+        "word_type": "adjective",
+        "proto_tag": "EN SUEUR",
+        "proto_tag_type": "adjective"
+    },
+    "NAGEUR": {
+        "word_type": "noun",
+        "proto_tag": "NAGEUR",
+        "proto_tag_type": "noun"
+    },
+    "TOC": {
+        "word_type": "adjective",
+        "proto_tag": "TOC",
+        "proto_tag_type": "adjective"
+    },
+    "TALENTUEUX": {
+        "word_type": "adjective",
+        "proto_tag": "TALENTUEUX",
+        "proto_tag_type": "adjective"
+    },
+    "MOULIN À PAROLES": {
+        "word_type": "noun",
+        "proto_tag": "MOULIN À PAROLES",
+        "proto_tag_type": "noun"
+    },
+    "GRAND": {
+        "word_type": "adjective",
+        "proto_tag": "GRAND",
+        "proto_tag_type": "adjective"
+    },
+    "ACIDULÉ": {
+        "word_type": "adjective",
+        "proto_tag": "ACIDULÉ",
+        "proto_tag_type": "adjective"
+    },
+    "MÉTHODIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "MÉTHODIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "TORTIONNAIRE": {
+        "word_type": "noun",
+        "proto_tag": "TORTIONNAIRE",
+        "proto_tag_type": "noun"
+    },
+    "DE BON GOÛT": {
+        "word_type": "adjective",
+        "proto_tag": "DE BON GOÛT",
+        "proto_tag_type": "adjective"
+    },
+    "ARBITRE DES ÉLÉGANCES": {
+        "word_type": "noun",
+        "proto_tag": "ARBITRE DES ÉLÉGANCES",
+        "proto_tag_type": "noun"
+    },
+    "PROF": {
+        "word_type": "noun",
+        "proto_tag": "PROF",
+        "proto_tag_type": "noun"
+    },
+    "MACHINE À LARMES": {
+        "word_type": "noun",
+        "proto_tag": "MACHINE À LARMES",
+        "proto_tag_type": "noun"
+    },
+    "TAQUIN": {
+        "word_type": "adjective",
+        "proto_tag": "TAQUIN",
+        "proto_tag_type": "adjective"
+    },
+    "PRO DE L'INFORMATIQUE": {
+        "word_type": "noun",
+        "proto_tag": "PRO DE L'INFORMATIQUE",
+        "proto_tag_type": "noun"
+    },
+    "INTÉRIMAIRE": {
+        "word_type": "noun",
+        "proto_tag": "INTÉRIMAIRE",
+        "proto_tag_type": "noun"
+    },
+    "PRÉVENANT": {
+        "word_type": "adjective",
+        "proto_tag": "PRÉVENANT",
+        "proto_tag_type": "adjective"
+    },
+    "ÉCONOME": {
+        "word_type": "adjective",
+        "proto_tag": "ÉCONOME",
+        "proto_tag_type": "adjective"
+    },
+    "POUCE": {
+        "word_type": "noun",
+        "proto_tag": "POUCE",
+        "proto_tag_type": "noun"
+    },
+    "ORDONNÉ": {
+        "word_type": "adjective",
+        "proto_tag": "ORDONNÉ",
+        "proto_tag_type": "adjective"
+    },
+    "MINUSCULE": {
+        "word_type": "adjective",
+        "proto_tag": "MINUSCULE",
+        "proto_tag_type": "adjective"
+    },
+    "ÉDENTÉ": {
+        "word_type": "adjective",
+        "proto_tag": "ÉDENTÉ",
+        "proto_tag_type": "adjective"
+    },
+    "TORTURÉ": {
+        "word_type": "adjective",
+        "proto_tag": "TORTURÉ",
+        "proto_tag_type": "adjective"
+    },
+    "TOURISTE": {
+        "word_type": "noun",
+        "proto_tag": "TOURISTE",
+        "proto_tag_type": "noun"
+    },
+    "GARS DU COIN": {
+        "word_type": "noun",
+        "proto_tag": "GARS DU COIN",
+        "proto_tag_type": "noun"
+    },
+    "TOXIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "TOXIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "TRASH": {
+        "word_type": "adjective",
+        "proto_tag": "TRASH",
+        "proto_tag_type": "adjective"
+    },
+    "VOYAGEUR": {
+        "word_type": "noun",
+        "proto_tag": "VOYAGEUR",
+        "proto_tag_type": "noun"
+    },
+    "GOURMAND": {
+        "word_type": "adjective",
+        "proto_tag": "GOURMAND",
+        "proto_tag_type": "adjective"
+    },
+    "AMI DES ARBRES": {
+        "word_type": "noun",
+        "proto_tag": "AMI DES ARBRES",
+        "proto_tag_type": "noun"
+    },
+    "LANCEUR DE MODES": {
+        "word_type": "noun",
+        "proto_tag": "LANCEUR DE MODES",
+        "proto_tag_type": "noun"
+    },
+    "TENDANCE": {
+        "word_type": "adjective",
+        "proto_tag": "TENDANCE",
+        "proto_tag_type": "adjective"
+    },
+    "BON PETIT SOLDAT": {
+        "word_type": "noun",
+        "proto_tag": "BON PETIT SOLDAT",
+        "proto_tag_type": "noun"
+    },
+    "CONJOINT TROPHÉE": {
+        "word_type": "noun",
+        "proto_tag": "CONJOINT TROPHÉE",
+        "proto_tag_type": "noun"
+    },
+    "TROPICAL": {
+        "word_type": "adjective",
+        "proto_tag": "TROPICAL",
+        "proto_tag_type": "adjective"
+    },
+    "TOURMENTÉ": {
+        "word_type": "adjective",
+        "proto_tag": "TOURMENTÉ",
+        "proto_tag_type": "adjective"
+    },
+    "CONFIANT": {
+        "word_type": "adjective",
+        "proto_tag": "CONFIANT",
+        "proto_tag_type": "adjective"
+    },
+    "ACROBATE": {
+        "word_type": "noun",
+        "proto_tag": "ACROBATE",
+        "proto_tag_type": "noun"
+    },
+    "TRAÎTRE": {
+        "word_type": "noun",
+        "proto_tag": "TRAÎTRE",
+        "proto_tag_type": "noun"
+    },
+    "TORDU": {
+        "word_type": "adjective",
+        "proto_tag": "TORDU",
+        "proto_tag_type": "adjective"
+    },
+    "TYRAN": {
+        "word_type": "noun",
+        "proto_tag": "TYRAN",
+        "proto_tag_type": "noun"
+    },
+    "SANS PRÉTENTION": {
+        "word_type": "adjective",
+        "proto_tag": "SANS PRÉTENTION",
+        "proto_tag_type": "adjective"
+    },
+    "PAS AU COURANT": {
+        "word_type": "adjective",
+        "proto_tag": "PAS AU COURANT",
+        "proto_tag_type": "adjective"
+    },
+    "DÉSÉQUILIBRÉ": {
+        "word_type": "adjective",
+        "proto_tag": "DÉSÉQUILIBRÉ",
+        "proto_tag_type": "adjective"
+    },
+    "IMMUABLE": {
+        "word_type": "adjective",
+        "proto_tag": "IMMUABLE",
+        "proto_tag_type": "adjective"
+    },
+    "TONTON": {
+        "word_type": "noun",
+        "proto_tag": "TONTON",
+        "proto_tag_type": "noun"
+    },
+    "INCONFORTABLE": {
+        "word_type": "adjective",
+        "proto_tag": "INCONFORTABLE",
+        "proto_tag_type": "adjective"
+    },
+    "PAS COMPLIQUÉ": {
+        "word_type": "adjective",
+        "proto_tag": "PAS COMPLIQUÉ",
+        "proto_tag_type": "adjective"
+    },
+    "NON CONVENTIONNEL": {
+        "word_type": "adjective",
+        "proto_tag": "NON CONVENTIONNEL",
+        "proto_tag_type": "adjective"
+    },
+    "HÉSITANT": {
+        "word_type": "adjective",
+        "proto_tag": "HÉSITANT",
+        "proto_tag_type": "adjective"
+    },
+    "PEU EXIGEANT": {
+        "word_type": "adjective",
+        "proto_tag": "PEU EXIGEANT",
+        "proto_tag_type": "adjective"
+    },
+    "MÉCONNU": {
+        "word_type": "adjective",
+        "proto_tag": "MÉCONNU",
+        "proto_tag_type": "adjective"
+    },
+    "PETIT POUCET": {
+        "word_type": "noun",
+        "proto_tag": "PETIT POUCET",
+        "proto_tag_type": "noun"
+    },
+    "SOURNOIS": {
+        "word_type": "adjective",
+        "proto_tag": "SOURNOIS",
+        "proto_tag_type": "adjective"
+    },
+    "SOBRE": {
+        "word_type": "adjective",
+        "proto_tag": "SOBRE",
+        "proto_tag_type": "adjective"
+    },
+    "AU CHÔMAGE": {
+        "word_type": "adjective",
+        "proto_tag": "AU CHÔMAGE",
+        "proto_tag_type": "adjective"
+    },
+    "INÉGAL": {
+        "word_type": "adjective",
+        "proto_tag": "INÉGAL",
+        "proto_tag_type": "adjective"
+    },
+    "INATTENDU": {
+        "word_type": "adjective",
+        "proto_tag": "INATTENDU",
+        "proto_tag_type": "adjective"
+    },
+    "INVITÉ SURPRISE": {
+        "word_type": "noun",
+        "proto_tag": "INVITÉ SURPRISE",
+        "proto_tag_type": "noun"
+    },
+    "INACHEVÉ": {
+        "word_type": "adjective",
+        "proto_tag": "INACHEVÉ",
+        "proto_tag_type": "adjective"
+    },
+    "ÉBOURIFFÉ": {
+        "word_type": "adjective",
+        "proto_tag": "ÉBOURIFFÉ",
+        "proto_tag_type": "adjective"
+    },
+    "DÉTRAQUÉ": {
+        "word_type": "adjective",
+        "proto_tag": "DÉTRAQUÉ",
+        "proto_tag_type": "adjective"
+    },
+    "PAS INVITÉ": {
+        "word_type": "adjective",
+        "proto_tag": "PAS INVITÉ",
+        "proto_tag_type": "adjective"
+    },
+    "UNIQUE": {
+        "word_type": "adjective",
+        "proto_tag": "UNIQUE",
+        "proto_tag_type": "adjective"
+    },
+    "INSONDABLE": {
+        "word_type": "adjective",
+        "proto_tag": "INSONDABLE",
+        "proto_tag_type": "adjective"
+    },
+    "MALCHANCEUX": {
+        "word_type": "adjective",
+        "proto_tag": "MALCHANCEUX",
+        "proto_tag_type": "adjective"
+    },
+    "NON PAYÉ": {
+        "word_type": "adjective",
+        "proto_tag": "NON PAYÉ",
+        "proto_tag_type": "adjective"
+    },
+    "IMPRÉVISIBLE": {
+        "word_type": "adjective",
+        "proto_tag": "IMPRÉVISIBLE",
+        "proto_tag_type": "adjective"
+    },
+    "PRIS AU DÉPOURVU": {
+        "word_type": "adjective",
+        "proto_tag": "PRIS AU DÉPOURVU",
+        "proto_tag_type": "adjective"
+    },
+    "SANS RAFFINEMENT": {
+        "word_type": "adjective",
+        "proto_tag": "SANS RAFFINEMENT",
+        "proto_tag_type": "adjective"
+    },
+    "INSTABLE": {
+        "word_type": "adjective",
+        "proto_tag": "INSTABLE",
+        "proto_tag_type": "adjective"
+    },
+    "HÉROS DE L'OMBRE": {
+        "word_type": "noun",
+        "proto_tag": "HÉROS DE L'OMBRE",
+        "proto_tag_type": "noun"
+    },
+    "INHABITUEL": {
+        "word_type": "adjective",
+        "proto_tag": "INHABITUEL",
+        "proto_tag_type": "adjective"
+    },
+    "UTILE": {
+        "word_type": "adjective",
+        "proto_tag": "UTILE",
+        "proto_tag_type": "adjective"
+    },
+    "VACANCIER": {
+        "word_type": "noun",
+        "proto_tag": "VACANCIER",
+        "proto_tag_type": "noun"
+    },
+    "VAMPIRE": {
+        "word_type": "noun",
+        "proto_tag": "VAMPIRE",
+        "proto_tag_type": "noun"
+    },
+    "VENGEUR": {
+        "word_type": "adjective",
+        "proto_tag": "VENGEUR",
+        "proto_tag_type": "adjective"
+    },
+    "POLYVALENT": {
+        "word_type": "adjective",
+        "proto_tag": "POLYVALENT",
+        "proto_tag_type": "adjective"
+    },
+    "VIGILANT": {
+        "word_type": "adjective",
+        "proto_tag": "VIGILANT",
+        "proto_tag_type": "adjective"
+    },
+    "VISITEUR": {
+        "word_type": "noun",
+        "proto_tag": "VISITEUR",
+        "proto_tag_type": "noun"
+    },
+    "CARENCÉ EN VITAMINES": {
+        "word_type": "adjective",
+        "proto_tag": "CARENCÉ EN VITAMINES",
+        "proto_tag_type": "adjective"
+    },
+    "VOLATIL": {
+        "word_type": "adjective",
+        "proto_tag": "VOLATIL",
+        "proto_tag_type": "adjective"
+    },
+    "OBSCÈNE": {
+        "word_type": "adjective",
+        "proto_tag": "OBSCÈNE",
+        "proto_tag_type": "adjective"
+    },
+    "MALOTRU": {
+        "word_type": "noun",
+        "proto_tag": "MALOTRU",
+        "proto_tag_type": "noun"
+    },
+    "VULNÉRABLE": {
+        "word_type": "adjective",
+        "proto_tag": "VULNÉRABLE",
+        "proto_tag_type": "adjective"
+    },
+    "GIROUETTE": {
+        "word_type": "noun",
+        "proto_tag": "GIROUETTE",
+        "proto_tag_type": "noun"
+    },
+    "RÉVEIL BRUTAL": {
+        "word_type": "noun",
+        "proto_tag": "RÉVEIL BRUTAL",
+        "proto_tag_type": "noun"
+    },
+    "CHALEUREUX": {
+        "word_type": "adjective",
+        "proto_tag": "CHALEUREUX",
+        "proto_tag_type": "adjective"
+    },
+    "À L'AFFÛT": {
+        "word_type": "adjective",
+        "proto_tag": "À L'AFFÛT",
+        "proto_tag_type": "adjective"
+    },
+    "RICHE": {
+        "word_type": "adjective",
+        "proto_tag": "RICHE",
+        "proto_tag_type": "adjective"
+    },
+    "ARME": {
+        "word_type": "noun",
+        "proto_tag": "ARME",
+        "proto_tag_type": "noun"
+    },
+    "BIEN ENTRETENU": {
+        "word_type": "adjective",
+        "proto_tag": "BIEN ENTRETENU",
+        "proto_tag_type": "adjective"
+    },
+    "BIEN REPOSÉ": {
+        "word_type": "adjective",
+        "proto_tag": "BIEN REPOSÉ",
+        "proto_tag_type": "adjective"
+    },
+    "ÉQUILIBRÉ": {
+        "word_type": "adjective",
+        "proto_tag": "ÉQUILIBRÉ",
+        "proto_tag_type": "adjective"
+    },
+    "CÔTE OUEST": {
+        "word_type": "adjective",
+        "proto_tag": "CÔTE OUEST",
+        "proto_tag_type": "adjective"
+    },
+    "GEIGNARD": {
+        "word_type": "noun",
+        "proto_tag": "GEIGNARD",
+        "proto_tag_type": "noun"
+    },
+    "TOURBILLON": {
+        "word_type": "noun",
+        "proto_tag": "TOURBILLON",
+        "proto_tag_type": "noun"
+    },
+    "BUVEUR DE WHISKY": {
+        "word_type": "noun",
+        "proto_tag": "BUVEUR DE WHISKY",
+        "proto_tag_type": "noun"
+    },
+    "SOUS TENSION": {
+        "word_type": "adjective",
+        "proto_tag": "SOUS TENSION",
+        "proto_tag_type": "adjective"
+    },
+    "SANS FIL": {
+        "word_type": "adjective",
+        "proto_tag": "SANS FIL",
+        "proto_tag_type": "adjective"
+    },
+    "MOLLASSON": {
+        "word_type": "adjective",
+        "proto_tag": "MOLLASSON",
+        "proto_tag_type": "adjective"
+    },
+    "EN BOIS": {
+        "word_type": "adjective",
+        "proto_tag": "EN BOIS",
+        "proto_tag_type": "adjective"
+    },
+    "BLESSÉ": {
+        "word_type": "adjective",
+        "proto_tag": "BLESSÉ",
+        "proto_tag_type": "adjective"
+    },
+    "ÉPAVE": {
+        "word_type": "noun",
+        "proto_tag": "ÉPAVE",
+        "proto_tag_type": "noun"
+    },
+    "JAUNE": {
+        "word_type": "adjective",
+        "proto_tag": "JAUNE",
+        "proto_tag_type": "adjective"
+    },
+    "BEURK": {
+        "word_type": "adjective",
+        "proto_tag": "BEURK",
+        "proto_tag_type": "adjective"
+    },
+    "PEPS": {
+        "word_type": "adjective",
+        "proto_tag": "PEPS",
+        "proto_tag_type": "adjective"
+    },
+    "ZOMBIE": {
+        "word_type": "noun",
+        "proto_tag": "ZOMBIE",
+        "proto_tag_type": "noun"
+    }
+}
