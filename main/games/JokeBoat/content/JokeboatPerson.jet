@@ -18,7 +18,7 @@
         }, 
         {
             "id": 5, 
-            "topic": "La Femme de Macron"
+            "topic": "La femme de Macron"
         }, 
         {
             "id": 6, 
@@ -38,7 +38,7 @@
         }, 
         {
             "id": 10, 
-            "topic": "Captain Crochet"
+            "topic": "Le capitaine Crochet"
         }, 
         {
             "id": 11, 
@@ -46,19 +46,19 @@
         }, 
         {
             "id": 12, 
-            "topic": "Mr. Rogers"
+            "topic": "Jamy de C\u2019est pas sorcier"
         }, 
         {
             "id": 13, 
-            "topic": "Colonel Sanders de KFC"
+            "topic": "Le colonel Sanders de KFC"
         }, 
         {
             "id": 14, 
-            "topic": "Darth Vader"
+            "topic": "Dark Vador"
         }, 
         {
             "id": 15, 
-            "topic": "Dora L\u2019Exploratrice"
+            "topic": "Dora l\u2019exploratrice"
         }, 
         {
             "id": 16, 
@@ -82,7 +82,7 @@
         }, 
         {
             "id": 21, 
-            "topic": "Napoleon"
+            "topic": "Napoléon"
         }, 
         {
             "id": 22, 
@@ -94,7 +94,7 @@
         }, 
         {
             "id": 24, 
-            "topic": "Guy Fieri"
+            "topic": "Cyril Lignac"
         }, 
         {
             "id": 25, 
@@ -122,7 +122,7 @@
         }, 
         {
             "id": 31, 
-            "topic": "Mr. Propre"
+            "topic": "Monsieur Propre"
         }, 
         {
             "id": 32, 
@@ -142,7 +142,7 @@
         }, 
         {
             "id": 36, 
-            "topic": "Dr. DoofenShmirt"
+            "topic": "Dr Doofenshmirtz"
         }, 
         {
             "id": 37, 
@@ -150,15 +150,15 @@
         }, 
         {
             "id": 38, 
-            "topic": "Hercules"
+            "topic": "Hercule"
         }, 
         {
             "id": 39, 
-            "topic": "Nancy Drew"
+            "topic": "Hercule Poirot"
         }, 
         {
             "id": 40, 
-            "topic": "Adolf Hitler"
+            "topic": "Gargamel"
         }, 
         {
             "id": 41, 
@@ -170,11 +170,11 @@
         }, 
         {
             "id": 43, 
-            "topic": "le Père Noël"
+            "topic": "Le Père Noël"
         }, 
         {
             "id": 44, 
-            "topic": "Medusa"
+            "topic": "Méduse"
         }, 
         {
             "id": 45, 
@@ -186,7 +186,7 @@
         }, 
         {
             "id": 47, 
-            "topic": "Babar l\u2019Elephant"
+            "topic": "Babar l\u2019éléphant"
         }, 
         {
             "id": 48, 
@@ -214,11 +214,11 @@
         }, 
         {
             "id": 54, 
-            "topic": "ta mère"
+            "topic": "Ta mère"
         }, 
         {
             "id": 55, 
-            "topic": "Le President"
+            "topic": "Le président"
         }, 
         {
             "id": 56, 
@@ -246,7 +246,7 @@
         }, 
         {
             "id": 62, 
-            "topic": "Le M&M Rouge"
+            "topic": "Le M&M\u2019s rouge"
         }, 
         {
             "id": 63, 
@@ -274,7 +274,7 @@
         }, 
         {
             "id": 69, 
-            "topic": "ton père"
+            "topic": "Ton père"
         }, 
         {
             "id": 70, 
@@ -302,7 +302,7 @@
         }, 
         {
             "id": 76, 
-            "topic": "Charlie Brown"
+            "topic": "Snoopy"
         }, 
         {
             "id": 77, 
@@ -326,7 +326,7 @@
         }, 
         {
             "id": 82, 
-            "topic": "Adolf Hitler"
+            "topic": "Obélix"
         }, 
         {
             "id": 83, 
@@ -338,7 +338,7 @@
         }, 
         {
             "id": 85, 
-            "topic": "Don Draper"
+            "topic": "Arsène Lupin"
         }, 
         {
             "id": 86, 
@@ -350,11 +350,11 @@
         }, 
         {
             "id": 88, 
-            "topic": "Phillipe Etchebest"
+            "topic": "Philippe Etchebest"
         }, 
         {
             "id": 89, 
-            "topic": "Cleopatre"
+            "topic": "Cléopâtre"
         }, 
         {
             "id": 90, 
@@ -386,7 +386,7 @@
         }, 
         {
             "id": 97, 
-            "topic": "Leonardo da Vinci"
+            "topic": "Léonard de Vinci"
         }, 
         {
             "id": 98, 
@@ -394,11 +394,11 @@
         }, 
         {
             "id": 99, 
-            "topic": "Robin Des Bois"
+            "topic": "Robin des Bois"
         }, 
         {
             "id": 100, 
-            "topic": "L\u2019homme Invisible"
+            "topic": "L\u2019homme invisible"
         }
     ]
 }

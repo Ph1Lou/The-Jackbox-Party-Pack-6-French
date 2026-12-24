@@ -1,0 +1,75 @@
+{
+    "table":{
+    "en": {
+        "LANGUAGE_NAME": "English",
+        "LANGUAGE": "Language",
+        "INTERNET_CONNECTED": "On vient de trouver Internet.",
+        "INTERNET_DISCONNECTED": "Désolé, impossible de se connecter aux serveurs de Jackbox Games.<br />Vérifiez que votre connexion Internet fonctionne correctement.",
+        "ROOM_DESTROYED": "Désolé, une erreur réseau s’est produite et votre salon a été détruit.<br />Vérifiez que votre connexion Internet fonctionne correctement.",
+        "SOCKET_DISCONNECTED": "Désolé, la connexion aux serveurs de Jackbox Games a été perdue.",
+        "TIMEOUT": "Désolé, impossible de se connecter aux serveurs de Jackbox Games.<br />Vérifiez que votre connexion Internet fonctionne correctement.",
+        "USER_DISCONNECT": "Désolé, le serveur vous a déconnecté. Veuillez réessayer.",
+        "LOST_LICENSE": "Désolé, la licence de ce contenu a été perdue !",
+        "STEAM_ERROR": "Désolé, impossible de valider votre licence Steam.",
+        "TWITCH_PRIME_ERROR": "Désolé, impossible de valider votre licence Twitch.",
+        "LOST_DLC": "Désolé, la licence de votre DLC est introuvable. Retour au menu...",
+        "CLOSE": "Fermer",
+        "QUIT": "Quitter",
+        "BACK": "Retour",
+        "MENU_GAME_NAME_1": "TRIVIA MURDER PARTY 2",
+        "MENU_GAME_NAME_2": "ROLE MODELS",
+        "MENU_GAME_NAME_3": "JOKE BOAT",
+        "MENU_GAME_NAME_4": "DICTIONARIUM",
+        "MENU_GAME_NAME_5": "PUSH THE BUTTON",
+        "MENU_GAME_NAME_DISABLED": "??????????",
+        "MENU_DLC": "DLC",
+        "MENU_SETTINGS": "PARAMÈTRES",
+        "MENU_HOW_TO": "AIDE",
+        "BADGE_TITLE_PLAYERS": "JOUEURS",
+        "BADGE_TITLE_FAMILY_MODE": "FAMILIAL",
+        "BADGE_TITLE_NOT_FAMILY_MODE": "PAS FAMILIAL",
+        "BADGE_TITLE_AUDIENCE": "PUBLIC",
+        "BADGE_SUB_PLAYERS": "SUR TÉLÉPHONE/TABLETTE",
+        "BADGE_SUB_FAMILY_MODE": "EN OPTION",
+        "BADGE_SUB_NOT_FAMILY_MODE": "ON NE RIGOLE PAS !",
+        "BADGE_SUB_AUDIENCE": "SPECTATEURS BIENVENUS",
+        "INFO_DESCRIPTION_GAME_1": "Un tueur en série anime un quiz absurde dans l’Hôtel du Meurtre, l’affaire familiale où il a grandi. Saurez-vous survivre ?",
+        "INFO_DESCRIPTION_GAME_2": "On est tous quelqu’un, alors qui êtes-vous ? L’organisé ? Celui qui annule tout ? L’insolent ? Entrez dans le labo pour le savoir.",
+        "INFO_DESCRIPTION_GAME_3": "Ohé ! Vous êtes un comique amateur sur un paquebot de quatrième zone. Avez-vous l’étoffe d’un vainqueur ?",
+        "INFO_DESCRIPTION_GAME_4": "L’humanité invente des mots et des expressions depuis des siècles. À vous d’ajouter votre définition aux pages du Dictionarium.",
+        "INFO_DESCRIPTION_GAME_5": "Danger ! Des extraterrestres métamorphes ont infiltré votre vaisseau. Saurez-vous les démasquer avant la fin du temps imparti ?",
+        "INFO_DESCRIPTION_GAME_DISABLED": "??? ??????? ???? ? ????????? ????? ??????? ??????-???? ????.",
+        "SETTINGS_TITLE": "PARAMÈTRES",
+        "SETTINGS_FULL_SCREEN": "Plein écran",
+        "SETTINGS_VOLUME": "Volume",
+        "SETTINGS_FULL_SCREEN_DESCRIPTION": "OUI affiche le jeu en plein écran.",
+        "SETTINGS_VOLUME_DESCRIPTION": "Réglez le jeu plus FORT ou plus DOUX.",
+        "SETTINGS_TOGGLE_ON": "OUI",
+        "SETTINGS_TOGGLE_OFF": "NON",
+        "HELP_TITLE": "AIDE",
+        "HELP_LINE_1": "Choisissez un jeu et lancez-le avec une manette ou le clavier.",
+        "HELP_LINE_2": "Une fois dans le salon du jeu, sortez votre téléphone, votre tablette ou votre ordinateur.",
+        "HELP_LINE_3": "Allez sur jackbox.tv avec votre appareil.",
+        "HELP_LINE_4": "Entrez le code à 4 lettres affiché sur l’écran, puis votre nom.",
+        "HELP_LINE_5": "Le premier joueur connecté (le VIP) lance la partie depuis son appareil quand tout le monde est prêt.",
+        "HELP_LINE_6": "Amusez-vous en famille, entre amis ou avec de parfaits inconnus.",
+        "HELP_URL": "help.jackboxgames.com"
+    },
+    "fr": {
+        "LANGUAGE_NAME": "Français",
+        "LANGUAGE": "Langue"
+    },
+    "it": {
+        "LANGUAGE_NAME": "Italiano",
+        "LANGUAGE": "Lingua"
+    },
+    "de": {
+        "LANGUAGE_NAME": "Deutsche",
+        "LANGUAGE": "Sprache"
+    },
+    "es": {
+        "LANGUAGE_NAME": "Español",
+        "LANGUAGE": "idioma"
+    }
+}
+}

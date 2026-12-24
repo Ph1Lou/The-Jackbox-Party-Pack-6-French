@@ -8,7 +8,7 @@ Ce repository contient les traductions de la communauté française pour le jeu 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | Trivia Murder Party 2 | ❌ | ❌ | ❌ | ❌ | ❌ | |
 | Role Models | ✅ | ✅ | ❌ | ✅ | ✅ (IA) | |
-| JokeBoat  | ✅ | ❌ | ❌ | ❌ | ❌ | CubicOtter |
+| JokeBoat  | ✅ | ✅ | ❌ | ✅ | ✅ (IA) | CubicOtter |
 | Dictionarium | ✅ | ❌ | ❌ | ❌ | ❌ | CubicOtter |
 | Push The Button | ✅ | ✅ | ✅ | ✅ | ✅ (Sockonacab) | Alexis, fizzrocks, Antnv335 et Sockonacab |
 

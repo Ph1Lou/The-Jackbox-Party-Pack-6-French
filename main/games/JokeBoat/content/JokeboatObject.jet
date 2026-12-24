@@ -6,7 +6,7 @@
         }, 
         {
             "id": 2, 
-            "topic": "un rafraichisseur d air"
+            "topic": "un désodorisant"
         }, 
         {
             "id": 3, 
@@ -14,7 +14,7 @@
         }, 
         {
             "id": 4, 
-            "topic": "un mat"
+            "topic": "un mât"
         }, 
         {
             "id": 5, 
@@ -26,7 +26,7 @@
         }, 
         {
             "id": 7, 
-            "topic": "un soutien gorge"
+            "topic": "un soutien-gorge"
         }, 
         {
             "id": 8, 
@@ -34,7 +34,7 @@
         }, 
         {
             "id": 9, 
-            "topic": "un compas"
+            "topic": "une boussole"
         }, 
         {
             "id": 10, 
@@ -42,7 +42,7 @@
         }, 
         {
             "id": 11, 
-            "topic": "une boué"
+            "topic": "une bouée"
         }, 
         {
             "id": 12, 
@@ -62,7 +62,7 @@
         }, 
         {
             "id": 16, 
-            "topic": "une MacLaren"
+            "topic": "une McLaren"
         }, 
         {
             "id": 17, 
@@ -70,7 +70,7 @@
         }, 
         {
             "id": 18, 
-            "topic": "un crew"
+            "topic": "un sweat à col rond"
         }, 
         {
             "id": 19, 
@@ -106,7 +106,7 @@
         }, 
         {
             "id": 27, 
-            "topic": "une banane (le vêtement)"
+            "topic": "un sac banane"
         }, 
         {
             "id": 28, 
@@ -126,11 +126,11 @@
         }, 
         {
             "id": 32, 
-            "topic": "un arabe"
+            "topic": "une lampe à lave"
         }, 
         {
             "id": 33, 
-            "topic": "un mirroir géant"
+            "topic": "un miroir géant"
         }, 
         {
             "id": 34, 
@@ -178,11 +178,11 @@
         }, 
         {
             "id": 45, 
-            "topic": "un scooter electrique"
+            "topic": "un scooter électrique"
         }, 
         {
             "id": 46, 
-            "topic": "un micro-onde"
+            "topic": "un micro-ondes"
         }, 
         {
             "id": 47, 
@@ -190,7 +190,7 @@
         }, 
         {
             "id": 48, 
-            "topic": "un chinois"
+            "topic": "une passoire"
         }, 
         {
             "id": 49, 
@@ -202,7 +202,7 @@
         }, 
         {
             "id": 51, 
-            "topic": "une machine de karaoke"
+            "topic": "une machine à karaoké"
         }, 
         {
             "id": 52, 
@@ -214,7 +214,7 @@
         }, 
         {
             "id": 54, 
-            "topic": "une chaise de massage"
+            "topic": "un fauteuil de massage"
         }, 
         {
             "id": 55, 
@@ -222,7 +222,7 @@
         }, 
         {
             "id": 56, 
-            "topic": "un selfie stick"
+            "topic": "une perche à selfie"
         }, 
         {
             "id": 57, 
@@ -246,7 +246,7 @@
         }, 
         {
             "id": 62, 
-            "topic": "un pullover"
+            "topic": "un pull-over"
         }, 
         {
             "id": 63, 
@@ -262,7 +262,7 @@
         }, 
         {
             "id": 66, 
-            "topic": "une ventouse de toilette"
+            "topic": "une ventouse de toilettes"
         }, 
         {
             "id": 67, 
@@ -274,11 +274,11 @@
         }, 
         {
             "id": 69, 
-            "topic": "un oreiller mémoire de forme"
+            "topic": "un oreiller à mémoire de forme"
         }, 
         {
             "id": 70, 
-            "topic": "un calendrier"
+            "topic": "un calendrier de l\u2019Avent"
         }, 
         {
             "id": 71, 
@@ -294,7 +294,7 @@
         }, 
         {
             "id": 74, 
-            "topic": "un sallière"
+            "topic": "une salière"
         }, 
         {
             "id": 75, 
@@ -342,7 +342,7 @@
         }, 
         {
             "id": 86, 
-            "topic": "un chewing gum"
+            "topic": "un chewing-gum"
         }, 
         {
             "id": 87, 
@@ -362,11 +362,11 @@
         }, 
         {
             "id": 91, 
-            "topic": "un plume"
+            "topic": "une plume"
         }, 
         {
             "id": 92, 
-            "topic": "un asirateur"
+            "topic": "un aspirateur"
         }
     ]
 }

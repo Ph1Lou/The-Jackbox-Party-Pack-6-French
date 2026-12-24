@@ -26,11 +26,11 @@
         }, 
         {
             "id": 7, 
-            "topic": "un mille pattes"
+            "topic": "un mille-pattes"
         }, 
         {
             "id": 8, 
-            "topic": "un cameleon"
+            "topic": "un caméléon"
         }, 
         {
             "id": 9, 
@@ -38,7 +38,7 @@
         }, 
         {
             "id": 10, 
-            "topic": "un Chihuahua"
+            "topic": "un chihuahua"
         }, 
         {
             "id": 11, 
@@ -86,11 +86,11 @@
         }, 
         {
             "id": 22, 
-            "topic": "un elephant"
+            "topic": "un éléphant"
         }, 
         {
             "id": 23, 
-            "topic": "un furret"
+            "topic": "un furet"
         }, 
         {
             "id": 24, 
@@ -106,7 +106,7 @@
         }, 
         {
             "id": 27, 
-            "topic": "une giraffe"
+            "topic": "une girafe"
         }, 
         {
             "id": 28, 
@@ -138,7 +138,7 @@
         }, 
         {
             "id": 35, 
-            "topic": "un kangouroo"
+            "topic": "un kangourou"
         }, 
         {
             "id": 36, 
@@ -154,7 +154,7 @@
         }, 
         {
             "id": 39, 
-            "topic": "un mouffle"
+            "topic": "une moufette"
         }, 
         {
             "id": 40, 
@@ -186,7 +186,7 @@
         }, 
         {
             "id": 47, 
-            "topic": "un penguin"
+            "topic": "un pingouin"
         }, 
         {
             "id": 48, 
@@ -210,7 +210,7 @@
         }, 
         {
             "id": 53, 
-            "topic": "un pterodactyl"
+            "topic": "un ptérodactyle"
         }, 
         {
             "id": 54, 
@@ -222,7 +222,7 @@
         }, 
         {
             "id": 56, 
-            "topic": "un raton-laveur"
+            "topic": "un raton laveur"
         }, 
         {
             "id": 57, 
@@ -238,7 +238,7 @@
         }, 
         {
             "id": 60, 
-            "topic": "shark"
+            "topic": "un requin-baleine"
         }, 
         {
             "id": 61, 
@@ -278,11 +278,11 @@
         }, 
         {
             "id": 70, 
-            "topic": "un velociraptor"
+            "topic": "un vélociraptor"
         }, 
         {
             "id": 71, 
-            "topic": "un rouge gorge"
+            "topic": "un rouge-gorge"
         }, 
         {
             "id": 72, 
@@ -298,7 +298,7 @@
         }, 
         {
             "id": 75, 
-            "topic": "Dingo"
+            "topic": "un dingo"
         }, 
         {
             "id": 76, 
@@ -306,11 +306,11 @@
         }, 
         {
             "id": 77, 
-            "topic": "un cochon d\u2019inde"
+            "topic": "un cochon d\u2019Inde"
         }, 
         {
             "id": 78, 
-            "topic": "une souris"
+            "topic": "une musaraigne"
         }, 
         {
             "id": 79, 
@@ -318,7 +318,7 @@
         }, 
         {
             "id": 80, 
-            "topic": "un porcépique"
+            "topic": "un porc-épic"
         }, 
         {
             "id": 81, 
@@ -326,7 +326,7 @@
         }, 
         {
             "id": 82, 
-            "topic": "un requin marteau"
+            "topic": "un requin-marteau"
         }, 
         {
             "id": 83, 
@@ -338,7 +338,7 @@
         }, 
         {
             "id": 85, 
-            "topic": "un badge"
+            "topic": "un blaireau"
         }, 
         {
             "id": 86, 
@@ -350,7 +350,7 @@
         }, 
         {
             "id": 88, 
-            "topic": "une hyene"
+            "topic": "un hérisson"
         }, 
         {
             "id": 89, 
@@ -362,7 +362,7 @@
         }, 
         {
             "id": 91, 
-            "topic": "wolverine"
+            "topic": "un glouton"
         }, 
         {
             "id": 92, 
