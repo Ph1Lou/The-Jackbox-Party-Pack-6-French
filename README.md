@@ -6,7 +6,7 @@ Ce repository contient les traductions de la communauté française pour le jeu 
 
 | Jeu | Textes du jeu | Fichiers internes (images, polices, etc) |  Site internet (https://laboxdejack.fr/) | Sous-titres | Doublage | Crédits |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| Trivia Murder Party 2 | ❌ | ❌ | ❌ | ❌ | ❌ | |
+| Trivia Murder Party 2 | ➖ | ➖ | ➖ | ➖ | ➖ | Déjà traduit en français dans The Jackbox Party Starter |
 | Role Models | ✅ | ✅ | ❌ | ✅ | ✅ (IA) | |
 | JokeBoat  | ✅ | ✅ | ❌ | ✅ | ✅ (IA) | CubicOtter |
 | Dictionarium | ✅ | ❌ | ❌ | ❌ | ❌ | CubicOtter |
@@ -14,4 +14,5 @@ Ce repository contient les traductions de la communauté française pour le jeu 
 
 ✅ Terminé</br>
 ⚪ Commencé mais non terminé</br>
-❌ Non commencé
+❌ Non commencé</br>
+➖ Déjà traduit ailleurs, rien à faire ici
