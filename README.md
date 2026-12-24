@@ -7,7 +7,7 @@ Ce repository contient les traductions de la communauté française pour le jeu 
 | Jeu | Textes du jeu | Fichiers internes (images, polices, etc) |  Site internet (https://laboxdejack.fr/) | Sous-titres | Doublage | Crédits |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | Trivia Murder Party 2 | ❌ | ❌ | ❌ | ❌ | ❌ | |
-| Role Models | ✅ | ✅ | ❌ | ✅ | ✅ (IA) | [Ph1Lou](https://github.com/Ph1Lou) |
+| Role Models | ✅ | ✅ | ❌ | ✅ | ✅ (IA) | |
 | JokeBoat  | ✅ | ❌ | ❌ | ❌ | ❌ | CubicOtter |
 | Dictionarium | ✅ | ❌ | ❌ | ❌ | ❌ | CubicOtter |
 | Push The Button | ✅ | ✅ | ✅ | ✅ | ✅ (Sockonacab) | Alexis, fizzrocks, Antnv335 et Sockonacab |
