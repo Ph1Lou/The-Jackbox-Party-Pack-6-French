@@ -10,7 +10,7 @@ Ce repository contient les traductions de la communauté française pour le jeu 
 | Role Models | ✅ | ✅ | ❌ | ✅ | ✅ (IA) | |
 | JokeBoat  | ✅ | ✅ | ❌ | ✅ | ✅ (IA) | CubicOtter |
 | Dictionarium | ✅ | ✅ | ❌ | ✅ | ✅ (IA) | CubicOtter |
-| Push The Button | ✅ | ✅ | ✅ | ✅ | ✅ (Sockonacab) | Alexis, fizzrocks, Antnv335 et Sockonacab |
+| Push The Button | ✅ | ✅ | ✅ | ✅ | ✅ (IA) | Alexis, fizzrocks, Antnv335 et Sockonacab |
 
 ✅ Terminé</br>
 ⚪ Commencé mais non terminé</br>
