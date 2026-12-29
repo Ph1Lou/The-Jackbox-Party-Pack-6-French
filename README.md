@@ -9,7 +9,7 @@ Ce repository contient les traductions de la communauté française pour le jeu 
 | Trivia Murder Party 2 | ➖ | ➖ | ➖ | ➖ | ➖ | Déjà traduit en français dans The Jackbox Party Starter |
 | Role Models | ✅ | ✅ | ❌ | ✅ | ✅ (IA) | |
 | JokeBoat  | ✅ | ✅ | ❌ | ✅ | ✅ (IA) | CubicOtter |
-| Dictionarium | ✅ | ❌ | ❌ | ❌ | ❌ | CubicOtter |
+| Dictionarium | ✅ | ✅ | ❌ | ✅ | ✅ (IA) | CubicOtter |
 | Push The Button | ✅ | ✅ | ✅ | ✅ | ✅ (Sockonacab) | Alexis, fizzrocks, Antnv335 et Sockonacab |
 
 ✅ Terminé</br>
